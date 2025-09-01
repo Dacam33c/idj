@@ -1,4 +1,4 @@
-dep/main.d bin/main.o: src/main.cpp \
+dep/Main.d bin/Main.o: src/Main.cpp \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/requires_hosted.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/c++config.h \
