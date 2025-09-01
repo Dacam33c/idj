@@ -14,6 +14,8 @@ Game::Game(int w, int h) {
     window = nullptr;
     state = nullptr;
     renderer = nullptr;
+
+    SDL_Init(SDL_INIT_VIDEO | SDL_INIT_AUDIO | SDL_INIT_TIMER);
 }
 
 // Destrutor
