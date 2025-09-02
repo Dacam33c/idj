@@ -4,12 +4,19 @@
 #include "SDL_include.h"
 #include <iostream>
 
+SDL_Renderer* renderer = nullptr;
+SDL_Window* window = nullptr;
+int runing;
+int last_frame_time = 0;
+int fps = 30;
+int ftt = 33;
+
 int init_window(void){
     if (SDL_Init(SDL_INIT_EVERYTHING) !=0){
         std::cout << "erro";
         return 0;
     }
-    SDL_Window* window = SDL_CreateWindow(
+    window = SDL_CreateWindow(
         "jogo",
         SDL_WINDOWPOS_CENTERED,
         SDL_WINDOWPOS_CENTERED,
@@ -23,7 +30,7 @@ int init_window(void){
     }
     
 
-    SDL_Renderer* renderer = SDL_CreateRenderer(window,-1,0);
+    renderer = SDL_CreateRenderer(window,-1,0);
     if(!renderer){
         std::cout << "erro3";
         return 0;
@@ -32,14 +39,28 @@ int init_window(void){
 }
 
 void input(){
+    SDL_Event event;
+    SDL_PollEvent(&event);
 
+    switch (event.type){
+        case SDL_QUIT:
+            runing = 0;
+            break;
+        //case SDL_KEYDOWN:
+    }
 }
 
 void update(){
+    while(!SDL_TICKS_PASSED(SDL_GetTicks(),last_frame_time + ftt));
+    last_frame_time = SDL_GetTicks();
 
 }
 
 void render(){
+    SDL_SetRenderDrawColor(renderer, 0,0,0,255);
+    SDL_RenderClear(renderer);
+
+    SDL_RenderPresent(renderer);
 
 }
 
@@ -47,8 +68,14 @@ void setup(){
 
 }
 
+void destroy_window(){
+    SDL_DestroyRenderer(renderer);
+    SDL_DestroyWindow(window);
+    SDL_Quit();
+}
+
 int main(int argc, char** argv) {
-    int runing = init_window();
+    runing = init_window();
 
     setup();
 
@@ -57,6 +84,8 @@ int main(int argc, char** argv) {
         update();
         render();
     }
-    
+
+    destroy_window();
+
     return 0;
 }
