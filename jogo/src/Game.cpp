@@ -43,10 +43,3 @@ Game* Game::GetInstance(int w, int h) {
     }
     return instance;
 }
-
-
-int main(int argv, char** args) {
-    cout << "teste";
-    SDL_Init(SDL_INIT_VIDEO | SDL_INIT_AUDIO | SDL_INIT_TIMER);
-    return 0;
- }

@@ -87,11 +87,11 @@ dep/Game.d bin/Game.o: src/Game.cpp include/Game.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functional_hash.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hash_bytes.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.tcc \
- include/SDL_include.h C:/SDL2/include/SDL2/SDL_image.h \
- C:/SDL2/include/SDL2/SDL.h C:/SDL2/include/SDL2/SDL_main.h \
- C:/SDL2/include/SDL2/SDL_stdinc.h C:/SDL2/include/SDL2/SDL_config.h \
- C:/SDL2/include/SDL2/SDL_platform.h C:/SDL2/include/SDL2/begin_code.h \
- C:/SDL2/include/SDL2/close_code.h \
+ include/state.h include/Sprite.h include/SDL_include.h \
+ C:/SDL2/include/SDL2/SDL_image.h C:/SDL2/include/SDL2/SDL.h \
+ C:/SDL2/include/SDL2/SDL_main.h C:/SDL2/include/SDL2/SDL_stdinc.h \
+ C:/SDL2/include/SDL2/SDL_config.h C:/SDL2/include/SDL2/SDL_platform.h \
+ C:/SDL2/include/SDL2/begin_code.h C:/SDL2/include/SDL2/close_code.h \
  C:/SDL2/include/SDL2/SDL_config_windows.h \
  C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/winsdkver.h \
  C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/winapifamily.h \
@@ -250,7 +250,7 @@ dep/Game.d bin/Game.o: src/Game.cpp include/Game.h \
  C:/SDL2/include/SDL2/SDL_shape.h C:/SDL2/include/SDL2/SDL_system.h \
  C:/SDL2/include/SDL2/SDL_timer.h C:/SDL2/include/SDL2/SDL_version.h \
  C:/SDL2/include/SDL2/SDL_locale.h C:/SDL2/include/SDL2/SDL_misc.h \
- C:/SDL2/include/SDL2/SDL_mixer.h \
+ C:/SDL2/include/SDL2/SDL_mixer.h include/Music.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h \
@@ -384,6 +384,8 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/charconv.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functional_hash.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hash_bytes.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.tcc:
+include/state.h:
+include/Sprite.h:
 include/SDL_include.h:
 C:/SDL2/include/SDL2/SDL_image.h:
 C:/SDL2/include/SDL2/SDL.h:
@@ -572,6 +574,7 @@ C:/SDL2/include/SDL2/SDL_version.h:
 C:/SDL2/include/SDL2/SDL_locale.h:
 C:/SDL2/include/SDL2/SDL_misc.h:
 C:/SDL2/include/SDL2/SDL_mixer.h:
+include/Music.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h:

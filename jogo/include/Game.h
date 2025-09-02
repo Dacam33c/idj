@@ -2,13 +2,13 @@
 #define GAME_H
 
 #include <string>
+#include <state.h>
 
 // Definições de uso do SDL
 #define INCLUDE_SDL_IMAGE
 #define INCLUDE_SDL_MIXER
 #include "SDL_include.h"
 
-class State;
 
 class Game {
 private:
