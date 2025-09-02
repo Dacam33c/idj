@@ -1,7 +1,6 @@
 #ifndef GAME_H
 #define GAME_H
 
-#include <string>
 #include <state.h>
 
 // Definições de uso do SDL
