@@ -2,11 +2,32 @@
 #define INCLUDE_SDL_IMAGE
 #define INCLUDE_SDL_MIXER
 #include "SDL_include.h"
+#include <string>
 
-Music::Music() {
-    i = 0;
-}
+    Music::Music(){
 
-Music::~Music() {
-    i = 1;
-}
+    }
+
+    Music::Music(const std::string& file){
+
+    }
+
+    Music::~Music(){
+
+    }
+
+    void Music::Play(int times = -1){
+
+    }
+
+    void Music::Stop(int msToStop = 1500){
+
+    }
+
+    void Music::Open(const std::string& file){
+
+    }
+
+    bool Music::IsOpen() const{
+
+    }

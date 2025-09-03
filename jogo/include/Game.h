@@ -2,6 +2,7 @@
 #define GAME_H
 
 #include <state.h>
+#include <string>
 
 // Definições de uso do SDL
 #define INCLUDE_SDL_IMAGE
@@ -20,17 +21,25 @@ private:
     SDL_Renderer* renderer;
     SDL_Window* window;
 
-    // Construtor privado → padrão Singleton
-    Game(int w, int h);
-
-public:
-    ~Game();
-
-    void Run();
-
     SDL_Renderer* GetRenderer();
     State* GetState();
-    static Game* GetInstance(int w = 1024, int h = 600);
+    
+    int init_window(void);
+    void input();
+    void update();
+    void render();
+    void setup();
+    void destroy_window();
+    int init_audio(void);
+    int Run();
+    ~Game();
+    Game();
+
+public:
+    static Game* GetInstance();
+    
+
+    
 };
 
 #endif

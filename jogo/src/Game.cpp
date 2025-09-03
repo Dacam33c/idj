@@ -9,12 +9,25 @@ int last_frame_time = 0;
 int fps = 30;
 int ftt = 33;
 
-// Inicialização do Singleton
+//Singleton
 Game* Game::instance = nullptr;
 
-int init_window(void){
+int Game::init_audio(void){
+    if (Mix_Init(0) !=0){
+        std::cout << "erro audio init";
+        return 0;
+    }
+    if (Mix_OpenAudio(MIX_DEFAULT_FREQUENCY,MIX_DEFAULT_FORMAT, MIX_DEFAULT_CHANNELS, 1024) != 0){
+        cout << "erro open audio init";
+        return 0;
+    }
+    Mix_AllocateChannels(32);
+    return 1;
+}
+
+int Game::init_window(void){
     if (SDL_Init(SDL_INIT_EVERYTHING) !=0){
-        std::cout << "erro";
+        std::cout << "erro init window 0";
         return 0;
     }
     window = SDL_CreateWindow(
@@ -26,7 +39,7 @@ int init_window(void){
         SDL_WINDOW_SHOWN
     );
     if (!window){
-        std::cout << "erro2";
+        std::cout << "erro init window";
         return 0;
     }
     
@@ -39,7 +52,7 @@ int init_window(void){
     return 1;
 }
 
-void input(){
+void Game::input(){
     SDL_Event event;
     SDL_PollEvent(&event);
 
@@ -51,13 +64,14 @@ void input(){
     }
 }
 
-void update(){
+//tickrate do jogo
+void Game::update(){
     while(!SDL_TICKS_PASSED(SDL_GetTicks(),last_frame_time + ftt));
     last_frame_time = SDL_GetTicks();
 
 }
 
-void render(){
+void Game::render(){
     SDL_SetRenderDrawColor(renderer, 0,0,0,255);
     SDL_RenderClear(renderer);
 
@@ -65,35 +79,38 @@ void render(){
 
 }
 
-void setup(){
+void Game::setup(){
 
 }
-
-void destroy_window(){
+//DESTRUIR NA ORDEM OPOSTA QUE CRIOU
+void Game::destroy_window(){
     SDL_DestroyRenderer(renderer);
     SDL_DestroyWindow(window);
     SDL_Quit();
+    Mix_CloseAudio();
+    Mix_Quit();
+
 }
 
-
-// Construtor privado
 Game::Game() {
-    
+
+    runing = init_window();
+    setup();
+    render();
+    Run();
+
 }
 
-// Destrutor
-Game::~Game() {}
+Game::~Game() {
+    destroy_window();
+}
 
-// Loop principal do jogo
+//loop
 int Game::Run() {
-    runing = init_window();
-
-    setup();
 
     while(runing){
         input();
         update();
-        render();
     }
 
     destroy_window();
@@ -101,20 +118,18 @@ int Game::Run() {
     return 0;
 }
 
-// Getter do renderer
 SDL_Renderer* Game::GetRenderer() {
     return renderer;
 }
 
-// Getter do estado
 State* Game::GetState() {
     return state;
 }
 
-// Singleton (retorna sempre a mesma instância de Game)
+// Singleton
 Game* Game::GetInstance() {
     if (instance == nullptr) {
-        instance = new Game(w, h);
+        instance = new Game();
     }
     return instance;
 }
