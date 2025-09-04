@@ -1,6 +1,7 @@
 #include <Game.h>
 #include <iostream>
 using namespace std;
+#include "Sprite.h"
 
 SDL_Renderer* renderer = nullptr;
 SDL_Window* window = nullptr;
@@ -34,8 +35,8 @@ int Game::init_window(void){
         "jogo",
         SDL_WINDOWPOS_CENTERED,
         SDL_WINDOWPOS_CENTERED,
-        800,
-        600,
+        1024,
+        720,
         SDL_WINDOW_SHOWN
     );
     if (!window){
@@ -69,18 +70,14 @@ void Game::update(){
     while(!SDL_TICKS_PASSED(SDL_GetTicks(),last_frame_time + ftt));
     last_frame_time = SDL_GetTicks();
 
+
 }
 
-void Game::render(){
-    SDL_SetRenderDrawColor(renderer, 0,0,0,255);
-    SDL_RenderClear(renderer);
-
-    SDL_RenderPresent(renderer);
+void Game::render() {
 
 }
 
 void Game::setup(){
-
 }
 //DESTRUIR NA ORDEM OPOSTA QUE CRIOU
 void Game::destroy_window(){
@@ -96,9 +93,6 @@ Game::Game() {
 
     runing = init_window();
     setup();
-    render();
-    Run();
-
 }
 
 Game::~Game() {
@@ -107,6 +101,9 @@ Game::~Game() {
 
 //loop
 int Game::Run() {
+    sprite.Open("../recursos/Background.png");
+    sprite.Render(0,0);
+    SDL_RenderPresent(renderer);
 
     while(runing){
         input();

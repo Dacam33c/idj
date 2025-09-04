@@ -5,7 +5,7 @@
 #include <iostream>
 
 
-int main(int argc, char** argv) {
-    Game* jogo = Game::GetInstance();
-    return 0;
+int main(int argc, char* argv[]) {
+    Game* game = Game::GetInstance();
+    return game->Run();
 }

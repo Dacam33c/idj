@@ -16,15 +16,15 @@
 
     }
 
-    void Music::Play(int times = -1){
+    void Music::Play(int times){
 
     }
 
-    void Music::Stop(int msToStop = 1500){
+    void Music::Stop(int msToStop){
 
     }
 
-    void Music::Open(const std::string& file){
+    void Music::Open(const std::string&){
 
     }
 

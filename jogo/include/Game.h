@@ -8,6 +8,7 @@
 #define INCLUDE_SDL_IMAGE
 #define INCLUDE_SDL_MIXER
 #include "SDL_include.h"
+#include "Sprite.h"
 
 
 class Game {
@@ -15,14 +16,13 @@ private:
     std::string title;
     int width;
     int height;
-
     State* state;
     static Game* instance;
     SDL_Renderer* renderer;
     SDL_Window* window;
-
-    SDL_Renderer* GetRenderer();
     State* GetState();
+
+    Sprite sprite;
     
     int init_window(void);
     void input();
@@ -31,12 +31,14 @@ private:
     void setup();
     void destroy_window();
     int init_audio(void);
-    int Run();
+    
     ~Game();
     Game();
 
 public:
+    SDL_Renderer* GetRenderer();
     static Game* GetInstance();
+    int Run();
     
 
     
