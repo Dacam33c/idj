@@ -251,7 +251,51 @@ dep/Music.d bin/Music.o: src/Music.cpp include/Music.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functional_hash.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hash_bytes.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.tcc \
- include/SDL_include.h
+ include/SDL_include.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ios \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/exception \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/exception_ptr.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/cxxabi_init_exception.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/typeinfo \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/nested_exception.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ios_base.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/atomicity.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/gthr.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/gthr-default.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/pthread.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/signal.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/pthread_signal.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/time.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sys/timeb.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sec_api/sys/timeb_s.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/_timeval.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/pthread_time.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/pthread_compat.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sched.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/pthread_unistd.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/atomic_word.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/locale_classes.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/locale_classes.tcc \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/system_error \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/error_constants.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/stdexcept \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/streambuf \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/streambuf.tcc \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_ios.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/locale_facets.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cwctype \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/wctype.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/ctype_base.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/streambuf_iterator.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/ctype_inline.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/locale_facets.tcc \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_ios.tcc \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.tcc \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc
 include/Music.h:
 include/SDL_include.h:
 C:/SDL2/include/SDL2/SDL_image.h:
@@ -530,3 +574,47 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functional_hash.h
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hash_bytes.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.tcc:
 include/SDL_include.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ios:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/exception:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/exception_ptr.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/cxxabi_init_exception.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/typeinfo:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/nested_exception.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ios_base.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/atomicity.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/gthr.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/gthr-default.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/pthread.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/signal.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/pthread_signal.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/time.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sys/timeb.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sec_api/sys/timeb_s.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/_timeval.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/pthread_time.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/pthread_compat.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sched.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/pthread_unistd.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/atomic_word.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/locale_classes.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/locale_classes.tcc:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/system_error:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/error_constants.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/stdexcept:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/streambuf:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/streambuf.tcc:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_ios.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/locale_facets.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cwctype:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/wctype.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/ctype_base.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/streambuf_iterator.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/ctype_inline.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/locale_facets.tcc:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_ios.tcc:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.tcc:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc:

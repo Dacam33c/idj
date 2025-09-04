@@ -4,14 +4,15 @@
 #include "SDL_include.h"
 #include "Game.h"
 #include <iostream>
-
+#include <string>
 
     Sprite::Sprite(){
         texture= nullptr;
     }
 
-    Sprite::Sprite(const std::string& file){
+    Sprite::Sprite(const std::string file){
         texture=nullptr;
+        Open(file);
     }
 
     Sprite::~Sprite(){
@@ -19,13 +20,13 @@
         texture = nullptr;
     }
 
-    void Sprite::Open(const std::string& file) {
+    void Sprite::Open(std::string file) {
         if (texture != nullptr) {
         SDL_DestroyTexture(texture);
         texture = nullptr;
     }
 
-        texture = IMG_LoadTexture(Game::GetInstance()->GetRenderer(), "recursos/Background.png");
+        texture = IMG_LoadTexture(Game::GetInstance()->GetRenderer(), file.c_str());
         if (!texture) {
             std::cout << "Erro textura";
         }
@@ -49,13 +50,13 @@
            return;
         }
 
-        SDL_Rect dstRect;
-        dstRect.x = x;
-        dstRect.y = y;
-        dstRect.w = clipRect.w;
-        dstRect.h = clipRect.h;
+        SDL_Rect Rect;
+        Rect.x = x;
+        Rect.y = y;
+        Rect.w = clipRect.w;
+        Rect.h = clipRect.h;
 
-        SDL_RenderCopy(Game::GetInstance()->GetRenderer(),texture,&clipRect,&dstRect);
+        SDL_RenderCopy(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect);
 }
 
     void Sprite::Render(int x, int y, int w, int h){

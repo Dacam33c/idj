@@ -32,11 +32,11 @@ int Game::init_window(void){
         return 0;
     }
     window = SDL_CreateWindow(
-        "jogo",
+        "JoãoPedro_221017032",
         SDL_WINDOWPOS_CENTERED,
         SDL_WINDOWPOS_CENTERED,
-        1024,
-        720,
+        1200,
+        900,
         SDL_WINDOW_SHOWN
     );
     if (!window){
@@ -47,7 +47,7 @@ int Game::init_window(void){
 
     renderer = SDL_CreateRenderer(window,-1,0);
     if(!renderer){
-        std::cout << "erro3";
+        std::cout << "erro create renderer";
         return 0;
     }
     return 1;
@@ -69,15 +69,19 @@ void Game::input(){
 void Game::update(){
     while(!SDL_TICKS_PASSED(SDL_GetTicks(),last_frame_time + ftt));
     last_frame_time = SDL_GetTicks();
-
-
+    render();
+    
 }
 
 void Game::render() {
+    SDL_RenderClear(renderer);
 
+    sprite.Render(0,0);
+    SDL_RenderPresent(renderer);
 }
 
 void Game::setup(){
+    
 }
 //DESTRUIR NA ORDEM OPOSTA QUE CRIOU
 void Game::destroy_window(){
@@ -92,6 +96,7 @@ void Game::destroy_window(){
 Game::Game() {
 
     runing = init_window();
+    init_audio();
     setup();
 }
 
@@ -101,9 +106,10 @@ Game::~Game() {
 
 //loop
 int Game::Run() {
-    sprite.Open("../recursos/Background.png");
-    sprite.Render(0,0);
-    SDL_RenderPresent(renderer);
+    sprite.Open("recursos/Background.png");
+    music.Open("recursos/BGM.wav");
+    music.Play();
+ 
 
     while(runing){
         input();

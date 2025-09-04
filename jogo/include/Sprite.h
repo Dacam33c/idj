@@ -11,10 +11,10 @@
 class Sprite {
 public:
     Sprite();
-    Sprite(const std::string& file);
+    Sprite(std::string file);
     ~Sprite();
 
-    void Open(const std::string& file);
+    void Open(std::string file);
     void SetClip(int x, int y, int w, int h);
     void Render(int x, int y);
     void Render(int x, int y, int w, int h);

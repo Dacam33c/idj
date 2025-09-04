@@ -9,6 +9,7 @@
 #define INCLUDE_SDL_MIXER
 #include "SDL_include.h"
 #include "Sprite.h"
+#include "Music.h"
 
 
 class Game {
@@ -23,6 +24,7 @@ private:
     State* GetState();
 
     Sprite sprite;
+    Music music;
     
     int init_window(void);
     void input();
@@ -38,10 +40,7 @@ private:
 public:
     SDL_Renderer* GetRenderer();
     static Game* GetInstance();
-    int Run();
-    
-
-    
+    int Run();    
 };
 
 #endif
