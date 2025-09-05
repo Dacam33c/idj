@@ -6,7 +6,6 @@
 #include "Rect.h"
 #include "Sprite.h"
 
-// Encaminhamentos (declarações adiantadas) dos tipos de Component específicos
 class Collider;
 
 class GameObject {
@@ -22,11 +21,7 @@ public:
     void AddComponent(Component* cpt);
     void RemoveComponent(Component* cpt);
 
-    // Métodos de acesso específicos para cada tipo
-    Sprite* GetSprite();
-    Collider* GetCollider();
-
-    Rect box; // posição e tamanho do objeto
+    Rect box;
 
 private:
     std::vector<Component*> components;
