@@ -4,12 +4,14 @@
 
 #include "Sprite.h"
 #include "Music.h"
+#include "GameObject.h"
 
 class State {
 private:
     Sprite* bg;
     Music* music;
     bool quitRequested;
+    GameObject* ObjectArray[];
 
 public:
     State();

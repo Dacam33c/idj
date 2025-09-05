@@ -69,7 +69,7 @@ void Game::input(){
 void Game::update(){
     while(!SDL_TICKS_PASSED(SDL_GetTicks(),last_frame_time + ftt));
     last_frame_time = SDL_GetTicks();
-    render();
+    
     
 }
 
@@ -114,6 +114,7 @@ int Game::Run() {
     while(runing){
         input();
         update();
+        render();
     }
 
     destroy_window();
