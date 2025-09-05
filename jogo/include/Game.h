@@ -4,7 +4,6 @@
 #include <state.h>
 #include <string>
 
-// Definições de uso do SDL
 #define INCLUDE_SDL_IMAGE
 #define INCLUDE_SDL_MIXER
 #include "SDL_include.h"
