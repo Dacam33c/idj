@@ -5,13 +5,15 @@
 #include "Sprite.h"
 #include "Music.h"
 #include "GameObject.h"
+#include "Sprite.h"
+#include "Music.h"
 
 class State {
 private:
-    Sprite* bg;
-    Music* music;
+    Sprite bg;
+    Music music;
     bool quitRequested;
-    GameObject* ObjectArray[];
+    std::vector<GameObject*> ObjectArray;
 
 public:
     State();

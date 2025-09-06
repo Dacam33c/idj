@@ -251,7 +251,13 @@ dep/Main.d bin/Main.o: src/Main.cpp include/Game.h include/state.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functional_hash.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hash_bytes.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.tcc \
- include/Music.h include/SDL_include.h \
+ include/Music.h include/GameObject.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/vector \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_uninitialized.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_vector.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_bvector.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/vector.tcc \
+ include/Rect.h include/SDL_include.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h \
@@ -576,6 +582,13 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functional_hash.h
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hash_bytes.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.tcc:
 include/Music.h:
+include/GameObject.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/vector:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_uninitialized.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_vector.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_bvector.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/vector.tcc:
+include/Rect.h:
 include/SDL_include.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream:

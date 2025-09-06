@@ -251,7 +251,13 @@ dep/Game.d bin/Game.o: src/Game.cpp include/Game.h include/state.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functional_hash.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hash_bytes.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.tcc \
- include/Music.h \
+ include/Music.h include/GameObject.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/vector \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_uninitialized.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_vector.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_bvector.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/vector.tcc \
+ include/Rect.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h \
@@ -295,8 +301,7 @@ dep/Game.d bin/Game.o: src/Game.cpp include/Game.h include/state.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_ios.tcc \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.tcc \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc \
- include/Sprite.h
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc
 include/Game.h:
 include/state.h:
 include/Sprite.h:
@@ -577,6 +582,13 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functional_hash.h
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hash_bytes.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.tcc:
 include/Music.h:
+include/GameObject.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/vector:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_uninitialized.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_vector.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_bvector.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/vector.tcc:
+include/Rect.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h:
@@ -621,4 +633,3 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_ios.tcc:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.tcc:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc:
-include/Sprite.h:

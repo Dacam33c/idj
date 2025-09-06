@@ -1,6 +1,7 @@
 #include "GameObject.h"
 #include "Sprite.h"
 #include <algorithm>
+#include "Component.h"
 
 GameObject::GameObject(){
     isDead = false;
@@ -14,13 +15,13 @@ GameObject::~GameObject() {
 }
 
 void GameObject::Update(float dt) {
-    for(int i = 0; i < components.size();i++){
+    for(size_t i = 0; i < components.size();i++){
         components[i]->Update(dt);
     }
 }
 
 void GameObject::Render() {
-    for(int i = 0; i < components.size();i++){
+    for(size_t i = 0; i < components.size();i++){
         components[i]->Render();
     }
 }
@@ -41,9 +42,7 @@ void GameObject::AddComponent(Component* cpt) {
 void GameObject::RemoveComponent(Component* cpt) {
     auto it = std::find(components.begin(), components.end(), cpt);
     if (it != components.end()) {
-        //delete *it;
         components.erase(it);  
     }
 }
 
-//Template????
