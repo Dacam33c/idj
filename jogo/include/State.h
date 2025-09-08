@@ -7,13 +7,17 @@
 #include "GameObject.h"
 #include "Sprite.h"
 #include "Music.h"
+#include <vector>
+#include <memory>
 
 class State {
 private:
-    Sprite bg;
+    GameObject bg;
+    GameObject zombie;
     Music music;
     bool quitRequested;
     std::vector<GameObject*> ObjectArray;
+    std::vector<std::unique_ptr<GameObject>> objectArray;
 
 public:
     State();
@@ -22,6 +26,7 @@ public:
     void LoadAssets();
     void Update(float dt);
     void Render();
+    void AddObject(GameObject* go);
 
     bool QuitRequested();
 };

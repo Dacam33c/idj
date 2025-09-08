@@ -3,6 +3,7 @@
 #include <algorithm>
 #include "Component.h"
 
+
 GameObject::GameObject(){
     isDead = false;
 }
@@ -38,11 +39,9 @@ void GameObject::AddComponent(Component* cpt) {
     components.push_back(cpt);
 }
 
-//deletar????
 void GameObject::RemoveComponent(Component* cpt) {
     auto it = std::find(components.begin(), components.end(), cpt);
     if (it != components.end()) {
         components.erase(it);  
     }
 }
-

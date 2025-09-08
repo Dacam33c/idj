@@ -56,18 +56,15 @@ void Game::input(){
     SDL_PollEvent(&event);
 
     //switch (event.type){
-    //    case SDL_QUIT:
-    //        state->QuitRequested();
-    //        break;
     //    //case SDL_KEYDOWN:
     //}
 }
 
-//tickrate do jogo
+
 void Game::update(){
     while(!SDL_TICKS_PASSED(SDL_GetTicks(),last_frame_time + ftt));
     last_frame_time = SDL_GetTicks();
-    state->Update(0);
+    state->Update(5);
     
 }
 

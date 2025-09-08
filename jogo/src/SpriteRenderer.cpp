@@ -1,0 +1,44 @@
+#include "SpriteRenderer.h"
+#include <iostream>
+#include <string>
+
+SpriteRenderer::SpriteRenderer(GameObject& associated)
+    : Component(associated), sprite() {
+}
+
+SpriteRenderer::SpriteRenderer(GameObject& associated, 
+                                 const std::string& file, 
+                                 int frameCountW, 
+                                 int frameCountH)
+    : Component(associated) {
+        sprite.Open(file);
+        sprite.SetFrameCount(frameCountW, frameCountH);
+}
+
+void SpriteRenderer::SetFrameCount(int frameCountW, int frameCountH) {
+    sprite.SetFrameCount(frameCountW, frameCountH);
+}
+
+void SpriteRenderer::Open(const std::string& file) {
+    sprite.Open(file);
+}
+
+void SpriteRenderer::SetFrame(int frame) {
+    sprite.SetFrame(frame);
+}
+
+void SpriteRenderer::Update(float dt) {
+}
+
+void SpriteRenderer::Render() {
+    if (sprite.IsOpen()) {
+
+        associated.box.h = sprite.GetHeight();
+        associated.box.w = sprite.GetWidth();
+
+        sprite.Render((associated.box.x), (associated.box.y),
+                      (associated.box.w), (associated.box.h));
+    } else {
+        std::cout << "Sprite Renderer Render error";
+    }
+}
