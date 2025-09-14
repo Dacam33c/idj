@@ -21,6 +21,8 @@
 
     Sprite::Sprite(const std::string file, int frameCountW = 1, int frameCountH = 1){
         texture=nullptr;
+        this->frameCountW = frameCountW;
+        this->frameCountH = frameCountH;
         Open(file);
         SetClip(0,0,width/frameCountW,height/frameCountH);
     }
@@ -52,7 +54,7 @@
 }
 
     void Sprite::SetClip(int x, int y, int w, int h){
-        clipRect = {x, y, width, height};
+        clipRect = {x, y, w, h};
     }
 
     void Sprite::Render(int x, int y) {
@@ -68,6 +70,7 @@
         Rect.h = clipRect.h;
 
         SDL_RenderCopy(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect);
+
 }
 
     void Sprite::Render(int x, int y, int w, int h){
@@ -83,6 +86,7 @@
         Rect.h = h;
 
         SDL_RenderCopy(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect);
+
     }
 
     void Sprite::SetFrame(int frame){
@@ -108,10 +112,16 @@
     }
 
     int Sprite::GetWidth() const {
+    if(frameCountW == 0) {
+        return width; 
+    }
     return width/frameCountW;
     }
 
     int Sprite::GetHeight() const{
+    if(frameCountH == 0) {
+        return height;
+    }
         return height/frameCountH;
     }
 

@@ -46,6 +46,10 @@
         "xutility": "cpp",
         "vector": "cpp",
         "component.h": "c",
-        "spriterenderer": "c"
+        "spriterenderer": "c",
+        "fstream": "cpp",
+        "list": "cpp",
+        "unordered_map": "cpp",
+        "xhash": "cpp"
     }
 }

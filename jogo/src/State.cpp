@@ -1,12 +1,18 @@
 #include "State.h"
 #include <SDL2/SDL.h>
 #include <iostream>
+#include <string>
 #include "Game.h"
 #include "SpriteRenderer.h"
 #include "Zombie.h"
+#include "TileMap.h"
+#include "Component.h"
 
-State::State() {
+State::State()
+{   
     quitRequested = false;
+
+    
 }
 
 State::~State() {
@@ -14,9 +20,15 @@ State::~State() {
 }
 
 void State::LoadAssets() {
+    tiles = new GameObject();
+    tiles->box.x = 0;
+    tiles->box.y = 0;
+    tiles->AddComponent(new TileMap(*tiles, "recursos/map.txt", new TileSet(64, 64,std::string("recursos/Tileset.png"))));
+
+    AddObject(tiles);
 
     bg.AddComponent(new SpriteRenderer(bg, "recursos/Background.png",1,1));
-    AddObject(&bg);
+    //AddObject(&bg);
 
     zombie.AddComponent(new Zombie(zombie));
     AddObject(&zombie);

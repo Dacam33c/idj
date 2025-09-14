@@ -321,7 +321,8 @@ dep/State.d bin/State.o: src/State.cpp include/State.h include/Sprite.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc \
  include/Game.h include/state.h include/SpriteRenderer.h \
- include/Component.h include/Zombie.h
+ include/Component.h include/Zombie.h include/TileMap.h include/TileSet.h \
+ include/Component.h
 include/State.h:
 include/Sprite.h:
 include/SDL_include.h:
@@ -675,3 +676,6 @@ include/state.h:
 include/SpriteRenderer.h:
 include/Component.h:
 include/Zombie.h:
+include/TileMap.h:
+include/TileSet.h:
+include/Component.h:

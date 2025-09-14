@@ -19,6 +19,8 @@ private:
     std::vector<GameObject*> ObjectArray;
     std::vector<std::unique_ptr<GameObject>> objectArray;
 
+    GameObject* tiles;
+
 public:
     State();
     ~State();
