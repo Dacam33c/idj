@@ -7,12 +7,24 @@
 #include <string>
 
     Sprite::Sprite(){
-        texture= nullptr;
+        texture= nullptr; 
+        frameCountH = 0;
+        frameCountW = 0;
     }
 
     Sprite::Sprite(const std::string file){
         texture=nullptr;
+        frameCountH = 0;
+        frameCountW = 0;
         Open(file);
+    }
+
+    Sprite::Sprite(const std::string file, int frameCountW = 1, int frameCountH = 1){
+        texture=nullptr;
+        this->frameCountW = frameCountW;
+        this->frameCountH = frameCountH;
+        Open(file);
+        SetClip(0,0,width/frameCountW,height/frameCountH);
     }
 
     Sprite::~Sprite(){
@@ -40,8 +52,9 @@
     }
     SetClip(0, 0, width, height);
 }
+
     void Sprite::SetClip(int x, int y, int w, int h){
-        clipRect = {0, 0, width, height};
+        clipRect = {x, y, w, h};
     }
 
     void Sprite::Render(int x, int y) {
@@ -57,18 +70,59 @@
         Rect.h = clipRect.h;
 
         SDL_RenderCopy(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect);
+
 }
 
     void Sprite::Render(int x, int y, int w, int h){
+        if (texture == nullptr) {
+            std::cout << "erro render";
+           return;
+        }
 
+        SDL_Rect Rect;
+        Rect.x = x;
+        Rect.y = y;
+        Rect.w = w;
+        Rect.h = h;
+
+        SDL_RenderCopy(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect);
+
+    }
+
+    void Sprite::SetFrame(int frame){
+        if(frameCountW == 0 || frameCountH == 0){
+            std::cout << "set frame error";
+            return;
+        } 
+        if(frameCountW > 0 && frameCountH > 0){
+            int frameX = frame % frameCountW;
+            int frameY = frame / frameCountW;
+            clipRect.x = frameX * (width / frameCountW);
+            clipRect.y = frameY * (height / frameCountH);
+            clipRect.w = width / frameCountW;
+            clipRect.h = height / frameCountH;
+        }
+    }
+
+    void Sprite::SetFrameCount(int frameCountW, int frameCountH){
+        this->frameCountW = frameCountW;
+        this->frameCountH = frameCountH;
+        clipRect.w = width / frameCountW;
+        clipRect.h = height / frameCountH;
     }
 
     int Sprite::GetWidth() const {
-    return width;
+    if(frameCountW == 0) {
+        return width; 
+    }
+    return width/frameCountW;
     }
 
     int Sprite::GetHeight() const{
+    if(frameCountH == 0) {
         return height;
+    }
+        return height/frameCountH;
     }
 
     bool Sprite::IsOpen() const{

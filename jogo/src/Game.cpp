@@ -1,11 +1,9 @@
 #include <Game.h>
 #include <iostream>
 using namespace std;
-#include "Sprite.h"
 
 SDL_Renderer* renderer = nullptr;
 SDL_Window* window = nullptr;
-int runing = 0;
 int last_frame_time = 0;
 int fps = 30;
 int ftt = 33;
@@ -57,31 +55,25 @@ void Game::input(){
     SDL_Event event;
     SDL_PollEvent(&event);
 
-    switch (event.type){
-        case SDL_QUIT:
-            runing = 0;
-            break;
-        //case SDL_KEYDOWN:
-    }
+    //switch (event.type){
+    //    //case SDL_KEYDOWN:
+    //}
 }
 
-//tickrate do jogo
+
 void Game::update(){
     while(!SDL_TICKS_PASSED(SDL_GetTicks(),last_frame_time + ftt));
     last_frame_time = SDL_GetTicks();
-    render();
+    state->Update(5);
     
 }
 
 void Game::render() {
-    SDL_RenderClear(renderer);
-
-    sprite.Render(0,0);
-    SDL_RenderPresent(renderer);
+    state->Render();
 }
 
 void Game::setup(){
-    
+
 }
 //DESTRUIR NA ORDEM OPOSTA QUE CRIOU
 void Game::destroy_window(){
@@ -94,10 +86,8 @@ void Game::destroy_window(){
 }
 
 Game::Game() {
-
-    runing = init_window();
+    init_window();
     init_audio();
-    setup();
 }
 
 Game::~Game() {
@@ -106,14 +96,13 @@ Game::~Game() {
 
 //loop
 int Game::Run() {
-    sprite.Open("recursos/Background.png");
-    music.Open("recursos/BGM.wav");
-    music.Play();
- 
+    state = new State();
+    state->LoadAssets();
 
-    while(runing){
+    while(!state->QuitRequested()){
         input();
         update();
+        render();
     }
 
     destroy_window();
