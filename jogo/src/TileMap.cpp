@@ -1,8 +1,9 @@
 #include "TileMap.h"
 #include <fstream>
-#include <iostream> 
+#include <iostream>
+#include <string>
 
-TileMap::TileMap(GameObject& associated, const std::string& file, TileSet* tileSet)
+TileMap::TileMap(GameObject& associated,const std::string& file, TileSet* tileSet)
     : Component(associated), tileSet(tileSet) 
     {
         mapWidth = 0;
@@ -18,16 +19,22 @@ void TileMap::Load(const std::string& file) {
         return;
     }
 
-    infile >> mapWidth >> mapHeight >> mapDepth;
-    std::cout << "mapWidth: " << mapWidth << ", mapHeight: " << mapHeight << ", mapDepth: " << mapDepth << "\n";
+    std::string x;
+    std::getline(infile,x,',');
+    mapWidth = std::stoi(x);
+    std::getline(infile,x,',');
+    mapHeight = std::stoi(x);
+    std::getline(infile,x,',');
+    mapDepth = std::stoi(x);
+
     tileMatrix.resize(mapWidth * mapHeight * mapDepth);
 
     for (int z = 0; z < mapDepth; ++z) {
         for (int y = 0; y < mapHeight; ++y) {
             for (int x = 0; x < mapWidth; ++x) {
-                int value;
-                infile >> value;
-                tileMatrix[x + y * mapWidth + z * mapWidth * mapHeight] = value;
+                std::string value;
+                std::getline(infile,value,',');
+                tileMatrix[x + y * mapWidth + z * mapWidth * mapHeight] = std::stoi(value);
             }
         }
     }
