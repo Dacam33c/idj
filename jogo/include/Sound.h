@@ -21,7 +21,6 @@ class Sound{
         private:
         int channel;
         Mix_Chunk* chunk;
-
 };
 
 
