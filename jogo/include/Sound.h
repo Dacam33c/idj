@@ -13,7 +13,7 @@ class Sound{
         Sound(const std::string& file);
         ~Sound();
 
-        void Play(int times = 1);
+        void Play(int times);
         void Stop();
         void Open(const std::string& file);
         bool IsOpen();
@@ -22,7 +22,5 @@ class Sound{
         int channel;
         Mix_Chunk* chunk;
 };
-
-
 
 #endif

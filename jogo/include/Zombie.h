@@ -6,6 +6,7 @@
 #include "SDL_include.h"
 #include "GameObject.h"
 #include "Component.h"
+#include "Sound.h"
 
 class Zombie : public Component {
     public:
@@ -17,6 +18,8 @@ class Zombie : public Component {
 
         private:
         int hp;
+        Sound sound;
+        bool dead = false;
 
 };
 

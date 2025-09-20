@@ -257,7 +257,7 @@ dep/Zombie.d bin/Zombie.o: src/Zombie.cpp include/Zombie.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cerrno \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/charconv.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.tcc \
- include/Component.h include/SpriteRenderer.h \
+ include/Component.h include/Sound.h include/SpriteRenderer.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h \
@@ -312,7 +312,7 @@ dep/Zombie.d bin/Zombie.o: src/Zombie.cpp include/Zombie.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/aligned_buffer.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h \
- include/Animation.h
+ include/Animation.h include/Sound.h
 include/Zombie.h:
 include/SDL_include.h:
 C:/SDL2/include/SDL2/SDL_image.h:
@@ -599,6 +599,7 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cerrno:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/charconv.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.tcc:
 include/Component.h:
+include/Sound.h:
 include/SpriteRenderer.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream:
@@ -655,3 +656,4 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/aligned_buffer.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h:
 include/Animation.h:
+include/Sound.h:

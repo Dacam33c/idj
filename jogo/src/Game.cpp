@@ -1,5 +1,6 @@
 #include <Game.h>
 #include <iostream>
+#include "Resources.h"
 using namespace std;
 
 SDL_Renderer* renderer = nullptr;
@@ -104,6 +105,9 @@ int Game::Run() {
         update();
         render();
     }
+    Resources::ClearImages();
+    Resources::ClearMusics();
+    Resources::ClearSounds();
 
     destroy_window();
 

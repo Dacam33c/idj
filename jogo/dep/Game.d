@@ -318,7 +318,14 @@ dep/Game.d bin/Game.o: src/Game.cpp include/Game.h include/state.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_ios.tcc \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.tcc \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc \
+ include/Resources.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/unordered_map \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/unordered_map.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable_policy.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h
 include/Game.h:
 include/state.h:
 include/Sprite.h:
@@ -667,3 +674,10 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_ios.tcc:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.tcc:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc:
+include/Resources.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/unordered_map:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/unordered_map.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable_policy.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h:

@@ -5,6 +5,7 @@
 #include "Game.h"
 #include <iostream>
 #include <string>
+#include "Resources.h"
 
     Sprite::Sprite(){
         texture= nullptr; 
@@ -28,17 +29,13 @@
     }
 
     Sprite::~Sprite(){
-        SDL_DestroyTexture(texture);
-        texture = nullptr;
+
     }
 
     void Sprite::Open(std::string file) {
-        if (texture != nullptr) {
-        SDL_DestroyTexture(texture);
-        texture = nullptr;
-    }
 
-        texture = IMG_LoadTexture(Game::GetInstance()->GetRenderer(), file.c_str());
+        texture = Resources::GetImage(file);
+
         if (!texture) {
             std::cout << "Erro textura";
         }
@@ -46,7 +43,6 @@
         if (SDL_QueryTexture(texture, nullptr, nullptr, &width, &height) != 0) {
             std::cout << "Erro textura 2";
 
-            SDL_DestroyTexture(texture);
             texture = nullptr;
             return;
     }

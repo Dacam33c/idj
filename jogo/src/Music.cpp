@@ -4,6 +4,7 @@
 #include "SDL_include.h"
 #include <string>
 #include <iostream>
+#include "Resources.h"
 
     Music::Music(){
         music = nullptr; 
@@ -15,7 +16,7 @@
     }
 
     Music::~Music(){
-        Mix_FreeMusic(music);
+
     }
 
     void Music::Play(int times){
@@ -27,7 +28,7 @@
     }
 
     void Music::Open(std::string file){
-        music = Mix_LoadMUS(file.c_str());
+        music = Resources::GetMusic(file);
         if(!music){
             std::cout << "erro na musica";
         }
