@@ -1,4 +1,5 @@
 #include "InputManager.h"
+#include <iostream>
 
 // Singleton
 InputManager& InputManager::GetInstance() {
@@ -29,48 +30,52 @@ InputManager::~InputManager() {
 }
 
 void InputManager::Update(){
-    SDL_Event evento;
-    SDL_PollEvent(&evento);
     updateCounter++;
+
     SDL_GetMouseState(&mouseX, &mouseY);
+
     quitRequested = false;
 
-    switch(evento.type) {
-        case SDL_KEYDOWN:
-            if(evento.key.repeat != 1){
+    SDL_Event evento;
+    while(SDL_PollEvent(&evento)) {
+        switch(evento.type) {
+            case SDL_KEYDOWN:
+                if(evento.key.repeat != 1){
+                    if(evento.key.keysym.sym <= 0x7F){
+                        std::cout << "tecla: " << evento.key.keysym.sym << "\n";
+                        keyState[evento.key.keysym.sym] = true;
+                        keyUpdate[evento.key.keysym.sym] = updateCounter;
+                    }
+                    else{
+                        std::cout << "tecla: " << evento.key.keysym.sym << "\n";
+                        keyState[evento.key.keysym.sym - 0x3FFFFF81] = true;
+                        keyUpdate[evento.key.keysym.sym - 0x3FFFFF81] = updateCounter;
+                    }
+                }
+                break;
+            case SDL_KEYUP:
                 if(evento.key.keysym.sym <= 0x7F){
-                    keyState[evento.key.keysym.sym] = true;
+                    keyState[evento.key.keysym.sym] = false;
                     keyUpdate[evento.key.keysym.sym] = updateCounter;
                 }
                 else{
-                    keyState[evento.key.keysym.sym - 0x3FFFFF81] = true;
+                    keyState[evento.key.keysym.sym - 0x3FFFFF81] = false;
                     keyUpdate[evento.key.keysym.sym - 0x3FFFFF81] = updateCounter;
                 }
-            }
-            break;
-        case SDL_KEYUP:
-            if(evento.key.keysym.sym <= 0x7F){
-                keyState[evento.key.keysym.sym] = false;
-                keyUpdate[evento.key.keysym.sym] = updateCounter;
-            }
-            else{
-                keyState[evento.key.keysym.sym - 0x3FFFFF81] = false;
-                keyUpdate[evento.key.keysym.sym - 0x3FFFFF81] = updateCounter;
-            }
-            break;
-        case SDL_MOUSEBUTTONDOWN:
-            mouseState[evento.button.button] = true;
-            mouseUpdate[evento.button.button] = updateCounter;
-            break;
-        case SDL_MOUSEBUTTONUP:
-            mouseState[evento.button.button] = false;
-            mouseUpdate[evento.button.button] = updateCounter;
-            break;
-        case SDL_QUIT:
-            quitRequested = true;
-            break;
+                break;
+            case SDL_MOUSEBUTTONDOWN:
+                mouseState[evento.button.button] = true;
+                mouseUpdate[evento.button.button] = updateCounter;
+                break;
+            case SDL_MOUSEBUTTONUP:
+                mouseState[evento.button.button] = false;
+                mouseUpdate[evento.button.button] = updateCounter;
+                break;
+            case SDL_QUIT:
+                quitRequested = true;
+                break;
+        }
     }
-
 
 }
 

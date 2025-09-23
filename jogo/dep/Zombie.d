@@ -312,7 +312,7 @@ dep/Zombie.d bin/Zombie.o: src/Zombie.cpp include/Zombie.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/aligned_buffer.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h \
- include/Animation.h include/Sound.h
+ include/Animation.h include/Sound.h include/inputManager.h
 include/Zombie.h:
 include/SDL_include.h:
 C:/SDL2/include/SDL2/SDL_image.h:
@@ -657,3 +657,4 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_me
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h:
 include/Animation.h:
 include/Sound.h:
+include/inputManager.h:

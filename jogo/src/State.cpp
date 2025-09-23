@@ -29,17 +29,22 @@ void State::LoadAssets() {
     bg.AddComponent(new SpriteRenderer(bg, "recursos/Background.png",1,1));
     //AddObject(&bg);
 
-    zombie.AddComponent(new Zombie(zombie));
-    AddObject(&zombie);
-    zombie.box.x = 600;
-    zombie.box.y = 450;
-
     music.Open("recursos/BGM.wav");
     music.Play();
 }
 
 void State::Update(float dt) {
     InputManager& inputManager = InputManager::GetInstance();
+
+    inputManager.Update();
+    if(inputManager.KeyPress(32)) {
+        GameObject* zombie = new GameObject();
+        zombie->box.x = inputManager.GetMouseX();
+        zombie->box.y = inputManager.GetMouseY();
+        zombie->AddComponent(new Zombie(*zombie));
+        AddObject(zombie);
+    }
+
     for(int i = 0; i < (int)objectArray.size(); i++) {
         objectArray[i]->Update(dt);
     }

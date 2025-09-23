@@ -14,6 +14,7 @@ class Rect{
 
         Rect(float posx, float posy, float height, float width);
         Rect();
+        bool Contains(float in_x, float in_y);
 };
 
 

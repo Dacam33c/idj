@@ -3,6 +3,7 @@
 #include <iostream>
 #include "Animator.h"
 #include "Sound.h"
+#include "inputManager.h"
 
 Zombie::Zombie(GameObject& associated) : Component(associated), hp(100) {
     
@@ -15,21 +16,30 @@ Zombie::Zombie(GameObject& associated) : Component(associated), hp(100) {
     associated.AddComponent(animator);
     animator->SetAnimation("walking");
 
-    sound.Open("Recursos/Dead.wav");
-
+    
 }
 
 void Zombie::damage(int damage) {
     hp -= damage;
+    sound.Open("Recursos/Hit0.wav");
+    this->sound.Play(1);
+
     if (hp <= 0 && !dead) {
         dead = true;
         associated.GetComponent<Animator>()->SetAnimation("dead");
+        sound.Open("Recursos/Dead.wav");
         this->sound.Play(1);
     }
 }
 
 void Zombie::Update(float dt) {
-    damage(1); //temporario
+    InputManager& inputManager = InputManager::GetInstance();
+    if(!dead){
+        if(inputManager.MouseRelease(LEFT_MOUSE_BUTTON)) {
+            if(associated.box.Contains((float)inputManager.GetMouseX(), (float)inputManager.GetMouseY()))
+            damage(30);
+        }
+    }
 }
 
 void Zombie::Render() {

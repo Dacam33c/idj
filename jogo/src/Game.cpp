@@ -103,7 +103,6 @@ int Game::Run() {
     InputManager& inputManager = InputManager::GetInstance();
 
     while(!state->QuitRequested()){
-        input();
         inputManager.Update();
         update();
         render();

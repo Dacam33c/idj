@@ -18,3 +18,10 @@ Rect::Rect(float posx, float posy, float height, float width){
     h = height;
     w = width;
 }
+
+bool Rect::Contains(float in_x, float in_y){
+    if ( this->x <= in_x && in_x <= this->x + this->w && this->y <= in_y && in_y <= this->y + this->h){
+        return true;
+    }
+    return false;
+}
