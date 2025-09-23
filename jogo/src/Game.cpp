@@ -1,6 +1,7 @@
 #include <Game.h>
 #include <iostream>
 #include "Resources.h"
+#include "InputManager.h"
 using namespace std;
 
 SDL_Renderer* renderer = nullptr;
@@ -99,9 +100,11 @@ Game::~Game() {
 int Game::Run() {
     state = new State();
     state->LoadAssets();
+    InputManager& inputManager = InputManager::GetInstance();
 
     while(!state->QuitRequested()){
         input();
+        inputManager.Update();
         update();
         render();
     }

@@ -7,12 +7,11 @@
 #include "Zombie.h"
 #include "TileMap.h"
 #include "Component.h"
+#include "Inputmanager.h"
 
 State::State()
 {   
     quitRequested = false;
-
-    
 }
 
 State::~State() {
@@ -40,10 +39,11 @@ void State::LoadAssets() {
 }
 
 void State::Update(float dt) {
+    InputManager& inputManager = InputManager::GetInstance();
     for(int i = 0; i < (int)objectArray.size(); i++) {
         objectArray[i]->Update(dt);
     }
-    if (SDL_QuitRequested()) {
+    if (inputManager.QuitRequested() || inputManager.KeyPress(ESCAPE_KEY)) {
         quitRequested = true;
     }
 
@@ -55,7 +55,7 @@ void State::Update(float dt) {
     }
 }
 
-void State::Render() {        
+void State::Render() { 
     SDL_RenderClear(Game::GetInstance()->GetRenderer());
 
     for(int i = 0; i < (int)objectArray.size(); i++) {

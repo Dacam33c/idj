@@ -325,7 +325,8 @@ dep/Game.d bin/Game.o: src/Game.cpp include/Game.h include/state.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable_policy.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h \
+ include/InputManager.h
 include/Game.h:
 include/state.h:
 include/Sprite.h:
@@ -681,3 +682,4 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable_policy.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h:
+include/InputManager.h:
