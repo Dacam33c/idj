@@ -103,6 +103,7 @@ int Game::Run() {
     InputManager& inputManager = InputManager::GetInstance();
 
     while(!state->QuitRequested()){
+        CalculateDeltaTime();
         inputManager.Update();
         update();
         render();
@@ -130,4 +131,13 @@ Game* Game::GetInstance() {
         instance = new Game();
     }
     return instance;
+}
+
+void Game::CalculateDeltaTime() {
+    dt = (SDL_GetTicks() - frameStart) / 1000.0;
+    frameStart = SDL_GetTicks();
+}
+
+float Game::GetDeltaTime() {
+    return dt;
 }

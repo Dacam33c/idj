@@ -16,6 +16,9 @@ private:
     std::string title;
     int width;
     int height;
+    int frameStart;
+    float dt;
+    void CalculateDeltaTime();
     State* state;
     static Game* instance;
     SDL_Renderer* renderer;
@@ -37,6 +40,7 @@ private:
     Game();
 
 public:
+    float GetDeltaTime();
     SDL_Renderer* GetRenderer();
     static Game* GetInstance();
     int Run();    
