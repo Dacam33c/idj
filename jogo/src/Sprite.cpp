@@ -6,6 +6,8 @@
 #include <iostream>
 #include <string>
 #include "Resources.h"
+#include "Camera.h"
+#include "Vec2.h"
 
     Sprite::Sprite(){
         texture= nullptr; 
@@ -58,7 +60,7 @@
             std::cout << "erro render";
            return;
         }
-
+        
         SDL_Rect Rect;
         Rect.x = x;
         Rect.y = y;
@@ -76,8 +78,8 @@
         }
 
         SDL_Rect Rect;
-        Rect.x = x;
-        Rect.y = y;
+        Rect.x = x - Camera::pos.x;
+        Rect.y = y - Camera::pos.y;
         Rect.w = w;
         Rect.h = h;
 

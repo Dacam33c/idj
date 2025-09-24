@@ -8,6 +8,7 @@
 #include "TileMap.h"
 #include "Component.h"
 #include "Inputmanager.h"
+#include "Camera.h"
 
 State::State()
 {   
@@ -34,6 +35,7 @@ void State::LoadAssets() {
 }
 
 void State::Update(float dt) {
+    Camera::Update(5);
     InputManager& inputManager = InputManager::GetInstance();
 
     inputManager.Update();
