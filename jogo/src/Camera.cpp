@@ -26,26 +26,20 @@ void Camera::Update(float dt){
     
 
     InputManager& input = InputManager::GetInstance();
-
-    if(input.IsKeyDown(100)){
+    if(input.IsKeyDown(RIGHT_ARROW_KEY)){
         speed.x = dt;
-        std::cout << pos.x; 
-        std::cout << " ";
-        std::cout << pos.y;
     }
-    else if(input.IsKeyDown(97)){
+    else if(input.IsKeyDown(LEFT_ARROW_KEY)){
         speed.x = -dt;
     }
     else{
         speed.x = 0;
     };
-
-    
-
-    if(input.IsKeyDown(119)){
+    if(input.IsKeyDown(UP_ARROW_KEY)){
         speed.y = -dt;
     }
-    else if(input.IsKeyDown(115)){
+    
+    else if(input.IsKeyDown(DOWN_ARROW_KEY)){
         speed.y = dt;
     }
     else {

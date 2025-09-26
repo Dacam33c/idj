@@ -96,6 +96,9 @@ bool InputManager::MouseRelease(int button) {
 }
 
 bool InputManager::IsKeyDown(int key) {
+    if(key > 0x7F){
+        key -= 0x3FFFFF81;
+    }
     return keyState[key];
 }
 

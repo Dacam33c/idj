@@ -4,6 +4,7 @@
 #include "Animator.h"
 #include "Sound.h"
 #include "inputManager.h"
+#include "Camera.h"
 
 Zombie::Zombie(GameObject& associated) : Component(associated), hp(100) {
     
@@ -36,7 +37,7 @@ void Zombie::Update(float dt) {
     InputManager& inputManager = InputManager::GetInstance();
     if(!dead){
         if(inputManager.MouseRelease(LEFT_MOUSE_BUTTON)) {
-            if(associated.box.Contains((float)inputManager.GetMouseX(), (float)inputManager.GetMouseY()))
+            if(associated.box.Contains((float)inputManager.GetMouseX() + Camera::pos.x, (float)inputManager.GetMouseY() + Camera::pos.y))
             damage(30);
         }
     }

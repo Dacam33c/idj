@@ -20,29 +20,31 @@ State::~State() {
 }
 
 void State::LoadAssets() {
+
+    SpriteRenderer* bgSprite = new SpriteRenderer(bg, "recursos/Background.png",1,1);
+    bgSprite->SetFollow();
+    bg.AddComponent(bgSprite);
+    AddObject(&bg);
+
     tiles = new GameObject();
     tiles->box.x = 0;
     tiles->box.y = 0;
     tiles->AddComponent(new TileMap(*tiles, "recursos/map.txt", new TileSet(64, 64,std::string("recursos/Tileset.png"))));
-
     AddObject(tiles);
-
-    bg.AddComponent(new SpriteRenderer(bg, "recursos/Background.png",1,1));
-    //AddObject(&bg);
 
     music.Open("recursos/BGM.wav");
     music.Play();
 }
 
 void State::Update(float dt) {
-    Camera::Update(5);
+    Camera::Update(10);
     InputManager& inputManager = InputManager::GetInstance();
 
     inputManager.Update();
     if(inputManager.KeyPress(32)) {
         GameObject* zombie = new GameObject();
-        zombie->box.x = inputManager.GetMouseX();
-        zombie->box.y = inputManager.GetMouseY();
+        zombie->box.x = inputManager.GetMouseX() + Camera::pos.x;
+        zombie->box.y = inputManager.GetMouseY() + Camera::pos.y;
         zombie->AddComponent(new Zombie(*zombie));
         AddObject(zombie);
     }

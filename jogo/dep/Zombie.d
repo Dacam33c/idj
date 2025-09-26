@@ -229,7 +229,8 @@ dep/Zombie.d bin/Zombie.o: src/Zombie.cpp include/Zombie.h \
  C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/c++/limits \
  C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/c++/bits/unordered_map.h \
  C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/c++/bits/erase_if.h \
- include/Animation.h include/Sound.h include/inputManager.h
+ include/Animation.h include/Sound.h include/inputManager.h \
+ include/Camera.h include/Vec2.h
 include/Zombie.h:
 include/SDL_include.h:
 C:/SDL2/include/SDL2/SDL_image.h:
@@ -503,3 +504,5 @@ C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/c++/bits/erase_if.h:
 include/Animation.h:
 include/Sound.h:
 include/inputManager.h:
+include/Camera.h:
+include/Vec2.h:

@@ -42,3 +42,7 @@ void SpriteRenderer::Render() {
         std::cout << "Sprite Renderer Render error";
     }
 }
+
+void SpriteRenderer::SetFollow() {
+    sprite.cameraFollower = true;
+}

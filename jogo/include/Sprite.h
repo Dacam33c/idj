@@ -26,6 +26,8 @@ public:
     int GetHeight() const;
     bool IsOpen() const;
 
+    bool cameraFollower;
+
 private:
     SDL_Texture* texture;
     int width;

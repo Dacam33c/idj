@@ -13,6 +13,7 @@
         texture= nullptr; 
         frameCountH = 0;
         frameCountW = 0;
+        cameraFollower = false;
     }
 
     Sprite::Sprite(const std::string file){
@@ -20,6 +21,8 @@
         frameCountH = 0;
         frameCountW = 0;
         Open(file);
+        cameraFollower = false;
+
     }
 
     Sprite::Sprite(const std::string file, int frameCountW = 1, int frameCountH = 1){
@@ -28,6 +31,8 @@
         this->frameCountH = frameCountH;
         Open(file);
         SetClip(0,0,width/frameCountW,height/frameCountH);
+        cameraFollower = false;
+
     }
 
     Sprite::~Sprite(){
@@ -60,10 +65,18 @@
             std::cout << "erro render";
            return;
         }
-        
+
         SDL_Rect Rect;
-        Rect.x = x;
-        Rect.y = y;
+
+
+        if(cameraFollower){
+            Rect.x = x;
+            Rect.y = y;
+        }else{
+            Rect.x = x - Camera::pos.x;
+            Rect.y = y - Camera::pos.y;
+        }
+        
         Rect.w = clipRect.w;
         Rect.h = clipRect.h;
 
@@ -78,8 +91,15 @@
         }
 
         SDL_Rect Rect;
-        Rect.x = x - Camera::pos.x;
-        Rect.y = y - Camera::pos.y;
+
+
+        if(cameraFollower){
+            Rect.x = x;
+            Rect.y = y;
+        }else{
+            Rect.x = x - Camera::pos.x;
+            Rect.y = y - Camera::pos.y;
+        }
         Rect.w = w;
         Rect.h = h;
 
