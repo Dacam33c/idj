@@ -17,3 +17,7 @@ void Component::Update(float dt) {}
 void Component::Render() {
     
 }
+
+void Component::Start() {
+    
+}

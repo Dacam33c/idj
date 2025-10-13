@@ -17,7 +17,8 @@ private:
     Music music;
     bool quitRequested;
     std::vector<GameObject*> ObjectArray;
-    std::vector<std::unique_ptr<GameObject>> objectArray;
+    bool started = false;
+    std::vector<std::shared_ptr<GameObject>> objectArray;
 
     GameObject* tiles;
 
@@ -28,9 +29,13 @@ public:
     void LoadAssets();
     void Update(float dt);
     void Render();
-    void AddObject(GameObject* go);
 
     bool QuitRequested();
+
+    void Start();
+    std::weak_ptr<GameObject> AddObject(GameObject* go);
+    std::weak_ptr<GameObject> GetObjectPtr(GameObject* go);
+
 };
 
 #endif

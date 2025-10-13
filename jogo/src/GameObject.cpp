@@ -37,11 +37,23 @@ void GameObject::RequestDelete() {
 
 void GameObject::AddComponent(Component* cpt) {
     components.push_back(cpt);
+    if(started) {
+        cpt->Start();
+    }
 }
 
 void GameObject::RemoveComponent(Component* cpt) {
     auto it = std::find(components.begin(), components.end(), cpt);
     if (it != components.end()) {
         components.erase(it);  
+    }
+}
+
+void GameObject::Start() {
+    if(!started) {
+        for(size_t i = 0; i < components.size();i++){
+            components[i]->Start();
+        }
+        started = true;
     }
 }

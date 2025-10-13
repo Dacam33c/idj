@@ -21,6 +21,8 @@ public:
     void AddComponent(Component* cpt);
     void RemoveComponent(Component* cpt);
 
+    void Start();
+
     Rect box;
 
 template<typename T>
@@ -38,6 +40,7 @@ T* GetComponent(){
 private:
     std::vector<Component*> components;
     bool isDead;
+    bool started = false;
 };
 
 #endif

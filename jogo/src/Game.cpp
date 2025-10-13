@@ -101,6 +101,8 @@ int Game::Run() {
     state = new State();
     state->LoadAssets();
     InputManager& inputManager = InputManager::GetInstance();
+    
+    state->Start();
 
     while(!state->QuitRequested()){
         CalculateDeltaTime();
