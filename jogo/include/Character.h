@@ -12,6 +12,7 @@
 #include <string>
 #include <memory>
 #include <queue>
+#include "Timer.h"
 
 class Character : public Component{
     public:
@@ -21,13 +22,20 @@ class Character : public Component{
         void Start() override;
         void Update(float dt) override;
         void Render() override;
-        class command{};
-        void Issue(command task);
+        class Command{
+            public:
+                enum CommandType {MOVE, SHOOT};
+                CommandType type;
+                Vec2 pos;
+
+                Command(CommandType type, float x, float y) {}
+        };
+        void Issue(Command task);
         Character* player;
 
     private:
         std::weak_ptr<GameObject> gun;
-        std::queue<command> taskQ;
+        std::queue<Command> taskQ;
         Vec2 speed;
         float linearSpeed;
         int hp;
