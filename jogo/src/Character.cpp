@@ -4,6 +4,7 @@
 #include "Animator.h"
 #include "Sound.h"
 #include "Gun.h"
+#include "Game.h"
 
 Character::Character(GameObject& associated, std::string Sprite) : Component(associated){
     hp = 100;
@@ -22,6 +23,7 @@ Character::Character(GameObject& associated, std::string Sprite) : Component(ass
     animator->SetAnimation("idle");
 }
 
+
 Character::~Character(){
     if(player == this){
         player = nullptr;
@@ -29,7 +31,43 @@ Character::~Character(){
 }
 
 void Character::Start(){
-    std::shared_ptr<GameObject> gun = std::make_shared<GameObject>();
-
+    GameObject* gun = new GameObject();
+    gun->box.x = associated.box.x;
+    gun->box.y = associated.box.y;
+    gun->AddComponent(new Gun(*gun, this)); //mudança de shared_ptr para ponteiro simples
+    Game::GetInstance()->GetState()->AddObject(gun);
     
+}
+
+void Character::Update(float dt){
+
+    if(!taskQ.empty()){
+        Command currentTask = taskQ.front();
+        if(currentTask.type == Command::MOVE){
+            Vec2 direction = Vec2(currentTask.pos.x - associated.box.x, currentTask.pos.y -  associated.box.y);
+            speed = direction;
+            if(hp > 0){
+                animator->SetAnimation("walking");
+            }
+        }
+        else{
+            animator->SetAnimation("idle");
+        
+            if(currentTask.type == Command::SHOOT){
+                gun.lock()->GetComponent<Gun>()->Shoot(currentTask.pos);
+            }
+        }
+
+        taskQ.pop();
+
+        if(hp <= 0){
+            deathTimer.Update(dt);
+            if(deathTimer.Get() > 3){
+                associated.RequestDelete();
+            }
+        }
+
+        
+    }
+
 }

@@ -16,7 +16,7 @@
 
 class Gun : public Component{
     public:
-        Gun(GameObject& associated, std::weak_ptr<GameObject> character);
+        Gun(GameObject& associated, Character* character);
         void Update(float dt) override;
         void Shoot(Vec2 target);
         void Render() override;
@@ -26,7 +26,7 @@ class Gun : public Component{
             Sound reloadSound;
             int cooldownState;
             Timer cdTimer;
-            std::weak_ptr<GameObject> character;
+            Character* character;
             float angle;
 };
 

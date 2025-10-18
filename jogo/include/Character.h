@@ -27,8 +27,10 @@ class Character : public Component{
                 enum CommandType {MOVE, SHOOT};
                 CommandType type;
                 Vec2 pos;
-
-                Command(CommandType type, float x, float y) {}
+                Command(CommandType type, float x, float y) {
+                    this->type = type;
+                    this->pos = Vec2(x,y);
+                }
         };
         void Issue(Command task);
         Character* player;
@@ -40,6 +42,7 @@ class Character : public Component{
         float linearSpeed;
         int hp;
         Timer deathTimer;
+        Animator* animator;
 };
 
 #endif

@@ -23,7 +23,7 @@ private:
     static Game* instance;
     SDL_Renderer* renderer;
     SDL_Window* window;
-    State* GetState();
+    
 
     Sprite sprite;
     Music music;
@@ -44,6 +44,7 @@ public:
     SDL_Renderer* GetRenderer();
     static Game* GetInstance();
     int Run();    
+    State* GetState();
 };
 
 #endif

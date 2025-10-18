@@ -4,7 +4,7 @@ Timer::Timer() {
     time = 0;
 }
 
-void Timer::update(float dt) {
+void Timer::Update(float dt) {
     time += dt;
 }
 

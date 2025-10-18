@@ -8,7 +8,7 @@
 class Timer {
     public:
         Timer();
-        void update(float dt);
+        void Update(float dt);
         void restart();
         float Get();
   

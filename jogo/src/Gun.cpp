@@ -5,8 +5,8 @@
 #include "Character.h"
 #include "Animator.h"
 
-Gun::Gun(GameObject& associated, std::weak_ptr<GameObject> character) : Component(associated), character(character){
-    this->angle = angle;
+//troquei de shared_ptr para ponteiro simples
+Gun::Gun(GameObject& associated, Character* character) : Component(associated), character(character){
     this->cooldownState = 0;
     this->cdTimer = Timer();
 
