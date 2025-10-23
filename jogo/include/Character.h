@@ -13,6 +13,10 @@
 #include <memory>
 #include <queue>
 #include "Timer.h"
+#include "Animator.h"
+#include "Animation.h"
+#include "Gun.h"
+#include "Character.h"
 
 class Character : public Component{
     public:
@@ -33,7 +37,11 @@ class Character : public Component{
                 }
         };
         void Issue(Command task);
+
         Character* player;
+
+        bool IsDead();
+        Rect GetBox(){ return associated.box; }
 
     private:
         std::weak_ptr<GameObject> gun;
@@ -44,5 +52,6 @@ class Character : public Component{
         Timer deathTimer;
         Animator* animator;
 };
+
 
 #endif

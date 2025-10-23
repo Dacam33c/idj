@@ -1,8 +1,8 @@
 #include <Game.h>
 #include <iostream>
-#include "Resources.h"
-#include "InputManager.h"
 using namespace std;
+#include "Inputmanager.h"
+#include "Resources.h"
 
 SDL_Renderer* renderer = nullptr;
 SDL_Window* window = nullptr;
@@ -64,10 +64,9 @@ void Game::input(){
 
 
 void Game::update(){
-    while(!SDL_TICKS_PASSED(SDL_GetTicks(),last_frame_time + ftt));
+    while(!SDL_TICKS_PASSED(SDL_GetTicks(),last_frame_time + ftt)){};
     last_frame_time = SDL_GetTicks();
-    state->Update(5);
-    
+    state->Update(GetDeltaTime());
 }
 
 void Game::render() {
@@ -136,10 +135,11 @@ Game* Game::GetInstance() {
 }
 
 void Game::CalculateDeltaTime() {
-    dt = (SDL_GetTicks() - frameStart) / 1000.0;
+    dt = (SDL_GetTicks() - frameStart) / 10.0f;
     frameStart = SDL_GetTicks();
 }
 
 float Game::GetDeltaTime() {
     return dt;
+    
 }

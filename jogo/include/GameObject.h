@@ -4,6 +4,7 @@
 #include <vector>
 #include "Rect.h"
 #include "Sprite.h"
+#include "Component.h"
 
 class Collider;
 class Component;

@@ -25,7 +25,7 @@ public:
     int GetWidth() const;
     int GetHeight() const;
     bool IsOpen() const;
-
+    float angle = 0;
     bool cameraFollower;
 
 private:

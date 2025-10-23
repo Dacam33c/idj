@@ -1,10 +1,7 @@
 #include "Character.h"
-#include "SpriteRenderer.h"
-#include <iostream>
-#include "Animator.h"
-#include "Sound.h"
-#include "Gun.h"
 #include "Game.h"
+#include "SpriteRenderer.h" 
+#include "Gun.h"
 
 Character::Character(GameObject& associated, std::string Sprite) : Component(associated){
     hp = 100;
@@ -67,7 +64,14 @@ void Character::Update(float dt){
             }
         }
 
-        
     }
 
+}
+
+bool Character::IsDead(){
+    return hp <= 0;
+}
+
+void Character::Render(){
+    
 }

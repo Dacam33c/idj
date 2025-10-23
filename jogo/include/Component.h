@@ -1,11 +1,10 @@
 #ifndef COMPONENT_H
 #define COMPONENT_H
 
-#include "GameObject.h"
-
 #define INCLUDE_SDL_IMAGE
 #define INCLUDE_SDL_MIXER
 #include "SDL_include.h"
+class GameObject;
 
 class Component {
 public:

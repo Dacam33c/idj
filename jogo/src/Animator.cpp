@@ -1,6 +1,7 @@
 #include "Animator.h"
 #include <iostream>
 #include "SpriteRenderer.h"
+#include "GameObject.h"
 
 Animator::Animator(GameObject& associated) : Component(associated){
     frameStart = 0;

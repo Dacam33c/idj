@@ -9,6 +9,7 @@
 #include "Component.h"
 #include "Inputmanager.h"
 #include "Camera.h"
+#include "Character.h"
 
 State::State()
 {   
@@ -31,6 +32,14 @@ void State::LoadAssets() {
     tiles->box.y = 0;
     tiles->AddComponent(new TileMap(*tiles, "recursos/map.txt", new TileSet(64, 64,std::string("recursos/Tileset.png"))));
     AddObject(tiles);
+
+    GameObject* player = new GameObject();
+    player->box.x = 200;
+    player->box.y = 200;
+    Character* character = new Character(*player, "recursos/Player.png");
+    player->AddComponent(character);
+    character->player = character;
+    AddObject(player);
 
     music.Open("recursos/BGM.wav");
     music.Play();

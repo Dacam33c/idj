@@ -22,6 +22,7 @@ public:
     void SetFrame(int frame);
     void SetFollow();
     bool getFollow();
+    void setAngle(float angle);
 
 
 private:

@@ -13,6 +13,8 @@
 #include "Vec2.h"
 #include "Timer.h"
 #include "Sound.h"
+#include "SpriteRenderer.h"
+class Character;
 
 class Gun : public Component{
     public:
@@ -28,6 +30,8 @@ class Gun : public Component{
             Timer cdTimer;
             Character* character;
             float angle;
+            float angleRad;
+            
 };
 
 #endif

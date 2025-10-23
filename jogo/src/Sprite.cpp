@@ -80,7 +80,12 @@
         Rect.w = clipRect.w;
         Rect.h = clipRect.h;
 
-        SDL_RenderCopy(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect);
+        if(angle == 0){
+                    SDL_RenderCopy(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect);
+        }
+        else{
+            SDL_RenderCopyEx(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect,angle,nullptr,SDL_FLIP_NONE);
+        }
 
 }
 
@@ -103,7 +108,13 @@
         Rect.w = w;
         Rect.h = h;
 
-        SDL_RenderCopy(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect);
+
+        if(angle == 0){
+            SDL_RenderCopy(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect);
+        }
+        else{
+            SDL_RenderCopyEx(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect,angle,nullptr,SDL_FLIP_NONE);
+        }
 
     }
 

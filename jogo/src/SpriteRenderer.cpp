@@ -1,6 +1,7 @@
 #include "SpriteRenderer.h"
 #include <iostream>
 #include <string>
+#include "Game.h"
 
 SpriteRenderer::SpriteRenderer(GameObject& associated)
     : Component(associated), sprite() {
@@ -45,4 +46,9 @@ void SpriteRenderer::Render() {
 
 void SpriteRenderer::SetFollow() {
     sprite.cameraFollower = true;
+}
+
+void SpriteRenderer::setAngle(float angle){
+    std::cout << "angle" << angle << "\n";
+    sprite.angle = angle;
 }
