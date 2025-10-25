@@ -43,6 +43,7 @@ void State::LoadAssets() {
     
     AddObject(player);
 
+
     PlayerController* playerController = new PlayerController(*player);
     player->AddComponent(playerController);
     

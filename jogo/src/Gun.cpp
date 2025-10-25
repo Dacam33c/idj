@@ -78,6 +78,8 @@ void Gun::Update(float dt){
     else if(cooldownState == 3){
         associated.GetComponent<Animator>()->SetAnimation("idle");
     }
+
+
        
 }
 
@@ -86,10 +88,13 @@ void Gun::Render(){
 }
 
 void Gun::Shoot(Vec2 target){
+
+    std::cout << "exit update3" << std::endl;
+
     if(cooldownState != 0){
         return;
     }
     cdTimer.restart();
 
-    shotSound.Play(1);
+    //shotSound.Play(1);
 }

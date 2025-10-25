@@ -22,16 +22,11 @@ void PlayerController::Update(float dt){
      }
      if(inputManager.MousePress(1)){
 
-        std::cout << "atirou" << std::endl;
+
 
         Character::Command comando(Character::Command::SHOOT, inputManager.GetMouseX(), inputManager.GetMouseY());
 
-        std::cout << "atirou2" << std::endl;
-
         associated.GetComponent<Character>()->Issue(comando);
-
-        std::cout << "atirou3" << std::endl;
-        
 
      }
 

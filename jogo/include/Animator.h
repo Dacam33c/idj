@@ -1,6 +1,10 @@
 #ifndef ANIMATOR_H
 #define ANIMATOR_H
 
+#define INCLUDE_SDL_IMAGE
+#define INCLUDE_SDL_MIXER
+#include "SDL_include.h"
+
 #include <string>
 #include <unordered_map>
 #include "Component.h"

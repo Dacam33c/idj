@@ -2,6 +2,7 @@
 #include "Game.h"
 #include "SpriteRenderer.h" 
 #include "Gun.h"
+#include <iostream>
 
 Character::Character(GameObject& associated, std::string Sprite) : Component(associated){
     hp = 100;
@@ -13,11 +14,13 @@ Character::Character(GameObject& associated, std::string Sprite) : Component(ass
     associated.AddComponent(spriteRenderer);
 
     Animator* animator = new Animator(associated);
-    animator->AddAnimation("walking",Animation(0,5,10));
-    animator->AddAnimation("dead",Animation(10,11,0));
-    animator->AddAnimation("idle",Animation(6,9,0));
+    animator->AddAnimation("walking",Animation(0,5,1));
+    animator->AddAnimation("dead",Animation(10,11,1));
+    animator->AddAnimation("idle",Animation(6,9,1));
     associated.AddComponent(animator);
     animator->SetAnimation("idle");
+
+
 }
 
 
@@ -28,19 +31,20 @@ Character::~Character(){
 }
 
 void Character::Start(){
-    GameObject* gun = new GameObject();
-    gun->box.x = associated.box.x;
-    gun->box.y = associated.box.y;
-    gun->AddComponent(new Gun(*gun, this)); //mudança de shared_ptr para ponteiro simples
-    Game::GetInstance()->GetState()->AddObject(gun);
+    GameObject* gunObj = new GameObject();
+    gunObj->box.x = associated.box.x;
+    gunObj->box.y = associated.box.y;
+    gunObj->AddComponent(new Gun(*gunObj, this)); //mudança de shared_ptr para ponteiro simples
+    this->gun = Game::GetInstance()->GetState()->AddObject(gunObj);
     
 }
 
 void Character::Update(float dt){
-
     if(!taskQ.empty()){
         Command currentTask = taskQ.front();
+        
         if(currentTask.type == Command::MOVE){
+
             Vec2 direction = Vec2(currentTask.pos.x - associated.box.x, currentTask.pos.y -  associated.box.y);
             speed = direction;
             if(hp > 0){
@@ -48,10 +52,10 @@ void Character::Update(float dt){
             }
         }
         else{
-            animator->SetAnimation("idle");
-        
             if(currentTask.type == Command::SHOOT){
+                std::cout << "exit update1"  << std::endl;
                 gun.lock()->GetComponent<Gun>()->Shoot(currentTask.pos);
+                std::cout << "exit update2"  << std::endl;
             }
         }
 
@@ -65,6 +69,7 @@ void Character::Update(float dt){
         }
 
     }
+    
 
 }
 

@@ -3,6 +3,8 @@
 #include "SpriteRenderer.h"
 #include "GameObject.h"
 
+#include <iostream>
+
 Animator::Animator(GameObject& associated) : Component(associated){
     frameStart = 0;
     frameEnd = 0;
@@ -27,7 +29,11 @@ void Animator::Update(float dt) {
         currentFrame = frameStart;
     }
 
-    associated.GetComponent<SpriteRenderer>()->SetFrame(currentFrame);
+    if (auto sr = associated.GetComponent<SpriteRenderer>()) {
+        sr->SetFrame(currentFrame);
+    } else {
+        std::cerr << "[Animator] warning: no SpriteRenderer on associated GameObject\n";
+    }
 
 }
 
@@ -35,7 +41,9 @@ void Animator::Render() {
 }
 
 void Animator::SetAnimation(const std::string& name) {
-    auto it = animations.find(name);
+
+    auto it = this->animations.find(name);
+
     if (it != animations.end()) {
         const Animation& a = it->second;
         frameStart   = a.frameStart;

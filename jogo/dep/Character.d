@@ -311,7 +311,31 @@ dep/Character.d bin/Character.o: src/Character.cpp include/Character.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h \
  include/Animation.h include/Gun.h include/Sound.h \
  include/SpriteRenderer.h include/Character.h include/Game.h \
- include/state.h include/Music.h include/SpriteRenderer.h include/Gun.h
+ include/state.h include/Music.h include/SpriteRenderer.h include/Gun.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ios \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ios_base.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/locale_classes.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/locale_classes.tcc \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/system_error \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/error_constants.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/stdexcept \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/streambuf \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/streambuf.tcc \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_ios.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/locale_facets.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cwctype \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/wctype.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/ctype_base.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/streambuf_iterator.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/ctype_inline.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/locale_facets.tcc \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_ios.tcc \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.tcc \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc
 include/Character.h:
 include/SDL_include.h:
 C:/SDL2/include/SDL2/SDL_image.h:
@@ -660,3 +684,27 @@ include/state.h:
 include/Music.h:
 include/SpriteRenderer.h:
 include/Gun.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ios:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ios_base.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/locale_classes.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/locale_classes.tcc:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/system_error:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/error_constants.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/stdexcept:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/streambuf:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/streambuf.tcc:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_ios.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/locale_facets.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cwctype:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/wctype.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/ctype_base.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/streambuf_iterator.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/ctype_inline.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/locale_facets.tcc:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_ios.tcc:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.tcc:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc:
