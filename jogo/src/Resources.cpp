@@ -72,7 +72,7 @@ Mix_Chunk* Resources::GetSound(const std::string& file) {
         Mix_Chunk* chunk = Mix_LoadWAV(file.c_str());
 
         if(chunk == nullptr){
-            std::cout << "Erro load som";
+            std::cout << "Erro load som2";
             return nullptr;
         }
 

@@ -49,6 +49,5 @@ void SpriteRenderer::SetFollow() {
 }
 
 void SpriteRenderer::setAngle(float angle){
-    std::cout << "angle" << angle << "\n";
     sprite.angle = angle;
 }

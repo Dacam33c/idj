@@ -75,3 +75,8 @@ bool Character::IsDead(){
 void Character::Render(){
     
 }
+
+void Character::Issue(Command task){
+    taskQ.push(task);
+}
+

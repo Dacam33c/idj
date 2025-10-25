@@ -20,6 +20,7 @@ Gun::Gun(GameObject& associated, Character* character) : Component(associated), 
     animator->SetAnimation("idle");
 
     shotSound.Open("Recursos/Range.wav");
+    
     reloadSound.Open("Recursos/PumpAction.wav");
 }
 
@@ -90,5 +91,5 @@ void Gun::Shoot(Vec2 target){
     }
     cdTimer.restart();
 
-        
+    shotSound.Play(1);
 }

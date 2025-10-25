@@ -10,6 +10,7 @@
 #include "Inputmanager.h"
 #include "Camera.h"
 #include "Character.h"
+#include "PlayerController.h"
 
 State::State()
 {   
@@ -34,13 +35,17 @@ void State::LoadAssets() {
     AddObject(tiles);
 
     GameObject* player = new GameObject();
-    player->box.x = 200;
-    player->box.y = 200;
+    player->box.x = 1280;
+    player->box.y = 1280;
     Character* character = new Character(*player, "recursos/Player.png");
     player->AddComponent(character);
     character->player = character;
+    
     AddObject(player);
 
+    PlayerController* playerController = new PlayerController(*player);
+    player->AddComponent(playerController);
+    
     music.Open("recursos/BGM.wav");
     music.Play();
 }
