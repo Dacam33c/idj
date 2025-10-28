@@ -91,6 +91,12 @@ void Character::Update(float dt){
         }
     }
 
+    if(associated.box.x > InputManager::GetInstance().GetMouseX() + Camera::pos.x){
+        associated.GetComponent<SpriteRenderer>()->setFlip(1);
+    }
+    else{
+        associated.GetComponent<SpriteRenderer>()->setFlip(0);
+    }
 
 }
 

@@ -26,6 +26,7 @@ public:
     int GetHeight() const;
     bool IsOpen() const;
     float angle = 0;
+    int flip = 0;
     bool cameraFollower;
 
 private:

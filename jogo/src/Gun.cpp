@@ -42,12 +42,13 @@ void Gun::Update(float dt){
 
         angleRad = angle * 180 /M_PI;
 
-
         int deltax = 75 * cos(angle);
         int deltay = 75 * sin(angle);
         
         associated.box.x += deltax;
         associated.box.y += deltay;
+
+        
 
     if(cooldownState != 1){    
         associated.GetComponent<SpriteRenderer>()->setAngle(angleRad);
@@ -88,4 +89,9 @@ void Gun::Shoot(Vec2 target){
     cdTimer.restart();
     shotSound.Play(1);
     associated.GetComponent<Animator>()->SetAnimation("reload");
+
+    GameObject* bulletGO = new GameObject();
+    Bullet *bullet = new Bullet( *(bulletGO), Vec2(10 * cos(angle), 10 * sin(angle)), 10, 800, Vec2(associated.box.x + associated.box.w/2, associated.box.y + associated.box.h/2),angleRad);
+    bulletGO->AddComponent(bullet);
+    Game::GetInstance()->GetState()->AddObject(bulletGO);
 }

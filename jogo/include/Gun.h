@@ -14,6 +14,8 @@
 #include "Timer.h"
 #include "Sound.h"
 #include "SpriteRenderer.h"
+#include "Bullet.h"
+#include "Game.h"
 class Character;
 
 class Gun : public Component{

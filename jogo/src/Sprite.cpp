@@ -81,7 +81,7 @@
         Rect.h = clipRect.h;
 
         if(angle == 0){
-                    SDL_RenderCopy(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect);
+            SDL_RenderCopy(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect);
         }
         else{
             SDL_RenderCopyEx(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect,angle,nullptr,SDL_FLIP_NONE);
@@ -113,7 +113,12 @@
             SDL_RenderCopy(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect);
         }
         else{
+            std::cout << "Angle in sprite: " << angle << "\n";
             SDL_RenderCopyEx(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect,angle,nullptr,SDL_FLIP_NONE);
+        }
+
+        if(flip != 0){
+            SDL_RenderCopyEx(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect,angle,nullptr, (SDL_RendererFlip) flip);
         }
 
     }

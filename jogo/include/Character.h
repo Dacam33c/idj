@@ -17,6 +17,8 @@
 #include "Animation.h"
 #include "Gun.h"
 #include "Character.h"
+#include "InputManager.h"
+#include "Camera.h"
 
 class Character : public Component{
     public:

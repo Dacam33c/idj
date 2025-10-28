@@ -295,6 +295,8 @@ dep/Gun.d bin/Gun.o: src/Gun.cpp include/Gun.h include/SDL_include.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/atomic_lockfree_defines.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/backward/auto_ptr.h \
  include/Vec2.h include/Timer.h include/Sound.h include/SpriteRenderer.h \
+ include/Bullet.h include/Gun.h include/Game.h include/state.h \
+ include/Music.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h \
@@ -333,8 +335,8 @@ dep/Gun.d bin/Gun.o: src/Gun.cpp include/Gun.h include/SDL_include.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable_policy.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h \
- include/Animation.h include/Gun.h include/Character.h \
- include/Inputmanager.h include/Resources.h \
+ include/Animation.h include/Character.h include/InputManager.h \
+ include/Camera.h include/Inputmanager.h include/Resources.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath \
  C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h \
@@ -666,6 +668,11 @@ include/Vec2.h:
 include/Timer.h:
 include/Sound.h:
 include/SpriteRenderer.h:
+include/Bullet.h:
+include/Gun.h:
+include/Game.h:
+include/state.h:
+include/Music.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h:
@@ -705,8 +712,9 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable_policy.
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h:
 include/Animation.h:
-include/Gun.h:
 include/Character.h:
+include/InputManager.h:
+include/Camera.h:
 include/Inputmanager.h:
 include/Resources.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h:
