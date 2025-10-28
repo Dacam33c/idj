@@ -7,25 +7,28 @@ PlayerController::PlayerController(GameObject& associated) : Component(associate
 }
 
 void PlayerController::Update(float dt){
-    InputManager& inputManager = InputManager::GetInstance();
-     if(inputManager.KeyPress(119)){//w
+   InputManager& inputManager = InputManager::GetInstance();
 
+   Character::Command comando(Character::Command::MOVE, 0 , 0);
+
+     if(inputManager.IsKeyDown(119)){//w
+         comando.pos.y -= 10;
      }
-     if(inputManager.KeyPress(97)){//a
-        
+     if(inputManager.IsKeyDown(97)){//a
+         comando.pos.x -= 10;        
      }
-     if(inputManager.KeyPress(115)){//s
-        
+     if(inputManager.IsKeyDown(115)){//s
+         comando.pos.y += 10;
      }
-     if(inputManager.KeyPress(100)){//d
-        
+     if(inputManager.IsKeyDown(100)){//d
+         comando.pos.x += 10;        
      }
+
+   associated.GetComponent<Character>()->Issue(comando);
+
      if(inputManager.MousePress(1)){
 
-
-
         Character::Command comando(Character::Command::SHOOT, inputManager.GetMouseX(), inputManager.GetMouseY());
-
         associated.GetComponent<Character>()->Issue(comando);
 
      }

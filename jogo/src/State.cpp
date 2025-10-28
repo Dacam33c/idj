@@ -39,8 +39,8 @@ void State::LoadAssets() {
     player->box.y = 1280;
     Character* character = new Character(*player, "recursos/Player.png");
     player->AddComponent(character);
-    character->player = character;
     
+    character->player = character;
     AddObject(player);
 
 

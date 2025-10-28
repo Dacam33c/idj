@@ -337,7 +337,8 @@ dep/Gun.d bin/Gun.o: src/Gun.cpp include/Gun.h include/SDL_include.h \
  include/Inputmanager.h include/Resources.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath \
- C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h \
+ include/Camera.h
 include/Gun.h:
 include/SDL_include.h:
 C:/SDL2/include/SDL2/SDL_image.h:
@@ -711,3 +712,4 @@ include/Resources.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath:
 C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h:
+include/Camera.h:

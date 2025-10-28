@@ -33,7 +33,6 @@ void InputManager::Update(){
     updateCounter++;
 
     SDL_GetMouseState(&mouseX, &mouseY);
-
     quitRequested = false;
 
     SDL_Event evento;

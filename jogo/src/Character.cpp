@@ -13,11 +13,12 @@ Character::Character(GameObject& associated, std::string Sprite) : Component(ass
     SpriteRenderer* spriteRenderer = new SpriteRenderer(associated, Sprite, 3, 4);
     associated.AddComponent(spriteRenderer);
 
-    Animator* animator = new Animator(associated);
-    animator->AddAnimation("walking",Animation(0,5,1));
-    animator->AddAnimation("dead",Animation(10,11,1));
-    animator->AddAnimation("idle",Animation(6,9,1));
+    animator = new Animator(associated);
+    animator->AddAnimation("walking",Animation(0,5,8));
+    animator->AddAnimation("dead",Animation(10,11,3));
+    animator->AddAnimation("idle",Animation(6,9,10));
     associated.AddComponent(animator);
+
     animator->SetAnimation("idle");
 
 
@@ -40,22 +41,26 @@ void Character::Start(){
 }
 
 void Character::Update(float dt){
-    if(!taskQ.empty()){
+    int mexeu = 0;
+    while(!taskQ.empty()){
         Command currentTask = taskQ.front();
         
         if(currentTask.type == Command::MOVE){
 
-            Vec2 direction = Vec2(currentTask.pos.x - associated.box.x, currentTask.pos.y -  associated.box.y);
+            Vec2 direction = Vec2(currentTask.pos.x , currentTask.pos.y);
             speed = direction;
+
+
             if(hp > 0){
-                animator->SetAnimation("walking");
+                
+                associated.box.x += speed.x;
+                associated.box.y += speed.y;
             }
+            
         }
         else{
             if(currentTask.type == Command::SHOOT){
-                std::cout << "exit update1"  << std::endl;
                 gun.lock()->GetComponent<Gun>()->Shoot(currentTask.pos);
-                std::cout << "exit update2"  << std::endl;
             }
         }
 
@@ -69,7 +74,23 @@ void Character::Update(float dt){
         }
 
     }
-    
+
+
+    if(speed.x == 0 && speed.y == 0 && hp > 0){
+        if(state != 0){
+            state = 0;
+            animator->SetAnimation("idle");
+        }
+    }
+    else{
+        if(hp > 0){
+            if(state != 1){
+                state = 1;
+                animator->SetAnimation("walking");
+            }
+        }
+    }
+
 
 }
 

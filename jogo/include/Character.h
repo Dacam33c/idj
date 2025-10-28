@@ -51,6 +51,7 @@ class Character : public Component{
         int hp;
         Timer deathTimer;
         Animator* animator;
+        int state = 1;
 };
 
 
