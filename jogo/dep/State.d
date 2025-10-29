@@ -338,7 +338,8 @@ dep/State.d bin/State.o: src/State.cpp include/State.h include/Sprite.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h \
  include/Animation.h include/Gun.h include/SpriteRenderer.h \
- include/Character.h include/PlayerController.h
+ include/Bullet.h include/Game.h include/Character.h \
+ include/InputManager.h include/Camera.h include/PlayerController.h
 include/State.h:
 include/Sprite.h:
 include/SDL_include.h:
@@ -717,5 +718,9 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h:
 include/Animation.h:
 include/Gun.h:
 include/SpriteRenderer.h:
+include/Bullet.h:
+include/Game.h:
 include/Character.h:
+include/InputManager.h:
+include/Camera.h:
 include/PlayerController.h:

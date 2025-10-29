@@ -39,6 +39,7 @@ void State::LoadAssets() {
     player->box.y = 1280;
     Character* character = new Character(*player, "recursos/Player.png");
     player->AddComponent(character);
+    Camera::Follow(player);
     
     character->player = character;
     AddObject(player);

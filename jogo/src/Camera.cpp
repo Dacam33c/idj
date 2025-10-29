@@ -17,8 +17,8 @@ void Camera::Unfollow(){
 void Camera::Update(float dt){
 
     if(focus){
-        pos.x = focus->box.x;
-        pos.y = focus->box.y;
+        pos.x = focus->box.x - 600;
+        pos.y = focus->box.y - 450;
         speed.x = 0;
         speed.y = 0;
         return;
