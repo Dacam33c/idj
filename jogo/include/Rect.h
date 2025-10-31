@@ -11,8 +11,10 @@ class Rect{
         float y;
         float w;
         float h;
+        float angle;
 
         Rect(float posx, float posy, float height, float width);
+        Rect(float posx, float posy, float height, float width, float angle);
         Rect();
         bool Contains(float in_x, float in_y);
 };
