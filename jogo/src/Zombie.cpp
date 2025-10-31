@@ -16,6 +16,9 @@ Zombie::Zombie(GameObject& associated) : Component(associated), hp(100) {
     animator->AddAnimation("dead",Animation(5,5,0));
     associated.AddComponent(animator);
     animator->SetAnimation("walking");
+
+    Collider* collider = new Collider(associated, Vec2(0.5,0.8), Vec2(0,0));
+    associated.AddComponent(collider);
 }
 
 void Zombie::damage(int damage) {

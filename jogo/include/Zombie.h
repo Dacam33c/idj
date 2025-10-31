@@ -7,6 +7,7 @@
 #include "GameObject.h"
 #include "Component.h"
 #include "Sound.h"
+#include "Collider.h"
 
 class Zombie : public Component {
     public:

@@ -25,6 +25,7 @@ Rect::Rect(float posx, float posy, float height, float width, float angle){
     y = posy;
     h = height;
     w = width;
+    this->angle = angle;
 }
 
 

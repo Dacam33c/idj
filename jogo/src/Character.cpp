@@ -21,7 +21,8 @@ Character::Character(GameObject& associated, std::string Sprite) : Component(ass
 
     animator->SetAnimation("idle");
 
-
+    Collider* collider = new Collider(associated, Vec2(0.5,0.8), Vec2(0,0));
+    associated.AddComponent(collider);
 }
 
 

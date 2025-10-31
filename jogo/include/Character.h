@@ -19,6 +19,7 @@
 #include "Character.h"
 #include "InputManager.h"
 #include "Camera.h"
+#include "Collider.h"
 
 class Character : public Component{
     public:

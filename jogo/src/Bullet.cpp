@@ -8,16 +8,17 @@ Bullet::Bullet(GameObject& associated, Vec2 speed, int damage, float distLeft, V
     associated.box.x = pos.x;
     associated.box.y = pos.y;
     this->angle = angle;
+    associated.box.angle = angle;
 
     SpriteRenderer* spriteRenderer = new SpriteRenderer(associated, "recursos/Bullet.png",1,1);
 
     associated.AddComponent(spriteRenderer);
 
     associated.GetComponent<SpriteRenderer>()->setAngle(angle + 1.5708 * 180 / M_PI);
-    
-    
 
-
+    Collider* collider = new Collider(associated, Vec2(0.1,0.1), Vec2(0,0));
+    associated.AddComponent(collider);
+    
 }
 
 void Bullet::Update(float dt){
@@ -28,6 +29,7 @@ void Bullet::Update(float dt){
 
     distLeft -= speed.y * dt;
     distLeft -= speed.x * dt;
+    associated.box.angle = angle;
 
     if(distLeft <= 0){
         associated.RequestDelete();

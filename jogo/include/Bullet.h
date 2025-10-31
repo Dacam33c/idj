@@ -11,6 +11,7 @@
 #include "SpriteRenderer.h"
 #include "Sprite.h"
 #include "Gun.h"
+#include "Collider.h"
 
 class Bullet : public Component {
     private:
