@@ -23,7 +23,7 @@ Zombie::Zombie(GameObject& associated) : Component(associated), hp(100) {
 
 void Zombie::damage(int damage) {
     hp -= damage;
-    sound.Open("Recursos/Hit0.wav");ç
+    sound.Open("Recursos/Hit0.wav");
     this->sound.Play(1);
 
 
