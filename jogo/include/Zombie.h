@@ -16,11 +16,15 @@ class Zombie : public Component {
         void Update(float dt) override;
         void Render() override;
         void damage(int damage);
+        bool isDead();
 
         private:
         int hp;
         Sound sound;
         bool dead = false;
+        float deadTime = 0;
+
+        void NotifyCollision(GameObject& other) override;
 
 };
 

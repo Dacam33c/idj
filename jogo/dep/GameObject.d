@@ -228,7 +228,11 @@ dep/GameObject.d bin/GameObject.o: src/GameObject.cpp \
  C:/SDL2/include/SDL2/SDL_shape.h C:/SDL2/include/SDL2/SDL_system.h \
  C:/SDL2/include/SDL2/SDL_timer.h C:/SDL2/include/SDL2/SDL_version.h \
  C:/SDL2/include/SDL2/SDL_locale.h C:/SDL2/include/SDL2/SDL_misc.h \
- C:/SDL2/include/SDL2/SDL_mixer.h include/Sprite.h \
+ C:/SDL2/include/SDL2/SDL_mixer.h include/Vec2.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h \
+ include/Sprite.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/string \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stringfwd.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/char_traits.h \
@@ -520,6 +524,10 @@ C:/SDL2/include/SDL2/SDL_version.h:
 C:/SDL2/include/SDL2/SDL_locale.h:
 C:/SDL2/include/SDL2/SDL_misc.h:
 C:/SDL2/include/SDL2/SDL_mixer.h:
+include/Vec2.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h:
 include/Sprite.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/string:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stringfwd.h:

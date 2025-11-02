@@ -5,6 +5,8 @@
 #define INCLUDE_SDL_MIXER
 #include "SDL_include.h"
 
+#include "Vec2.h"
+
 class Rect{
     public:
         float x;
@@ -12,6 +14,8 @@ class Rect{
         float w;
         float h;
         float angle;
+
+        Vec2 GetCenter();
 
         Rect(float posx, float posy, float height, float width);
         Rect(float posx, float posy, float height, float width, float angle);

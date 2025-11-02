@@ -91,3 +91,7 @@ int TileMap::GetDepth() {
 void TileMap::Update(float dt) {
     return;
 }
+
+void TileMap::NotifyCollision(GameObject& other) {
+    // Implement collision response if needed
+}

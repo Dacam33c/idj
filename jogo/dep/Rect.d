@@ -184,9 +184,16 @@ dep/Rect.d bin/Rect.o: src/Rect.cpp include/Rect.h include/SDL_include.h \
  C:/SDL2/include/SDL2/SDL_shape.h C:/SDL2/include/SDL2/SDL_system.h \
  C:/SDL2/include/SDL2/SDL_timer.h C:/SDL2/include/SDL2/SDL_version.h \
  C:/SDL2/include/SDL2/SDL_locale.h C:/SDL2/include/SDL2/SDL_misc.h \
- C:/SDL2/include/SDL2/SDL_mixer.h include/SDL_include.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/string \
+ C:/SDL2/include/SDL2/SDL_mixer.h include/Vec2.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/requires_hosted.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/cpp_type_traits.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/version.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/type_traits.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h \
+ include/SDL_include.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/string \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stringfwd.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/memoryfwd.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/char_traits.h \
@@ -199,7 +206,6 @@ dep/Rect.d bin/Rect.o: src/Rect.cpp include/Rect.h include/SDL_include.h \
  C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/swprintf.inl \
  C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sec_api/wchar_s.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/type_traits \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/version.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/allocator.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/c++allocator.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/new_allocator.h \
@@ -208,7 +214,6 @@ dep/Rect.d bin/Rect.o: src/Rect.cpp include/Rect.h include/SDL_include.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functexcept.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/exception_defines.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/move.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/cpp_type_traits.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/localefwd.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/c++locale.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/clocale \
@@ -225,7 +230,6 @@ dep/Rect.d bin/Rect.o: src/Rect.cpp include/Rect.h include/SDL_include.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/debug/assertions.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_iterator_base_types.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_iterator.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/type_traits.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ptr_traits.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_function.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/backward/binders.h \
@@ -506,9 +510,16 @@ C:/SDL2/include/SDL2/SDL_version.h:
 C:/SDL2/include/SDL2/SDL_locale.h:
 C:/SDL2/include/SDL2/SDL_misc.h:
 C:/SDL2/include/SDL2/SDL_mixer.h:
+include/Vec2.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/requires_hosted.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/cpp_type_traits.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/version.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/type_traits.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h:
 include/SDL_include.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/string:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/requires_hosted.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stringfwd.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/memoryfwd.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/char_traits.h:
@@ -521,7 +532,6 @@ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/_mingw_stat64.h:
 C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/swprintf.inl:
 C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sec_api/wchar_s.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/type_traits:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/version.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/allocator.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/c++allocator.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/new_allocator.h:
@@ -530,7 +540,6 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/exception.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functexcept.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/exception_defines.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/move.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/cpp_type_traits.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/localefwd.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/c++locale.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/clocale:
@@ -547,7 +556,6 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/concept_check.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/debug/assertions.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_iterator_base_types.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_iterator.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/type_traits.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ptr_traits.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_function.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/backward/binders.h:

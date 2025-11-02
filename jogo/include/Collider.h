@@ -19,18 +19,21 @@
 #include "InputManager.h"
 #include "Camera.h"
 #include "Bullet.h"
+#include "Game.h"
+#include "Zombie.h"
+#include "Collision.cpp"
 
 class Collider : public Component{
     public:
         Collider(GameObject& associated, Vec2 scale, Vec2 offset);
-
-        void Render() override;
 
         Rect Box;
         void Update(float dt) override;
         void Render() override;
         void setScale(Vec2 scale);
         void setOffset(Vec2 offset);
+
+        void NotifyCollision(GameObject& other) override;
 
     private:
         Vec2 scale;

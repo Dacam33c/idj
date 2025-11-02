@@ -24,6 +24,8 @@ public:
 
     void Start();
 
+    void NotifyCollision(GameObject& other);
+
     Rect box;
 
 template<typename T>

@@ -15,6 +15,8 @@ class PlayerController : public Component{
         void Update(float dt) override;
         void Render() override;
         void Start() override;
+
+        void NotifyCollision(GameObject& other) override;
 };
 
 #endif

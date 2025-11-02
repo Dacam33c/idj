@@ -310,7 +310,9 @@ dep/PlayerController.d bin/PlayerController.o: src/PlayerController.cpp \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h \
  include/Animation.h include/Gun.h include/Sound.h \
- include/SpriteRenderer.h include/Character.h \
+ include/SpriteRenderer.h include/Bullet.h include/Collider.h \
+ include/Character.h include/InputManager.h include/Camera.h \
+ include/Zombie.h include/Game.h include/state.h include/Music.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h \
@@ -679,7 +681,15 @@ include/Animation.h:
 include/Gun.h:
 include/Sound.h:
 include/SpriteRenderer.h:
+include/Bullet.h:
+include/Collider.h:
 include/Character.h:
+include/InputManager.h:
+include/Camera.h:
+include/Zombie.h:
+include/Game.h:
+include/state.h:
+include/Music.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h:

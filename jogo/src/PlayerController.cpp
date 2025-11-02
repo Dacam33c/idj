@@ -41,3 +41,6 @@ void PlayerController::Render(){
 void PlayerController::Start(){
 }
 
+void PlayerController::NotifyCollision(GameObject& other){
+    // Implement collision handling logic here
+}

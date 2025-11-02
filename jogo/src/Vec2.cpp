@@ -15,3 +15,10 @@ Vec2::Vec2(float posx, float posy){
     x = posx;
     y = posy;
 }
+
+Vec2 Vec2::Rotate(float angle){
+    float rad = angle;
+    float cosA = cos(rad);
+    float sinA = sin(rad);
+    return Vec2(x * cosA - y * sinA, x * sinA + y * cosA);
+}

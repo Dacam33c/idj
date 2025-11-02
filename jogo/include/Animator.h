@@ -20,6 +20,7 @@ public:
 
     void SetAnimation(const std::string& name);
     void AddAnimation(const std::string& name, const Animation& anim);
+    void NotifyCollision(GameObject& other) override;
 
 private:
     std::unordered_map<std::string, Animation> animations;

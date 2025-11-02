@@ -21,7 +21,7 @@ Character::Character(GameObject& associated, std::string Sprite) : Component(ass
 
     animator->SetAnimation("idle");
 
-    Collider* collider = new Collider(associated, Vec2(0.5,0.8), Vec2(0,0));
+    Collider* collider = new Collider(associated, Vec2(0.3,0.3), Vec2(0,0));
     associated.AddComponent(collider);
 }
 
@@ -113,3 +113,6 @@ void Character::Issue(Command task){
     taskQ.push(task);
 }
 
+void Character::NotifyCollision(GameObject& other){
+
+}

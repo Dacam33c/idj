@@ -1,14 +1,16 @@
 #ifndef STATE_H
 #define STATE_H
 
-
-#include "Sprite.h"
-#include "Music.h"
+#include <SDL2/SDL.h>
 #include "GameObject.h"
-#include "Sprite.h"
+
 #include "Music.h"
+
 #include <vector>
 #include <memory>
+#include <iostream>
+#include <string>
+
 
 class State {
 private:
@@ -35,6 +37,8 @@ public:
     void Start();
     std::weak_ptr<GameObject> AddObject(GameObject* go);
     std::weak_ptr<GameObject> GetObjectPtr(GameObject* go);
+
+    void CheckCollisions();
 
 };
 

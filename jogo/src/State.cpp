@@ -1,8 +1,7 @@
 #include "State.h"
-#include <SDL2/SDL.h>
-#include <iostream>
-#include <string>
 #include "Game.h"
+#include "Collider.h"
+#include "Collision.cpp"
 #include "SpriteRenderer.h"
 #include "Zombie.h"
 #include "TileMap.h"
@@ -11,6 +10,9 @@
 #include "Camera.h"
 #include "Character.h"
 #include "PlayerController.h"
+#include "Sprite.h"
+
+
 
 State::State()
 {   
@@ -54,9 +56,12 @@ void State::LoadAssets() {
 
 void State::Update(float dt) {
     Camera::Update(10);
-    InputManager& inputManager = InputManager::GetInstance();
 
+    CheckCollisions();
+
+    InputManager& inputManager = InputManager::GetInstance();
     inputManager.Update();
+
     if(inputManager.KeyPress(32)) {
         GameObject* zombie = new GameObject();
         zombie->box.x = inputManager.GetMouseX() + Camera::pos.x;
@@ -124,4 +129,23 @@ std::weak_ptr<GameObject> State::GetObjectPtr(GameObject* go) {
         }
     }
     return std::weak_ptr<GameObject>();
+}
+
+void State::CheckCollisions() {
+    for (size_t i = 0; i < objectArray.size(); i++) {
+        Collider* c1 = objectArray[i]->GetComponent<Collider>();
+        if (c1 == nullptr) continue;
+        if (objectArray[i]->IsDead()) continue;
+
+        for (size_t j = i + 1; j < objectArray.size(); j++) {
+            Collider* c2 = objectArray[j]->GetComponent<Collider>();
+            if (c2 == nullptr) continue;
+            if (objectArray[j]->IsDead()) continue;
+
+            
+            if (Collision::IsColliding(c1->Box, c2->Box, c1->Box.angle, c2->Box.angle)) {
+                objectArray[i]->NotifyCollision(*objectArray[j]);
+            }
+        }
+    }
 }

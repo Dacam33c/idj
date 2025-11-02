@@ -9,6 +9,7 @@
 #include "SDL_include.h"
 #include "Sprite.h"
 #include "Music.h"
+#include "State.h"
 
 
 class Game {

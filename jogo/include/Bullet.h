@@ -12,6 +12,7 @@
 #include "Sprite.h"
 #include "Gun.h"
 #include "Collider.h"
+#include "Zombie.h"
 
 class Bullet : public Component {
     private:
@@ -21,14 +22,14 @@ class Bullet : public Component {
         int damage;
         float angle;
 
+
     public:
 
         Bullet(GameObject& associated, Vec2 speed, int damage, float distLeft, Vec2 pos, float angle);
         void Update(float dt) override;
         void Render() override;
         int GetDamage();
-        
-        
+        void NotifyCollision(GameObject& other) override;
 };
 
 

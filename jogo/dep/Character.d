@@ -229,7 +229,11 @@ dep/Character.d bin/Character.o: src/Character.cpp include/Character.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/backward/binders.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/range_access.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/vector.tcc \
- include/Rect.h include/Sprite.h \
+ include/Rect.h include/Vec2.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h \
+ include/Sprite.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/string \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stringfwd.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/char_traits.h \
@@ -258,7 +262,6 @@ dep/Character.d bin/Character.o: src/Character.cpp include/Character.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cerrno \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/charconv.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.tcc \
- include/Vec2.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/memory \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_tempbuf.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_raw_storage_iter.h \
@@ -310,9 +313,10 @@ dep/Character.d bin/Character.o: src/Character.cpp include/Character.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h \
  include/Animation.h include/Gun.h include/Sound.h \
- include/SpriteRenderer.h include/Character.h include/InputManager.h \
- include/Camera.h include/Game.h include/state.h include/Music.h \
- include/SpriteRenderer.h include/Gun.h \
+ include/SpriteRenderer.h include/Bullet.h include/Collider.h \
+ include/Character.h include/InputManager.h include/Camera.h \
+ include/Game.h include/state.h include/Music.h include/Zombie.h \
+ include/Game.h include/SpriteRenderer.h include/Gun.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h \
@@ -594,6 +598,10 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/backward/binders.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/range_access.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/vector.tcc:
 include/Rect.h:
+include/Vec2.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h:
 include/Sprite.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/string:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stringfwd.h:
@@ -623,7 +631,6 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cstdio:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cerrno:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/charconv.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.tcc:
-include/Vec2.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/memory:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_tempbuf.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_raw_storage_iter.h:
@@ -679,12 +686,16 @@ include/Animation.h:
 include/Gun.h:
 include/Sound.h:
 include/SpriteRenderer.h:
+include/Bullet.h:
+include/Collider.h:
 include/Character.h:
 include/InputManager.h:
 include/Camera.h:
 include/Game.h:
 include/state.h:
 include/Music.h:
+include/Zombie.h:
+include/Game.h:
 include/SpriteRenderer.h:
 include/Gun.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream:

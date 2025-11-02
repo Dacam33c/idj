@@ -295,7 +295,22 @@ dep/Gun.d bin/Gun.o: src/Gun.cpp include/Gun.h include/SDL_include.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/atomic_lockfree_defines.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/backward/auto_ptr.h \
  include/Vec2.h include/Timer.h include/Sound.h include/SpriteRenderer.h \
- include/Bullet.h include/Gun.h include/Game.h include/state.h \
+ include/Bullet.h include/Gun.h include/Collider.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/queue \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/deque \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_deque.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/deque.tcc \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_heap.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_queue.h \
+ include/Animator.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/unordered_map \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/unordered_map.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable_policy.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h \
+ include/Animation.h include/Character.h include/InputManager.h \
+ include/Camera.h include/Zombie.h include/Game.h include/state.h \
  include/Music.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream \
@@ -321,22 +336,7 @@ dep/Gun.d bin/Gun.o: src/Gun.cpp include/Gun.h include/SDL_include.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.tcc \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc \
- include/Character.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/queue \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/deque \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_deque.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/deque.tcc \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_heap.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_queue.h \
- include/Animator.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/unordered_map \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/unordered_map.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable_policy.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h \
- include/Animation.h include/Character.h include/InputManager.h \
- include/Camera.h include/Inputmanager.h include/Resources.h \
+ include/Character.h include/Inputmanager.h include/Resources.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath \
  C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h \
@@ -670,6 +670,25 @@ include/Sound.h:
 include/SpriteRenderer.h:
 include/Bullet.h:
 include/Gun.h:
+include/Collider.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/queue:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/deque:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_deque.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/deque.tcc:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_heap.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_queue.h:
+include/Animator.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/unordered_map:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/unordered_map.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable_policy.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h:
+include/Animation.h:
+include/Character.h:
+include/InputManager.h:
+include/Camera.h:
+include/Zombie.h:
 include/Game.h:
 include/state.h:
 include/Music.h:
@@ -698,23 +717,6 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.tcc:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc:
 include/Character.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/queue:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/deque:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_deque.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/deque.tcc:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_heap.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_queue.h:
-include/Animator.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/unordered_map:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/unordered_map.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable_policy.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h:
-include/Animation.h:
-include/Character.h:
-include/InputManager.h:
-include/Camera.h:
 include/Inputmanager.h:
 include/Resources.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h:

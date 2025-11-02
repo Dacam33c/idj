@@ -95,3 +95,7 @@ void Gun::Shoot(Vec2 target){
     bulletGO->AddComponent(bullet);
     Game::GetInstance()->GetState()->AddObject(bulletGO);
 }
+
+void Gun::NotifyCollision(GameObject& other){
+
+}

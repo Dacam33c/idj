@@ -30,8 +30,12 @@ Rect::Rect(float posx, float posy, float height, float width, float angle){
 
 
 bool Rect::Contains(float in_x, float in_y){
-    if ( this->x <= in_x && in_x <= this->x + this->w && this->y <= in_y && in_y <= this->y + this->h){
+    if(in_x >= x && in_x <= x + w && in_y >= y && in_y <= y + h){
         return true;
     }
     return false;
+}
+
+Vec2 Rect::GetCenter(){
+    return Vec2(x + w / 2, y + h / 2);
 }

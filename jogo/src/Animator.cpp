@@ -60,3 +60,7 @@ void Animator::SetAnimation(const std::string& name) {
 void Animator::AddAnimation(const std::string& name, const Animation& anim) {
     animations.emplace(name, anim);
 }
+
+void Animator::NotifyCollision(GameObject& other) {
+    //nada
+}

@@ -113,7 +113,6 @@
             SDL_RenderCopy(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect);
         }
         else{
-            std::cout << "Angle in sprite: " << angle << "\n";
             SDL_RenderCopyEx(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect,angle,nullptr,SDL_FLIP_NONE);
         }
 

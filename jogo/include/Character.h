@@ -46,6 +46,8 @@ class Character : public Component{
         bool IsDead();
         Rect GetBox(){ return associated.box; }
 
+        void NotifyCollision(GameObject& other) override;
+
     private:
         std::weak_ptr<GameObject> gun;
         std::queue<Command> taskQ;

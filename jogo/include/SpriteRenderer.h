@@ -26,6 +26,8 @@ public:
     void setAngle(float angle);
     void setFlip(int flip);
 
+    void NotifyCollision(GameObject& other) override;
+
 
 private:
     Sprite sprite; 

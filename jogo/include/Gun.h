@@ -25,6 +25,8 @@ class Gun : public Component{
         void Shoot(Vec2 target);
         void Render() override;
 
+        void NotifyCollision(GameObject& other) override;
+
         private:
             Sound shotSound;
             Sound reloadSound;

@@ -17,7 +17,7 @@ Zombie::Zombie(GameObject& associated) : Component(associated), hp(100) {
     associated.AddComponent(animator);
     animator->SetAnimation("walking");
 
-    Collider* collider = new Collider(associated, Vec2(0.5,0.8), Vec2(0,0));
+    Collider* collider = new Collider(associated, Vec2(1.05,1.05), Vec2(0,0));
     associated.AddComponent(collider);
 }
 
@@ -43,8 +43,31 @@ void Zombie::Update(float dt) {
             damage(30);
         }
     }
+
+    if(dead){
+        deadTime += dt;
+        if(deadTime >= 1000.0f){
+            associated.RequestDelete();
+        }
+    }
 }
 
 void Zombie::Render() {
 
 }   
+
+bool Zombie::isDead() {
+    return dead;
+}
+
+void Zombie::NotifyCollision(GameObject& other){
+    if(other.GetComponent<Bullet>() != nullptr){
+        
+        if(!isDead()){
+            other.RequestDelete();
+        }
+
+        damage(other.GetComponent<Bullet>()->GetDamage());
+        
+    }
+}

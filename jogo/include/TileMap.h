@@ -27,6 +27,8 @@ public:
     int GetHeight();
     int GetDepth();
 
+    void NotifyCollision(GameObject& other) override;
+
 private:
     std::vector<int> tileMatrix;
     std::unique_ptr<TileSet> tileSet;
