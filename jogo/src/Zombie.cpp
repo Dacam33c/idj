@@ -23,8 +23,9 @@ Zombie::Zombie(GameObject& associated) : Component(associated), hp(100) {
 
 void Zombie::damage(int damage) {
     hp -= damage;
-    sound.Open("Recursos/Hit0.wav");
+    sound.Open("Recursos/Hit0.wav");ç
     this->sound.Play(1);
+
 
     if (hp <= 0 && !dead) {
         dead = true;
