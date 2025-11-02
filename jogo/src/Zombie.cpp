@@ -46,6 +46,9 @@ void Zombie::Update(float dt) {
 
     if(dead){
         deadTime += dt;
+
+        associated.RemoveComponent
+
         if(deadTime >= 1000.0f){
             associated.RequestDelete();
         }
