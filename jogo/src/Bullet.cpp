@@ -36,6 +36,11 @@ void Bullet::Update(float dt){
 
     if(distLeft <= 0){
         associated.RequestDelete();
+        associated.RemoveComponent(associated.GetComponent<Collider>());
+    }
+
+    if(associated.IsDead()){
+        associated.RemoveComponent(associated.GetComponent<Collider>());
     }
 }
 
@@ -51,21 +56,9 @@ void Bullet::NotifyCollision(GameObject& other){
     if(other.GetComponent<Bullet>() != nullptr){
         return;
     }
-
-    if(associated.IsDead()){
-        return;
-    }
     if((other.GetComponent<Zombie>() != nullptr)){
 
-        
-
-        if(other.GetComponent<Zombie>()->isDead()){
-            return;
-        }
-        else{
-            associated.RequestDelete();
-        }
-
+        associated.RequestDelete();
         other.GetComponent<Zombie>()->damage(damage);
         std::cout << "teste: (" <<  other.GetComponent<Zombie>()->isDead() << ")\n ";
     }

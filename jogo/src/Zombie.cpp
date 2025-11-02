@@ -36,18 +36,10 @@ void Zombie::damage(int damage) {
 }
 
 void Zombie::Update(float dt) {
-    InputManager& inputManager = InputManager::GetInstance();
-    if(!dead){
-        if(inputManager.MouseRelease(LEFT_MOUSE_BUTTON)) {
-            if(associated.box.Contains((float)inputManager.GetMouseX() + Camera::pos.x, (float)inputManager.GetMouseY() + Camera::pos.y))
-            damage(30);
-        }
-    }
-
     if(dead){
         deadTime += dt;
 
-        associated.RemoveComponent
+        associated.RemoveComponent(associated.GetComponent<Collider>());
 
         if(deadTime >= 1000.0f){
             associated.RequestDelete();
@@ -66,10 +58,7 @@ bool Zombie::isDead() {
 void Zombie::NotifyCollision(GameObject& other){
     if(other.GetComponent<Bullet>() != nullptr){
         
-        if(!isDead()){
-            other.RequestDelete();
-        }
-
+        other.RequestDelete();
         damage(other.GetComponent<Bullet>()->GetDamage());
         
     }
