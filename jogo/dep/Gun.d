@@ -228,7 +228,11 @@ dep/Gun.d bin/Gun.o: src/Gun.cpp include/Gun.h include/SDL_include.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/backward/binders.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/range_access.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/vector.tcc \
- include/Rect.h include/Sprite.h \
+ include/Rect.h include/Vec2.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h \
+ include/Sprite.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/string \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stringfwd.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/char_traits.h \
@@ -294,7 +298,7 @@ dep/Gun.d bin/Gun.o: src/Gun.cpp include/Gun.h include/SDL_include.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/atomic_base.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/atomic_lockfree_defines.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/backward/auto_ptr.h \
- include/Vec2.h include/Timer.h include/Sound.h include/SpriteRenderer.h \
+ include/Timer.h include/Sound.h include/SpriteRenderer.h \
  include/Bullet.h include/Gun.h include/Collider.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/queue \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/deque \
@@ -310,8 +314,8 @@ dep/Gun.d bin/Gun.o: src/Gun.cpp include/Gun.h include/SDL_include.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/enable_special_members.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h \
  include/Animation.h include/Character.h include/InputManager.h \
- include/Camera.h include/Zombie.h include/Game.h include/state.h \
- include/Music.h \
+ include/Camera.h include/Game.h include/state.h \
+ C:/SDL2/include/SDL2/SDL.h include/Music.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h \
@@ -336,10 +340,12 @@ dep/Gun.d bin/Gun.o: src/Gun.cpp include/Gun.h include/SDL_include.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.tcc \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc \
+ include/State.h include/Zombie.h include/Collision.cpp \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/algorithm \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_algo.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/algorithmfwd.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/uniform_int_dist.h \
  include/Character.h include/Inputmanager.h include/Resources.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath \
- C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h \
  include/Camera.h
 include/Gun.h:
 include/SDL_include.h:
@@ -598,6 +604,10 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/backward/binders.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/range_access.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/vector.tcc:
 include/Rect.h:
+include/Vec2.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h:
 include/Sprite.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/string:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stringfwd.h:
@@ -664,7 +674,6 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/shared_ptr_atomic
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/atomic_base.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/atomic_lockfree_defines.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/backward/auto_ptr.h:
-include/Vec2.h:
 include/Timer.h:
 include/Sound.h:
 include/SpriteRenderer.h:
@@ -688,9 +697,9 @@ include/Animation.h:
 include/Character.h:
 include/InputManager.h:
 include/Camera.h:
-include/Zombie.h:
 include/Game.h:
 include/state.h:
+C:/SDL2/include/SDL2/SDL.h:
 include/Music.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream:
@@ -716,10 +725,14 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_ios.tcc:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.tcc:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc:
+include/State.h:
+include/Zombie.h:
+include/Collision.cpp:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/algorithm:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_algo.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/algorithmfwd.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/uniform_int_dist.h:
 include/Character.h:
 include/Inputmanager.h:
 include/Resources.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath:
-C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h:
 include/Camera.h:

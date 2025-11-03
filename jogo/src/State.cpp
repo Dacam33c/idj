@@ -11,6 +11,7 @@
 #include "Character.h"
 #include "PlayerController.h"
 #include "Sprite.h"
+#include "WaveSpawner.h"
 
 
 
@@ -44,17 +45,32 @@ void State::LoadAssets() {
     Camera::Follow(player);
     
     character->player = character;
-    AddObject(player);
+    std::weak_ptr<GameObject> playerPtr = AddObject(player);
+    this->player = playerPtr;
 
 
     PlayerController* playerController = new PlayerController(*player);
     player->AddComponent(playerController);
+
+
+    GameObject* waveSpawnerObj = new GameObject();
+    WaveSpawner* waveSpawner = new WaveSpawner(*waveSpawnerObj);
+    waveSpawnerObj->AddComponent(waveSpawner);
+    AddObject(waveSpawnerObj);
+
     
     music.Open("recursos/BGM.wav");
     music.Play();
 }
 
 void State::Update(float dt) {
+
+    int spawnerCount = 0;
+    for (auto &obj : objectArray) {
+        if (obj->GetComponent<Character>() != nullptr) spawnerCount++;
+    }
+    std::cout << "[State] wave spawners in state = " << spawnerCount << "\n";
+
     Camera::Update(10);
 
     CheckCollisions();
@@ -114,11 +130,13 @@ std::weak_ptr<GameObject> State::AddObject(GameObject* go) {
 void State::Start() {
     if(!started) {
         LoadAssets();
-        for(int i = 0; i < (int)objectArray.size(); i++) {
+        started = true;
+        size_t initialSize = objectArray.size();
+        for(size_t i = 0; i < initialSize; i++) {
             objectArray[i]->Start();
         }
     }
-    started = true;
+    
     
 }
 
@@ -148,4 +166,8 @@ void State::CheckCollisions() {
             }
         }
     }
+}
+
+std::weak_ptr<GameObject> State::GetPlayer() {
+    return player;
 }

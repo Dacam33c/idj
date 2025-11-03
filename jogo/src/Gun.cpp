@@ -91,7 +91,7 @@ void Gun::Shoot(Vec2 target){
     associated.GetComponent<Animator>()->SetAnimation("reload");
 
     GameObject* bulletGO = new GameObject();
-    Bullet *bullet = new Bullet( *(bulletGO), Vec2(10 * cos(angle), 10 * sin(angle)), 10, 800, Vec2(associated.box.x + associated.box.w/2, associated.box.y + associated.box.h/2),angleRad);
+    Bullet *bullet = new Bullet( *(bulletGO), Vec2(10 * cos(angle), 10 * sin(angle)), 30, 800, Vec2(associated.box.x + associated.box.w/2, associated.box.y + associated.box.h/2),angleRad);
     bulletGO->AddComponent(bullet);
     Game::GetInstance()->GetState()->AddObject(bulletGO);
 }

@@ -1,5 +1,4 @@
 dep/Game.d bin/Game.o: src/Game.cpp include/Game.h include/state.h \
- include/Sprite.h include/SDL_include.h C:/SDL2/include/SDL2/SDL_image.h \
  C:/SDL2/include/SDL2/SDL.h C:/SDL2/include/SDL2/SDL_main.h \
  C:/SDL2/include/SDL2/SDL_stdinc.h C:/SDL2/include/SDL2/SDL_config.h \
  C:/SDL2/include/SDL2/SDL_platform.h C:/SDL2/include/SDL2/begin_code.h \
@@ -185,11 +184,58 @@ dep/Game.d bin/Game.o: src/Game.cpp include/Game.h include/state.h \
  C:/SDL2/include/SDL2/SDL_shape.h C:/SDL2/include/SDL2/SDL_system.h \
  C:/SDL2/include/SDL2/SDL_timer.h C:/SDL2/include/SDL2/SDL_version.h \
  C:/SDL2/include/SDL2/SDL_locale.h C:/SDL2/include/SDL2/SDL_misc.h \
- C:/SDL2/include/SDL2/SDL_mixer.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/string \
+ include/GameObject.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/vector \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/requires_hosted.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stringfwd.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_algobase.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functexcept.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/exception_defines.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/cpp_type_traits.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/version.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/type_traits.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/numeric_traits.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_pair.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/type_traits \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/move.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/utility.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_iterator_base_types.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_iterator_base_funcs.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/concept_check.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/debug/assertions.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_iterator.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ptr_traits.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/debug/debug.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/predefined_ops.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/allocator.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/c++allocator.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/new_allocator.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/new \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/exception.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/memoryfwd.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_construct.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_uninitialized.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/alloc_traits.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/alloc_traits.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_vector.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/initializer_list \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_bvector.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functional_hash.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hash_bytes.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/refwrap.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/invoke.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_function.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/backward/binders.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/range_access.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/vector.tcc \
+ include/Rect.h include/SDL_include.h C:/SDL2/include/SDL2/SDL_image.h \
+ C:/SDL2/include/SDL2/SDL.h C:/SDL2/include/SDL2/SDL_mixer.h \
+ include/Vec2.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h \
+ include/Sprite.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/string \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stringfwd.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/char_traits.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/postypes.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cwchar \
@@ -199,17 +245,6 @@ dep/Game.d bin/Game.o: src/Game.cpp include/Game.h include/state.h \
  C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/_mingw_stat64.h \
  C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/swprintf.inl \
  C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sec_api/wchar_s.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/type_traits \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/version.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/allocator.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/c++allocator.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/new_allocator.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/new \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/exception.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functexcept.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/exception_defines.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/move.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/cpp_type_traits.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/localefwd.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/c++locale.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/clocale \
@@ -221,43 +256,13 @@ dep/Game.d bin/Game.o: src/Game.cpp include/Game.h include/state.h \
  C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/ctype.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream_insert.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/cxxabi_forced.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_iterator_base_funcs.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/concept_check.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/debug/assertions.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_iterator_base_types.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_iterator.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/type_traits.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ptr_traits.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_function.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/backward/binders.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/numeric_traits.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_algobase.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_pair.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/utility.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/debug/debug.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/predefined_ops.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/refwrap.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/invoke.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/range_access.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/initializer_list \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/alloc_traits.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/alloc_traits.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_construct.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/string_conversions.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cstdio \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cerrno \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/charconv.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functional_hash.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hash_bytes.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.tcc \
- include/Music.h include/GameObject.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/vector \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_uninitialized.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_vector.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_bvector.h \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/vector.tcc \
- include/Rect.h include/Component.h \
+ include/Component.h include/Music.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/memory \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_tempbuf.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_raw_storage_iter.h \
@@ -319,7 +324,7 @@ dep/Game.d bin/Game.o: src/Game.cpp include/Game.h include/state.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.tcc \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc \
- include/Inputmanager.h include/Resources.h \
+ include/State.h include/Inputmanager.h include/Resources.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/unordered_map \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/unordered_map.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hashtable.h \
@@ -328,9 +333,6 @@ dep/Game.d bin/Game.o: src/Game.cpp include/Game.h include/state.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/erase_if.h
 include/Game.h:
 include/state.h:
-include/Sprite.h:
-include/SDL_include.h:
-C:/SDL2/include/SDL2/SDL_image.h:
 C:/SDL2/include/SDL2/SDL.h:
 C:/SDL2/include/SDL2/SDL_main.h:
 C:/SDL2/include/SDL2/SDL_stdinc.h:
@@ -539,11 +541,61 @@ C:/SDL2/include/SDL2/SDL_timer.h:
 C:/SDL2/include/SDL2/SDL_version.h:
 C:/SDL2/include/SDL2/SDL_locale.h:
 C:/SDL2/include/SDL2/SDL_misc.h:
-C:/SDL2/include/SDL2/SDL_mixer.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/string:
+include/GameObject.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/vector:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/requires_hosted.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stringfwd.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_algobase.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functexcept.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/exception_defines.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/cpp_type_traits.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/version.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/type_traits.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/numeric_traits.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_pair.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/type_traits:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/move.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/utility.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_iterator_base_types.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_iterator_base_funcs.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/concept_check.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/debug/assertions.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_iterator.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ptr_traits.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/debug/debug.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/predefined_ops.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/allocator.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/c++allocator.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/new_allocator.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/new:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/exception.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/memoryfwd.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_construct.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_uninitialized.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/alloc_traits.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/alloc_traits.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_vector.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/initializer_list:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_bvector.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functional_hash.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hash_bytes.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/refwrap.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/invoke.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_function.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/backward/binders.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/range_access.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/vector.tcc:
+include/Rect.h:
+include/SDL_include.h:
+C:/SDL2/include/SDL2/SDL_image.h:
+C:/SDL2/include/SDL2/SDL.h:
+C:/SDL2/include/SDL2/SDL_mixer.h:
+include/Vec2.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h:
+include/Sprite.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/string:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stringfwd.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/char_traits.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/postypes.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cwchar:
@@ -553,17 +605,6 @@ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/corecrt_wctype.h
 C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/_mingw_stat64.h:
 C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/swprintf.inl:
 C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sec_api/wchar_s.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/type_traits:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/version.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/allocator.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/c++allocator.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/new_allocator.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/new:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/exception.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functexcept.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/exception_defines.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/move.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/cpp_type_traits.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/localefwd.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/c++locale.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/clocale:
@@ -575,45 +616,14 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cctype:
 C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/ctype.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream_insert.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/cxxabi_forced.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_iterator_base_funcs.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/concept_check.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/debug/assertions.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_iterator_base_types.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_iterator.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/type_traits.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ptr_traits.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_function.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/backward/binders.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/numeric_traits.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_algobase.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_pair.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/utility.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/debug/debug.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/predefined_ops.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/refwrap.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/invoke.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/range_access.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/initializer_list:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/alloc_traits.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/alloc_traits.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_construct.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ext/string_conversions.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cstdio:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cerrno:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/charconv.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/functional_hash.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/hash_bytes.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.tcc:
-include/Music.h:
-include/GameObject.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/vector:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_uninitialized.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_vector.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_bvector.h:
-C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/vector.tcc:
-include/Rect.h:
 include/Component.h:
+include/Music.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/memory:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_tempbuf.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_raw_storage_iter.h:
@@ -675,6 +685,7 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_ios.tcc:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.tcc:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc:
+include/State.h:
 include/Inputmanager.h:
 include/Resources.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/unordered_map:

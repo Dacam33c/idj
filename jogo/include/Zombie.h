@@ -17,6 +17,7 @@ class Zombie : public Component {
         void Render() override;
         void damage(int damage);
         bool isDead();
+        static int counter;
 
         private:
         int hp;

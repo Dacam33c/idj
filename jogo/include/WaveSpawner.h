@@ -1,5 +1,5 @@
-#ifndef VEC2_H
-#define VEC2_H
+#ifndef WAVESPAWNER_H
+#define WAVESPAWNER_H
 
 #define INCLUDE_SDL_IMAGE
 #define INCLUDE_SDL_MIXER
@@ -10,9 +10,11 @@
 #include "Component.h"
 #include "GameObject.h"
 #include <vector>
+#include "Wave.h"
+#include "Game.h"
 
 
-class WaveSpawner : Component {
+class WaveSpawner : public Component {
     public:
         WaveSpawner(GameObject& associated);
         void Update(float dt);
@@ -20,11 +22,10 @@ class WaveSpawner : Component {
 
     private:
         int zombieCounter;
-
-
-    
-
+        std::vector<Wave> waves;
+        Timer zombieCooldownTimer;
+        int currentWave;
+        void NotifyCollision(GameObject& other);
 };
-
 
 #endif

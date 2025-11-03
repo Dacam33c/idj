@@ -6,6 +6,8 @@
 #include "inputManager.h"
 #include "Camera.h"
 
+int Zombie::counter = 0;
+
 Zombie::Zombie(GameObject& associated) : Component(associated), hp(100) {
     
     SpriteRenderer* spriteRenderer = new SpriteRenderer(associated, "recursos/Enemy.png", 3, 2);
@@ -19,6 +21,8 @@ Zombie::Zombie(GameObject& associated) : Component(associated), hp(100) {
 
     Collider* collider = new Collider(associated, Vec2(1.05,1.05), Vec2(0,0));
     associated.AddComponent(collider);
+
+    counter += 1;
 }
 
 void Zombie::damage(int damage) {
@@ -32,6 +36,7 @@ void Zombie::damage(int damage) {
         associated.GetComponent<Animator>()->SetAnimation("dead");
         sound.Open("Recursos/Dead.wav");
         this->sound.Play(1);
+        counter -= 1;
     }
 }
 
@@ -45,7 +50,25 @@ void Zombie::Update(float dt) {
             associated.RequestDelete();
         }
     }
+    else{
+        Vec2 playerPos = Game::GetInstance()->GetState()->GetPlayer().lock()->box.GetCenter();
+
+        if(associated.box.x < playerPos.x){
+            associated.box.x += 1;
+        }
+        if(associated.box.x > playerPos.x){
+            associated.box.x -= 1;
+        }
+        if(associated.box.y > playerPos.y){
+            associated.box.y -= 1;
+        }
+        if(associated.box.y < playerPos.y){
+            associated.box.y += 1;
+        }
+
+    }
 }
+
 
 void Zombie::Render() {
 

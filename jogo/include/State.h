@@ -21,7 +21,7 @@ private:
     std::vector<GameObject*> ObjectArray;
     bool started = false;
     std::vector<std::shared_ptr<GameObject>> objectArray;
-
+    std::weak_ptr<GameObject> player;
     GameObject* tiles;
 
 public:
@@ -39,6 +39,8 @@ public:
     std::weak_ptr<GameObject> GetObjectPtr(GameObject* go);
 
     void CheckCollisions();
+
+    std::weak_ptr<GameObject> GetPlayer();
 
 };
 
