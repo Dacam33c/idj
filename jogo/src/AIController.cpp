@@ -35,7 +35,12 @@ void AIController::Update(float dt){
             std::cout << "chegou no destino\n";
             destination = Game::GetInstance()->GetState()->GetPlayer().lock()->box.GetCenter();
             std::cout << "pegou alvo\n";
-            associated.GetComponent<Gun>()->Shoot(destination);
+
+            Character *c = associated.GetComponent<Character>();
+            auto gunObj = c->GetGun().lock();
+            auto gun = gunObj->GetComponent<Gun>();
+            gun->Shoot(destination);
+
             std::cout << "atirou\n";
             restTimer.restart();
             state = RESTING;

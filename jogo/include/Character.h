@@ -48,6 +48,8 @@ class Character : public Component{
 
         void NotifyCollision(GameObject& other) override;
 
+        std::weak_ptr<GameObject> GetGun();
+
     private:
         std::weak_ptr<GameObject> gun;
         std::queue<Command> taskQ;

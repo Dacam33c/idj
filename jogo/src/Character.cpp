@@ -38,8 +38,9 @@ void Character::Start(){
     gunObj->box.y = associated.box.y;
 
     gunObj->AddComponent(new Gun(*gunObj, this));
-
     this->gun = Game::GetInstance()->GetState()->AddObject(gunObj);
+
+
 
 }
 
@@ -117,4 +118,8 @@ void Character::Issue(Command task){
 
 void Character::NotifyCollision(GameObject& other){
 
+}
+
+std::weak_ptr<GameObject> Character::GetGun(){
+    return this->gun;
 }
