@@ -36,9 +36,11 @@ void Character::Start(){
     GameObject* gunObj = new GameObject();
     gunObj->box.x = associated.box.x;
     gunObj->box.y = associated.box.y;
-    gunObj->AddComponent(new Gun(*gunObj, this)); //mudança de shared_ptr para ponteiro simples
+
+    gunObj->AddComponent(new Gun(*gunObj, this));
+
     this->gun = Game::GetInstance()->GetState()->AddObject(gunObj);
-    
+
 }
 
 void Character::Update(float dt){

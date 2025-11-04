@@ -346,7 +346,7 @@ dep/Zombie.d bin/Zombie.o: src/Zombie.cpp include/Zombie.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/algorithmfwd.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/uniform_int_dist.h \
  include/SpriteRenderer.h include/Animator.h include/Sound.h \
- include/inputManager.h include/Camera.h
+ include/inputManager.h include/Camera.h include/Gun.h
 include/Zombie.h:
 include/SDL_include.h:
 C:/SDL2/include/SDL2/SDL_image.h:
@@ -737,3 +737,4 @@ include/Animator.h:
 include/Sound.h:
 include/inputManager.h:
 include/Camera.h:
+include/Gun.h:

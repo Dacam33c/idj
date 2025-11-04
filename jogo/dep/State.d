@@ -350,7 +350,7 @@ dep/State.d bin/State.o: src/State.cpp include/State.h \
  include/TileMap.h include/TileSet.h include/Component.h \
  include/Inputmanager.h include/Camera.h include/Character.h \
  include/PlayerController.h include/Sprite.h include/WaveSpawner.h \
- include/Wave.h
+ include/Wave.h include/AIController.h
 include/State.h:
 C:/SDL2/include/SDL2/SDL.h:
 C:/SDL2/include/SDL2/SDL_main.h:
@@ -751,3 +751,4 @@ include/PlayerController.h:
 include/Sprite.h:
 include/WaveSpawner.h:
 include/Wave.h:
+include/AIController.h:

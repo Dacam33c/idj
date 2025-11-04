@@ -5,6 +5,7 @@
 #include "Sound.h"
 #include "inputManager.h"
 #include "Camera.h"
+#include "Gun.h"
 
 int Zombie::counter = 0;
 

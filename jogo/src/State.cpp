@@ -12,6 +12,7 @@
 #include "PlayerController.h"
 #include "Sprite.h"
 #include "WaveSpawner.h"
+#include "AIController.h"
 
 
 
@@ -61,6 +62,20 @@ void State::LoadAssets() {
     
     music.Open("recursos/BGM.wav");
     music.Play();
+
+
+    GameObject* enemy = new GameObject();
+    enemy->box.x = 1280;
+    enemy->box.y = 1280;
+    Character* enemyChar = new Character(*enemy, "recursos/NPC.png");
+    enemy->AddComponent(enemyChar);
+    AIController* aiControl = new AIController(*enemy);
+    enemy->AddComponent(aiControl);
+
+    AddObject(enemy);
+
+
+    
 }
 
 void State::Update(float dt) {
@@ -69,7 +84,6 @@ void State::Update(float dt) {
     for (auto &obj : objectArray) {
         if (obj->GetComponent<Character>() != nullptr) spawnerCount++;
     }
-    std::cout << "[State] wave spawners in state = " << spawnerCount << "\n";
 
     Camera::Update(10);
 

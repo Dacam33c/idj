@@ -81,14 +81,19 @@ void Gun::Render(){
 
 void Gun::Shoot(Vec2 target){
 
+    std::cout << "shoot\n";
+
     if(cooldownState != 0){
         return;
     }
+
 
     cooldownState = 1;
     cdTimer.restart();
     shotSound.Play(1);
     associated.GetComponent<Animator>()->SetAnimation("reload");
+
+    
 
     GameObject* bulletGO = new GameObject();
     Bullet *bullet = new Bullet( *(bulletGO), Vec2(10 * cos(angle), 10 * sin(angle)), 30, 800, Vec2(associated.box.x + associated.box.w/2, associated.box.y + associated.box.h/2),angleRad);

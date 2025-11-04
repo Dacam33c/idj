@@ -315,8 +315,8 @@ dep/Character.d bin/Character.o: src/Character.cpp include/Character.h \
  include/Animation.h include/Gun.h include/Sound.h \
  include/SpriteRenderer.h include/Bullet.h include/Collider.h \
  include/Character.h include/InputManager.h include/Camera.h \
- include/Game.h include/state.h include/Music.h include/Zombie.h \
- include/Game.h include/SpriteRenderer.h include/Gun.h \
+ include/Game.h include/state.h C:/SDL2/include/SDL2/SDL.h \
+ include/Music.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h \
@@ -340,7 +340,13 @@ dep/Character.d bin/Character.o: src/Character.cpp include/Character.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_ios.tcc \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.tcc \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream \
- C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc \
+ include/State.h include/Zombie.h include/Collision.cpp \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/algorithm \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_algo.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/algorithmfwd.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/uniform_int_dist.h \
+ include/Game.h include/SpriteRenderer.h include/Gun.h
 include/Character.h:
 include/SDL_include.h:
 C:/SDL2/include/SDL2/SDL_image.h:
@@ -693,11 +699,8 @@ include/InputManager.h:
 include/Camera.h:
 include/Game.h:
 include/state.h:
+C:/SDL2/include/SDL2/SDL.h:
 include/Music.h:
-include/Zombie.h:
-include/Game.h:
-include/SpriteRenderer.h:
-include/Gun.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h:
@@ -722,3 +725,13 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_ios.tcc:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.tcc:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/istream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/istream.tcc:
+include/State.h:
+include/Zombie.h:
+include/Collision.cpp:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/algorithm:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_algo.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/algorithmfwd.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/uniform_int_dist.h:
+include/Game.h:
+include/SpriteRenderer.h:
+include/Gun.h:
