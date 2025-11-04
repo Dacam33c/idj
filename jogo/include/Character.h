@@ -41,7 +41,7 @@ class Character : public Component{
         };
         void Issue(Command task);
 
-        Character* player;
+        static Character* player;
 
         bool IsDead();
         Rect GetBox(){ return associated.box; }
@@ -49,6 +49,8 @@ class Character : public Component{
         void NotifyCollision(GameObject& other) override;
 
         std::weak_ptr<GameObject> GetGun();
+
+        void Damage(int dmg);
 
     private:
         std::weak_ptr<GameObject> gun;
@@ -59,6 +61,7 @@ class Character : public Component{
         Timer deathTimer;
         Animator* animator;
         int state = 1;
+        Timer dmgTimer;
 };
 
 

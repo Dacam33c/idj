@@ -81,9 +81,11 @@ bool Zombie::isDead() {
 
 void Zombie::NotifyCollision(GameObject& other){
     if(other.GetComponent<Bullet>() != nullptr){
-        
         other.RequestDelete();
         damage(other.GetComponent<Bullet>()->GetDamage());
-        
     }
+    if(other.GetComponent<Character>() != nullptr){
+        other.GetComponent<Character>()->NotifyCollision(associated);
+    }
+
 }

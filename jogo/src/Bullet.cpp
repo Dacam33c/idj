@@ -62,5 +62,8 @@ void Bullet::NotifyCollision(GameObject& other){
         other.GetComponent<Zombie>()->damage(damage);
         std::cout << "teste: (" <<  other.GetComponent<Zombie>()->isDead() << ")\n ";
     }
+    if(other.GetComponent<Character>() != nullptr){
+        other.GetComponent<Character>()->NotifyCollision(associated);
+    }
 
 }

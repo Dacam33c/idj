@@ -4,6 +4,8 @@
 #include "Gun.h"
 #include <iostream>
 
+Character* Character::player = nullptr;
+
 Character::Character(GameObject& associated, std::string Sprite) : Component(associated){
     hp = 100;
     linearSpeed = 100;
@@ -21,8 +23,10 @@ Character::Character(GameObject& associated, std::string Sprite) : Component(ass
 
     animator->SetAnimation("idle");
 
-    Collider* collider = new Collider(associated, Vec2(0.3,0.3), Vec2(0,0));
+    Collider* collider = new Collider(associated, Vec2(0.8,0.8), Vec2(0,0));
     associated.AddComponent(collider);
+
+    dmgTimer.restart();
 }
 
 
@@ -45,6 +49,7 @@ void Character::Start(){
 }
 
 void Character::Update(float dt){
+    dmgTimer.Update(dt);
     int mexeu = 0;
     while(!taskQ.empty()){
         Command currentTask = taskQ.front();
@@ -104,6 +109,16 @@ void Character::Update(float dt){
 
 }
 
+void Character::Damage(int dmg){
+    std::cout << "dmg:" << dmg << "\n";
+    if(!IsDead()){
+        hp -= dmg;
+    }
+    if(hp <= 0){
+        animator->SetAnimation("dead");
+    }
+}
+
 bool Character::IsDead(){
     return hp <= 0;
 }
@@ -117,6 +132,15 @@ void Character::Issue(Command task){
 }
 
 void Character::NotifyCollision(GameObject& other){
+    if(other.GetComponent<Zombie>() != nullptr && this == player && dmgTimer.Get() > 100){
+        dmgTimer.restart();
+        Damage(20);
+    }
+    if(other.GetComponent<Bullet>() != nullptr && dmgTimer.Get() > 100){
+        dmgTimer.restart();
+        Damage(other.GetComponent<Bullet>()->GetDamage());
+        other.RequestDelete();
+    }
 
 }
 

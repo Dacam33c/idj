@@ -32,9 +32,7 @@ void AIController::Update(float dt){
         }
 
         if((destination.x - associated.box.x <= 3)  && (destination.y - associated.box.y < 3)){
-            std::cout << "chegou no destino\n";
             destination = Game::GetInstance()->GetState()->GetPlayer().lock()->box.GetCenter();
-            std::cout << "pegou alvo\n";
 
             Character *c = associated.GetComponent<Character>();
             auto gunObj = c->GetGun().lock();

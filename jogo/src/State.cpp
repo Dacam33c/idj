@@ -48,6 +48,7 @@ void State::LoadAssets() {
     character->player = character;
     std::weak_ptr<GameObject> playerPtr = AddObject(player);
     this->player = playerPtr;
+    Character::player = character;
 
 
     PlayerController* playerController = new PlayerController(*player);

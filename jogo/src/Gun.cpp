@@ -32,13 +32,18 @@ void Gun::Update(float dt){
         return;
     }
 
-        float xcenter = character->GetBox().x + character->GetBox().w/2;
-        float ycenter = character->GetBox().y + character->GetBox().h/2;
+    float xcenter = character->GetBox().x + character->GetBox().w/2;
+    float ycenter = character->GetBox().y + character->GetBox().h/2;
 
-        associated.box.x = xcenter - associated.box.w/2;
-        associated.box.y = ycenter - associated.box.h/2;
+    associated.box.x = xcenter - associated.box.w/2;
+    associated.box.y = ycenter - associated.box.h/2;
 
-        angle = atan2(InputManager::GetInstance().GetMouseY() + Camera::pos.y - ycenter, InputManager::GetInstance().GetMouseX()+ Camera::pos.x - xcenter);
+    angle = atan2(InputManager::GetInstance().GetMouseY() + Camera::pos.y - ycenter, InputManager::GetInstance().GetMouseX()+ Camera::pos.x - xcenter);
+    
+    if(character != Character::player){
+        std::cout << character->player->GetBox().x << "\n";
+        angle = atan2(character->player->GetBox().y - ycenter, character->player->GetBox().x - xcenter);
+    }
 
         angleRad = angle * 180 /M_PI;
 
