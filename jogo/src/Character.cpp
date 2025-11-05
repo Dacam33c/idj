@@ -7,7 +7,7 @@
 Character* Character::player = nullptr;
 
 Character::Character(GameObject& associated, std::string Sprite) : Component(associated){
-    hp = 100;
+    hp = 10;
     linearSpeed = 100;
     speed = Vec2(0,0);
     deathTimer = Timer();
@@ -54,12 +54,14 @@ void Character::Start(){
 }
 
 void Character::Update(float dt){
+
+    if(Character::player == nullptr){
+        std::cout << "no player to chase\n";
+        return;
+    }
+
     dmgTimer.Update(dt);
     int mexeu = 0;
-    if(this == Character::player){
-        std::cout << "this" << IsDead() << "\n";
-        std::cout << "associated" << associated.IsDead() << "\n";
-    }
     
 
     if(associated.IsDead()){

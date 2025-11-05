@@ -91,20 +91,62 @@ void State::Update(float dt) {
         AddObject(zombie);
     }
 
-    for(int i = 0; i < (int)objectArray.size(); i++) {
-        objectArray[i]->Update(dt);
-        
+    for (int i = 0; i < (int)objectArray.size(); i++) {
+    auto obj = objectArray[i];
+
+    std::cout << "[UPDATE] Atualizando objeto " << i;
+
+    if (obj) {
+        // Tenta identificar o tipo principal de componente
+        if (obj->GetComponent<Character>() != nullptr)
+            std::cout << " (Character)";
+        else if (obj->GetComponent<Gun>() != nullptr)
+            std::cout << " (Gun)";
+        else if (obj->GetComponent<Zombie>() != nullptr)
+            std::cout << " (Zombie)";
+        else if (obj->GetComponent<WaveSpawner>() != nullptr)
+            std::cout << " (WaveSpawner)";
+        else if (obj->GetComponent<TileMap>() != nullptr)
+            std::cout << " (TileMap)";
+        else
+            std::cout << " (Outro tipo)";
     }
+
+    std::cout << "  ptr=" << obj.get() << std::endl;
+
+    obj->Update(dt);
+    
+    std::cout << "updated\n";
+}
     if (inputManager.QuitRequested() || inputManager.KeyPress(ESCAPE_KEY)) {
         quitRequested = true;
     }
 
-    for(int i = 0; i < (int)objectArray.size(); i++) {
-        if(objectArray[i]->IsDead()) {
-            objectArray.erase(objectArray.begin() + i);
-            i--;
-        }
+    for (int i = 0; i < (int)objectArray.size(); i++) {
+    auto obj = objectArray[i];
+
+    if (obj->IsDead()) {
+        std::cout << "[DELETE] Removendo objeto " << i;
+
+        if (obj->GetComponent<Character>() != nullptr)
+            std::cout << " (Character)";
+        else if (obj->GetComponent<Gun>() != nullptr)
+            std::cout << " (Gun)";
+        else if (obj->GetComponent<Zombie>() != nullptr)
+            std::cout << " (Zombie)";
+        else if (obj->GetComponent<WaveSpawner>() != nullptr)
+            std::cout << " (WaveSpawner)";
+        else if (obj->GetComponent<TileMap>() != nullptr)
+            std::cout << " (TileMap)";
+        else
+            std::cout << " (Outro tipo)";
+
+        std::cout << "  ptr=" << obj.get() << std::endl;
+
+        objectArray.erase(objectArray.begin() + i);
+        i--;
     }
+}
 }
 
 void State::Render() { 

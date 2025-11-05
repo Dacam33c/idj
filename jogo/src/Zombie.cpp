@@ -51,6 +51,10 @@ void Zombie::Update(float dt) {
             associated.RequestDelete();
         }
     }
+
+    if(Character::player == nullptr){
+        return;
+    }
     else{
         Vec2 playerPos = Game::GetInstance()->GetState()->GetPlayer().lock()->box.GetCenter();
 

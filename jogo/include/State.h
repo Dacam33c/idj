@@ -24,6 +24,8 @@ private:
     std::weak_ptr<GameObject> player;
     GameObject* tiles;
 
+    int playerDeath = 0;
+
 public:
     State();
     ~State();

@@ -32,9 +32,7 @@ Gun::~Gun(){
 void Gun::Update(float dt){
 
 
-    if(character->IsDead()){
-        this->associated.RequestDelete();
-        character = nullptr;
+    if(Character::player == nullptr){
         return;
     }
 

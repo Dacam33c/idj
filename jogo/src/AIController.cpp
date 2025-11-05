@@ -7,6 +7,9 @@ AIController::AIController(GameObject& associated) : Component(associated){
 };
 
 void AIController::Update(float dt){
+    if(Character::player == nullptr){
+        return;
+    }
 
     if(associated.GetComponent<Character>()->IsDead()){
         return;
