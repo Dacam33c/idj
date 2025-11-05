@@ -228,7 +228,11 @@ dep/Camera.d bin/Camera.o: src/Camera.cpp include/Camera.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/backward/binders.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/range_access.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/vector.tcc \
- include/Rect.h include/Sprite.h \
+ include/Rect.h include/Vec2.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h \
+ include/Sprite.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/string \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stringfwd.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/char_traits.h \
@@ -257,7 +261,7 @@ dep/Camera.d bin/Camera.o: src/Camera.cpp include/Camera.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cerrno \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/charconv.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.tcc \
- include/Component.h include/Vec2.h include/InputManager.h \
+ include/Component.h include/InputManager.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/ostream.h \
@@ -558,6 +562,10 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/backward/binders.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/range_access.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/vector.tcc:
 include/Rect.h:
+include/Vec2.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/math.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cmath:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/math.h:
 include/Sprite.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/string:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stringfwd.h:
@@ -588,7 +596,6 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cerrno:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/charconv.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/basic_string.tcc:
 include/Component.h:
-include/Vec2.h:
 include/InputManager.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/iostream:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ostream:

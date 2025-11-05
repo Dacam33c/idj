@@ -24,7 +24,7 @@ class Gun : public Component{
         void Update(float dt) override;
         void Shoot(Vec2 target);
         void Render() override;
-
+        ~Gun();
         void NotifyCollision(GameObject& other) override;
 
         private:

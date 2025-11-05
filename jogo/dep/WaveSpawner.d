@@ -345,7 +345,7 @@ dep/WaveSpawner.d bin/WaveSpawner.o: src/WaveSpawner.cpp \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_algo.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/algorithmfwd.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/uniform_int_dist.h \
- include/Wave.h \
+ include/Wave.h include/AIController.h \
  C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ctime \
  include/Camera.h
 include/WaveSpawner.h:
@@ -734,5 +734,6 @@ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/stl_algo.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/algorithmfwd.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/uniform_int_dist.h:
 include/Wave.h:
+include/AIController.h:
 C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/ctime:
 include/Camera.h:

@@ -25,10 +25,16 @@ Gun::Gun(GameObject& associated, Character* character) : Component(associated), 
     reloadSound.Open("Recursos/PumpAction.wav");
 }
 
+Gun::~Gun(){
+    std::cout << "Gun destruído\n";
+}
+
 void Gun::Update(float dt){
+
 
     if(character->IsDead()){
         this->associated.RequestDelete();
+        character = nullptr;
         return;
     }
 
@@ -41,7 +47,6 @@ void Gun::Update(float dt){
     angle = atan2(InputManager::GetInstance().GetMouseY() + Camera::pos.y - ycenter, InputManager::GetInstance().GetMouseX()+ Camera::pos.x - xcenter);
     
     if(character != Character::player){
-        std::cout << character->player->GetBox().x << "\n";
         angle = atan2(character->player->GetBox().y - ycenter, character->player->GetBox().x - xcenter);
     }
 
@@ -85,6 +90,11 @@ void Gun::Render(){
 }
 
 void Gun::Shoot(Vec2 target){
+
+    if(character->IsDead()){
+        this->associated.RequestDelete();
+        return;
+    }
 
     std::cout << "shoot\n";
 

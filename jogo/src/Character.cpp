@@ -17,7 +17,7 @@ Character::Character(GameObject& associated, std::string Sprite) : Component(ass
 
     animator = new Animator(associated);
     animator->AddAnimation("walking",Animation(0,5,8));
-    animator->AddAnimation("dead",Animation(10,11,3));
+    animator->AddAnimation("dead",Animation(10,11,8));
     animator->AddAnimation("idle",Animation(6,9,10));
     associated.AddComponent(animator);
 
@@ -31,8 +31,13 @@ Character::Character(GameObject& associated, std::string Sprite) : Component(ass
 
 
 Character::~Character(){
-    if(player == this){
+    if (auto gunPtr = gun.lock()) {
+        gunPtr->RequestDelete();
+    }
+
+    if(Character::player == this){
         player = nullptr;
+        Camera::Unfollow();
     }
 }
 
@@ -51,6 +56,35 @@ void Character::Start(){
 void Character::Update(float dt){
     dmgTimer.Update(dt);
     int mexeu = 0;
+    if(this == Character::player){
+        std::cout << "this" << IsDead() << "\n";
+        std::cout << "associated" << associated.IsDead() << "\n";
+    }
+    
+
+    if(associated.IsDead()){
+        return;
+    }
+    if(hp <= 0){
+        if(deathTimer.Get() == 0){
+            animator->SetAnimation("dead");
+        }
+
+        if (auto gunPtr = gun.lock()) {
+            gunPtr->RequestDelete();
+        }
+
+        deathTimer.Update(dt);
+        associated.RemoveComponent(associated.GetComponent<Collider>());
+        if(deathTimer.Get() > 10){
+            std::cout << "time\n";
+            associated.RequestDelete();
+            
+        }
+        std::cout << "player deletado\n";
+        return;
+    }
+
     while(!taskQ.empty()){
         Command currentTask = taskQ.front();
         
@@ -74,17 +108,8 @@ void Character::Update(float dt){
         }
 
         taskQ.pop();
-
-        if(hp <= 0){
-            deathTimer.Update(dt);
-            if(deathTimer.Get() > 3){
-                associated.RequestDelete();
-            }
         }
-
-    }
-
-
+        
     if(speed.x == 0 && speed.y == 0 && hp > 0){
         if(state != 0){
             state = 0;
@@ -110,13 +135,10 @@ void Character::Update(float dt){
 }
 
 void Character::Damage(int dmg){
-    std::cout << "dmg:" << dmg << "\n";
     if(!IsDead()){
         hp -= dmg;
     }
-    if(hp <= 0){
-        animator->SetAnimation("dead");
-    }
+    
 }
 
 bool Character::IsDead(){

@@ -8,11 +8,16 @@ AIController::AIController(GameObject& associated) : Component(associated){
 
 void AIController::Update(float dt){
 
+    if(associated.GetComponent<Character>()->IsDead()){
+        return;
+    }
+
     if(restTimer.Get() < 500){
         restTimer.Update(dt);
     }
     else if(state != MOVING){
         state = MOVING;
+        associated.GetComponent<Animator>()->SetAnimation("walking");
         destination = Game::GetInstance()->GetState()->GetPlayer().lock()->box.GetCenter();
     }
 
@@ -39,7 +44,6 @@ void AIController::Update(float dt){
             auto gun = gunObj->GetComponent<Gun>();
             gun->Shoot(destination);
 
-            std::cout << "atirou\n";
             restTimer.restart();
             state = RESTING;
         }

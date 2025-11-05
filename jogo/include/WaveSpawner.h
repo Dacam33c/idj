@@ -12,6 +12,7 @@
 #include <vector>
 #include "Wave.h"
 #include "Game.h"
+#include "AIController.h"
 
 
 class WaveSpawner : public Component {
@@ -24,6 +25,7 @@ class WaveSpawner : public Component {
         int zombieCounter;
         std::vector<Wave> waves;
         Timer zombieCooldownTimer;
+        int enemyCounter = 0;
         int currentWave;
         void NotifyCollision(GameObject& other);
 };

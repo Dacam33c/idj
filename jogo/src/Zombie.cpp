@@ -54,17 +54,28 @@ void Zombie::Update(float dt) {
     else{
         Vec2 playerPos = Game::GetInstance()->GetState()->GetPlayer().lock()->box.GetCenter();
 
+        int speedx = 0;
+
         if(associated.box.x < playerPos.x){
-            associated.box.x += 1;
+            speedx += 1;
         }
         if(associated.box.x > playerPos.x){
-            associated.box.x -= 1;
+            speedx -= 1;
         }
         if(associated.box.y > playerPos.y){
             associated.box.y -= 1;
         }
         if(associated.box.y < playerPos.y){
             associated.box.y += 1;
+        }
+
+        associated.box.x += speedx;
+
+        if(speedx < 0){
+            associated.GetComponent<SpriteRenderer>()->setFlip(1);
+        }
+        else{
+            associated.GetComponent<SpriteRenderer>()->setFlip(0);
         }
 
     }

@@ -65,16 +65,6 @@ void State::LoadAssets() {
     music.Play();
 
 
-    GameObject* enemy = new GameObject();
-    enemy->box.x = 1280;
-    enemy->box.y = 1280;
-    Character* enemyChar = new Character(*enemy, "recursos/NPC.png");
-    enemy->AddComponent(enemyChar);
-    AIController* aiControl = new AIController(*enemy);
-    enemy->AddComponent(aiControl);
-
-    AddObject(enemy);
-
 
     
 }
@@ -103,6 +93,7 @@ void State::Update(float dt) {
 
     for(int i = 0; i < (int)objectArray.size(); i++) {
         objectArray[i]->Update(dt);
+        
     }
     if (inputManager.QuitRequested() || inputManager.KeyPress(ESCAPE_KEY)) {
         quitRequested = true;

@@ -14,9 +14,10 @@
 
 class Wave{
     public:
-        Wave(int zombies, float cooldown);
+        Wave(int zombies, float cooldown, float pessoas);
         int zombies;
         float cooldown;
+        int pessoas;
         
 };
 

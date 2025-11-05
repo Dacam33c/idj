@@ -7,13 +7,13 @@
 
 WaveSpawner::WaveSpawner(GameObject& associated) : Component(associated){
 
-    Wave wave(5,100);
+    Wave wave(1,100,1);
     waves.push_back(wave);
 
-    Wave wave2(5,100);
+    Wave wave2(5,100,1);
     waves.push_back(wave2);
 
-    Wave wave3(5,100);
+    Wave wave3(5,100,2);
     waves.push_back(wave3);
 
     currentWave = 0;
@@ -61,12 +61,25 @@ void WaveSpawner::Update(float dt){
                 break;
         }
 
+        if(enemyCounter < waves[currentWave].pessoas){
+            GameObject* enemy = new GameObject();
+            enemy->box.x = spawnx;
+            enemy->box.y = spawny;
+            Character* enemyChar = new Character(*enemy, "recursos/NPC.png");
+            enemy->AddComponent(enemyChar);
+            AIController* aiControl = new AIController(*enemy);
+            enemy->AddComponent(aiControl);
+            Game::GetInstance()->GetState()->AddObject(enemy);
+            enemyCounter += 1;
+            return;
+        }
+
         GameObject* zombie = new GameObject();
         zombie->AddComponent(new Zombie(*zombie));
         zombie->box.x = spawnx;
         zombie->box.y = spawny;
         Game::GetInstance()->GetState()->AddObject(zombie);
-
+        
         zombieCooldownTimer.restart();
         zombieCounter +=1;
     }
@@ -74,6 +87,7 @@ void WaveSpawner::Update(float dt){
     if(zombieCounter >= waves[currentWave].zombies && Zombie::counter == 0){
         zombieCounter = 0;
         currentWave +=1;
+        enemyCounter = 0;
     }
 
 };
