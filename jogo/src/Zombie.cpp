@@ -50,6 +50,7 @@ void Zombie::Update(float dt) {
         if(deadTime >= 1000.0f){
             associated.RequestDelete();
         }
+        return;
     }
 
     if(Character::player == nullptr){
