@@ -3,11 +3,12 @@
 #include "SpriteRenderer.h" 
 #include "Gun.h"
 #include <iostream>
+#include "Sound.h"
 
 Character* Character::player = nullptr;
 
 Character::Character(GameObject& associated, std::string Sprite) : Component(associated){
-    hp = 10;
+    hp = 50;
     linearSpeed = 100;
     speed = Vec2(0,0);
     deathTimer = Timer();
@@ -78,7 +79,7 @@ void Character::Update(float dt){
 
         deathTimer.Update(dt);
         associated.RemoveComponent(associated.GetComponent<Collider>());
-        if(deathTimer.Get() > 10){
+        if(deathTimer.Get() > 500){
             std::cout << "time\n";
             associated.RequestDelete();
             
@@ -138,6 +139,9 @@ void Character::Update(float dt){
 
 void Character::Damage(int dmg){
     if(!IsDead()){
+        Sound sound;
+        sound.Open("Recursos/Hit0.wav");
+        sound.Play(1);
         hp -= dmg;
     }
     
