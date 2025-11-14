@@ -109,14 +109,10 @@
         Rect.h = h;
 
 
-        if(angle == 0){
-            SDL_RenderCopy(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect);
-        }
-        else{
+        if(flip == 0){
             SDL_RenderCopyEx(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect,angle,nullptr,SDL_FLIP_NONE);
         }
-
-        if(flip == 1){
+        else if(flip == 1){
             SDL_RenderCopyEx(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect,angle,nullptr, (SDL_RendererFlip) flip);
         }
         else if(flip == 2){
