@@ -116,8 +116,11 @@
             SDL_RenderCopyEx(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect,angle,nullptr,SDL_FLIP_NONE);
         }
 
-        if(flip != 0){
+        if(flip == 1){
             SDL_RenderCopyEx(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect,angle,nullptr, (SDL_RendererFlip) flip);
+        }
+        else if(flip == 2){
+            SDL_RenderCopyEx(Game::GetInstance()->GetRenderer(),texture,&clipRect,&Rect,angle,nullptr, SDL_FLIP_VERTICAL);
         }
 
     }

@@ -56,7 +56,14 @@ void Gun::Update(float dt){
         associated.box.x += deltax;
         associated.box.y += deltay;
 
-        
+        std::cout << angleRad << "\n";
+        if(std::abs(angleRad) > 90){
+            associated.GetComponent<SpriteRenderer>()->setFlip(2);
+        }
+        else{
+            associated.GetComponent<SpriteRenderer>()->setFlip(0);
+
+        }
 
     if(cooldownState != 1){    
         associated.GetComponent<SpriteRenderer>()->setAngle(angleRad);
