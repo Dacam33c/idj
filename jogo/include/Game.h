@@ -10,24 +10,24 @@
 #include "Sprite.h"
 #include "Music.h"
 #include "State.h"
+#include "GameState.h"
+#include <stack>
+#include <memory>
 
 
 class Game {
 private:
-    std::string title;
-    int width;
-    int height;
+    void CalculateDeltaTime();
+
     int frameStart;
     float dt;
-    void CalculateDeltaTime();
-    State* state;
-    static Game* instance;
-    SDL_Renderer* renderer;
-    SDL_Window* window;
-    
 
-    Sprite sprite;
-    Music music;
+    static Game* instance;
+    GameState* storedGameState;
+    GameState* pushGameState;
+    SDL_Window* window;
+    SDL_Renderer* renderer;
+    std::stack<std::unique_ptr<GameState>> gameStateStack;
     
     int init_window(void);
     void input();
@@ -37,15 +37,22 @@ private:
     void destroy_window();
     int init_audio(void);
     
-    ~Game();
-    Game();
+   
 
 public:
-    float GetDeltaTime();
-    SDL_Renderer* GetRenderer();
+
+    ~Game();
+    Game(std::string title = "Game Engine", int width = 1200, int height = 900);
+
     static Game* GetInstance();
-    int Run();    
-    State* GetState();
+    SDL_Renderer* GetRenderer();
+    GameState& GetCurrentState();
+
+    void Push(GameState* gameState);
+
+    int Run();
+
+    float GetDeltaTime();
 };
 
 #endif

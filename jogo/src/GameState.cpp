@@ -1,8 +1,12 @@
 #include "GameState.h"
+#include "GameObject.h"
+#include "State.h"
 
 GameState::GameState(){}
 
-GameState::~GameState(){}
+GameState::~GameState(){
+    objectArray.clear();
+}
 
 void GameState::LoadAssets(){}
 
@@ -20,5 +24,58 @@ void GameState::Resume(){}
 void GameState::Start(){
     StartArray();
     started = true;
+}
+
+bool GameState::PopRequested(){
+    return popRequested;
+}
+
+bool GameState::QuitRequested(){
+    return quitRequested;
+}
+
+void GameState::StartArray(){
+    for(auto& obj : objectArray){
+        obj->Start();
+    }
+}
+
+void GameState::UpdateArray(float dt){
+    for(auto& obj : objectArray){
+        obj->Update(dt);
+    }
+
+    objectArray.erase(
+        std::remove_if(
+            objectArray.begin(),
+            objectArray.end(),
+            [](std::shared_ptr<GameObject> obj){ return obj->IsDead(); }
+        ),
+        objectArray.end()
+    );
+}
+
+void GameState::RenderArray(){
+    for(auto& obj : objectArray){
+        obj->Render();
+    }
+}
+
+std::weak_ptr<GameObject> State::AddObject(GameObject* go) {
+    std::shared_ptr<GameObject> ptr(go);
+    objectArray.push_back(ptr);
+    if(started) {
+        go->Start();
+    }
+    return std::weak_ptr<GameObject>(ptr);
+}
+
+std::weak_ptr<GameObject> State::GetObjectPtr(GameObject* go) {
+    for(int i = 0; i < (int)objectArray.size(); i++) {
+        if(objectArray[i].get() == go) {
+            return std::weak_ptr<GameObject>(objectArray[i]);
+        }
+    }
+    return std::weak_ptr<GameObject>();
 }
 

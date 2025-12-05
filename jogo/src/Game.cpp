@@ -86,24 +86,43 @@ void Game::destroy_window(){
 
 }
 
-Game::Game() {
+Game::Game(string title, int width, int height){
     init_window();
     init_audio();
+
+    storedGameState = nullptr;
 }
 
 Game::~Game() {
+    if(storedGameState) {
+        delete storedGameState;
+    }
+    storedGameState = nullptr;
+    while(!gameStateStack.empty()) {
+        gameStateStack.pop();
+    }
+    renderer = nullptr;
+    window = nullptr;
+
     destroy_window();
 }
 
 //loop
 int Game::Run() {
-    state = new State();
-    InputManager& inputManager = InputManager::GetInstance();
+    gameStateStack.push(std::unique_ptr<GameState>(storedGameState));
+    if(gameStateStack.empty()) return 0;
+    storedGameState = nullptr;
     
-    state->Start();
+    InputManager& inputManager = InputManager::GetInstance();
     CalculateDeltaTime();
 
-    while(!state->QuitRequested()){
+    while(!gameStateStack.empty() && !inputManager.QuitRequested()) {
+        if(gameStateStack.top()->QuitRequested()) {
+            gameStateStack.pop();
+            if(!gameStateStack.empty()) {
+                gameStateStack.top()->Resume();
+            }
+        }
         CalculateDeltaTime();
         inputManager.Update();
         update();
@@ -118,12 +137,16 @@ int Game::Run() {
     return 0;
 }
 
+void Game::Push(GameState* state) {
+    storedGameState = state;
+}
+
 SDL_Renderer* Game::GetRenderer() {
     return renderer;
 }
 
-State* Game::GetState() {
-    return state;
+GameState& Game::GetCurrentState() {
+    return *storedGameState;
 }
 
 // Singleton

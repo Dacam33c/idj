@@ -40,6 +40,4 @@ class GameState{
             std::vector<std::shared_ptr<GameObject>> objectArray;
     };
 
-
-
 #endif

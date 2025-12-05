@@ -13,6 +13,7 @@
 #include "Sprite.h"
 #include "WaveSpawner.h"
 #include "AIController.h"
+#include "GameState.h"
 
 
 
@@ -133,8 +134,6 @@ std::weak_ptr<GameObject> State::AddObject(GameObject* go) {
         go->Start();
     }
     return std::weak_ptr<GameObject>(ptr);
-
-
 }
 
 void State::Start() {
@@ -181,3 +180,4 @@ void State::CheckCollisions() {
 std::weak_ptr<GameObject> State::GetPlayer() {
     return player;
 }
+
