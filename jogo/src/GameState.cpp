@@ -15,3 +15,10 @@ void GameState::Render(){
     RenderArray();
 }
 
+void GameState::Pause(){}
+void GameState::Resume(){}
+void GameState::Start(){
+    StartArray();
+    started = true;
+}
+
