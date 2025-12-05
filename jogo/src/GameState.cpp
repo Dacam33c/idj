@@ -1,6 +1,8 @@
 #include "GameState.h"
 #include "GameObject.h"
 #include "State.h"
+#include "Character.h"
+#include <algorithm>
 
 GameState::GameState(){}
 
@@ -61,7 +63,7 @@ void GameState::RenderArray(){
     }
 }
 
-std::weak_ptr<GameObject> State::AddObject(GameObject* go) {
+std::weak_ptr<GameObject> GameState::AddObject(GameObject* go) {
     std::shared_ptr<GameObject> ptr(go);
     objectArray.push_back(ptr);
     if(started) {
@@ -70,7 +72,7 @@ std::weak_ptr<GameObject> State::AddObject(GameObject* go) {
     return std::weak_ptr<GameObject>(ptr);
 }
 
-std::weak_ptr<GameObject> State::GetObjectPtr(GameObject* go) {
+std::weak_ptr<GameObject> GameState::GetObjectPtr(GameObject* go) {
     for(int i = 0; i < (int)objectArray.size(); i++) {
         if(objectArray[i].get() == go) {
             return std::weak_ptr<GameObject>(objectArray[i]);
@@ -79,3 +81,6 @@ std::weak_ptr<GameObject> State::GetObjectPtr(GameObject* go) {
     return std::weak_ptr<GameObject>();
 }
 
+std::weak_ptr<GameObject> GameState::GetPlayer() {
+    return std::weak_ptr<GameObject>();
+}

@@ -48,7 +48,7 @@ void Character::Start(){
     gunObj->box.y = associated.box.y;
 
     gunObj->AddComponent(new Gun(*gunObj, this));
-    this->gun = Game::GetInstance()->GetState()->AddObject(gunObj);
+    this->gun = Game::GetInstance()->GetCurrentState().AddObject(gunObj);
 
 
 

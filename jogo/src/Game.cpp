@@ -66,11 +66,13 @@ void Game::input(){
 void Game::update(){
     while(!SDL_TICKS_PASSED(SDL_GetTicks(),last_frame_time + ftt)){};
     last_frame_time = SDL_GetTicks();
-    state->Update(GetDeltaTime());
+    GameState& state = *gameStateStack.top();
+    state.Update(dt);
 }
 
 void Game::render() {
-    state->Render();
+    GameState& state = *gameStateStack.top();
+    state.Render();
 }
 
 void Game::setup(){

@@ -57,7 +57,7 @@ void Zombie::Update(float dt) {
         return;
     }
     else{
-        Vec2 playerPos = Game::GetInstance()->GetState()->GetPlayer().lock()->box.GetCenter();
+        Vec2 playerPos = Game::GetInstance()->GetCurrentState().GetPlayer().lock()->box.GetCenter();
 
         int speedx = 0;
 

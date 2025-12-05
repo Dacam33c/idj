@@ -5,6 +5,7 @@
 #include "GameObject.h"
 
 #include "Music.h"
+#include "GameState.h"
 
 #include <vector>
 #include <memory>
@@ -12,7 +13,7 @@
 #include <string>
 
 
-class State {
+class State : public GameState {
 private:
     GameObject bg;
     GameObject zombie;
@@ -23,7 +24,6 @@ private:
     std::vector<std::shared_ptr<GameObject>> objectArray;
     std::weak_ptr<GameObject> player;
     GameObject* tiles;
-
     int playerDeath = 0;
 
 public:
@@ -34,15 +34,16 @@ public:
     void Update(float dt);
     void Render();
 
-    bool QuitRequested();
-
     void Start();
-    std::weak_ptr<GameObject> AddObject(GameObject* go);
-    std::weak_ptr<GameObject> GetObjectPtr(GameObject* go);
+    void Pause();
+    void Resume();
+
+    std::weak_ptr<GameObject> AddObject(GameObject* go) override;
+    std::weak_ptr<GameObject> GetObjectPtr(GameObject* go) override;
 
     void CheckCollisions();
 
-    std::weak_ptr<GameObject> GetPlayer();
+    std::weak_ptr<GameObject> GetPlayer() override;
 
 };
 

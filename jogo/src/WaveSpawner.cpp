@@ -69,7 +69,7 @@ void WaveSpawner::Update(float dt){
             enemy->AddComponent(enemyChar);
             AIController* aiControl = new AIController(*enemy);
             enemy->AddComponent(aiControl);
-            Game::GetInstance()->GetState()->AddObject(enemy);
+            Game::GetInstance()->GetCurrentState().AddObject(enemy);
             enemyCounter += 1;
             return;
         }
@@ -78,7 +78,7 @@ void WaveSpawner::Update(float dt){
         zombie->AddComponent(new Zombie(*zombie));
         zombie->box.x = spawnx;
         zombie->box.y = spawny;
-        Game::GetInstance()->GetState()->AddObject(zombie);
+        Game::GetInstance()->GetCurrentState().AddObject(zombie);
         
         zombieCooldownTimer.restart();
         zombieCounter +=1;

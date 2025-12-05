@@ -21,7 +21,7 @@ void AIController::Update(float dt){
     else if(state != MOVING){
         state = MOVING;
         associated.GetComponent<Animator>()->SetAnimation("walking");
-        destination = Game::GetInstance()->GetState()->GetPlayer().lock()->box.GetCenter();
+        destination = Game::GetInstance()->GetCurrentState().GetPlayer().lock()->box.GetCenter();
     }
 
     if(state == MOVING){
@@ -40,7 +40,7 @@ void AIController::Update(float dt){
         }
 
         if((destination.x - associated.box.x <= 3)  && (destination.y - associated.box.y < 3)){
-            destination = Game::GetInstance()->GetState()->GetPlayer().lock()->box.GetCenter();
+            destination = Game::GetInstance()->GetCurrentState().GetPlayer().lock()->box.GetCenter();
 
             Character *c = associated.GetComponent<Character>();
             auto gunObj = c->GetGun().lock();

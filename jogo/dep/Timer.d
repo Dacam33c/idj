@@ -5,95 +5,169 @@ dep/Timer.d bin/Timer.o: src/Timer.cpp include/Timer.h \
  C:/SDL2/include/SDL2/SDL_platform.h C:/SDL2/include/SDL2/begin_code.h \
  C:/SDL2/include/SDL2/close_code.h \
  C:/SDL2/include/SDL2/SDL_config_windows.h \
- C:/TDM-GCC-32/include/sdkddkver.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/stddef.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/stdarg.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/stdint.h \
- C:/TDM-GCC-32/include/stdint.h C:/TDM-GCC-32/include/_mingw.h \
- C:/TDM-GCC-32/include/msvcrtver.h C:/TDM-GCC-32/include/w32api.h \
- C:/TDM-GCC-32/include/features.h C:/SDL2/include/SDL2/SDL_assert.h \
- C:/SDL2/include/SDL2/SDL_atomic.h C:/SDL2/include/SDL2/SDL_audio.h \
- C:/SDL2/include/SDL2/SDL_error.h C:/SDL2/include/SDL2/SDL_endian.h \
- C:/SDL2/include/SDL2/SDL_mutex.h C:/SDL2/include/SDL2/SDL_thread.h \
- C:/TDM-GCC-32/include/process.h C:/TDM-GCC-32/include/sys/types.h \
- C:/TDM-GCC-32/include/stdint.h C:/SDL2/include/SDL2/SDL_rwops.h \
- C:/SDL2/include/SDL2/SDL_clipboard.h C:/SDL2/include/SDL2/SDL_cpuinfo.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/immintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/mmintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/xmmintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/mm_malloc.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/c++/stdlib.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/c++/cstdlib \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/c++/mingw32/bits/c++config.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/c++/mingw32/bits/os_defines.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/c++/mingw32/bits/cpu_defines.h \
- C:/TDM-GCC-32/include/stdlib.h C:/TDM-GCC-32/include/errno.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/c++/bits/std_abs.h \
- C:/TDM-GCC-32/include/errno.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/emmintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/pmmintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/tmmintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/smmintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/popcntintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/wmmintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/fxsrintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/xsaveintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/xsaveoptintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/xsavesintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/xsavecintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avxintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx2intrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512fintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512erintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512pfintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512cdintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vlintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512bwintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512dqintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vlbwintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vldqintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512ifmaintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512ifmavlintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vbmiintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vbmivlintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx5124fmapsintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx5124vnniwintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vpopcntdqintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vbmi2intrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vbmi2vlintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vnniintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vnnivlintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vpopcntdqvlintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512bitalgintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vp2intersectintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vp2intersectvlintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/shaintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/lzcntintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/bmiintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/bmi2intrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/fmaintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/f16cintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/rtmintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/xtestintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/cetintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/gfniintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/vaesintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/vpclmulqdqintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/movdirintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/sgxintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/pconfigintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/waitpkgintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/cldemoteintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512bf16vlintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512bf16intrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/enqcmdintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/rdseedintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/prfchwintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/adxintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/clwbintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/clflushoptintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/wbnoinvdintrin.h \
- C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/pkuintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/winsdkver.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/winapifamily.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sdkddkver.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/stddef.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/stddef.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/crtdefs.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/corecrt.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/_mingw.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/_mingw_mac.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/_mingw_secapi.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/vadefs.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sdks/_mingw_ddk.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/stdarg.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/stdarg.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/_mingw_stdarg.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/stdint.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/stdint.h \
+ C:/SDL2/include/SDL2/SDL_assert.h C:/SDL2/include/SDL2/SDL_atomic.h \
+ C:/SDL2/include/SDL2/SDL_audio.h C:/SDL2/include/SDL2/SDL_error.h \
+ C:/SDL2/include/SDL2/SDL_endian.h C:/SDL2/include/SDL2/SDL_mutex.h \
+ C:/SDL2/include/SDL2/SDL_thread.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/process.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/corecrt_startup.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sys/types.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/_mingw_off_t.h \
+ C:/SDL2/include/SDL2/SDL_rwops.h C:/SDL2/include/SDL2/SDL_clipboard.h \
+ C:/SDL2/include/SDL2/SDL_cpuinfo.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/setjmp.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/psdk_inc/intrin-impl.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/stdlib.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cstdlib \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/c++config.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/os_defines.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/cpu_defines.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/stdlib.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/corecrt_wstdlib.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/limits.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/syslimits.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/limits.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sec_api/stdlib_s.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/malloc.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/mm_malloc.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/errno.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/std_abs.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/x86intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/x86gprintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/ia32intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/adxintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/bmiintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/bmi2intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/cetintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/cldemoteintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/clflushoptintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/clwbintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/clzerointrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/cmpccxaddintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/enqcmdintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/fxsrintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/lzcntintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/lwpintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/movdirintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/mwaitintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/mwaitxintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/pconfigintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/popcntintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/pkuintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/prfchiintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/raointintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/rdseedintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/rtmintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/serializeintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/sgxintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/tbmintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/tsxldtrkintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/uintrintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/waitpkgintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/wbnoinvdintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/xsaveintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/xsavecintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/xsaveoptintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/xsavesintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/xtestintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/hresetintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/usermsrintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/immintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/mmintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/xmmintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/emmintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/pmmintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/tmmintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/smmintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/wmmintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avxintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avxvnniintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avxifmaintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avxvnniint8intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avxvnniint16intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx2intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512fintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512cdintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vlintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512bwintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512dqintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vlbwintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vldqintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512ifmaintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512ifmavlintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vbmiintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vbmivlintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vpopcntdqintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vbmi2intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vbmi2vlintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vnniintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vnnivlintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vpopcntdqvlintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512bitalgintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512bitalgvlintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vp2intersectintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vp2intersectvlintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512fp16intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512fp16vlintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/shaintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/sm3intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/sha512intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/sm4intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/fmaintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/f16cintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/gfniintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/vaesintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/vpclmulqdqintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512bf16vlintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512bf16intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avxneconvertintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxtileintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxint8intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxbf16intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxcomplexintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxavx512intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxtf32intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxtransposeintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxfp8intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/prfchwintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/keylockerintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxfp16intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2mediaintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2-512mediaintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2convertintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2-512convertintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2bf16intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2-512bf16intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2satcvtintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2-512satcvtintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2minmaxintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2-512minmaxintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2copyintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/movrsintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxmovrsintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/mm3dnow.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/fma4intrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/ammintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/xopintrin.h \
+ C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/cpuid.h \
  C:/SDL2/include/SDL2/SDL_events.h C:/SDL2/include/SDL2/SDL_video.h \
  C:/SDL2/include/SDL2/SDL_pixels.h C:/SDL2/include/SDL2/SDL_rect.h \
  C:/SDL2/include/SDL2/SDL_surface.h C:/SDL2/include/SDL2/SDL_blendmode.h \
@@ -123,15 +197,23 @@ C:/SDL2/include/SDL2/SDL_platform.h:
 C:/SDL2/include/SDL2/begin_code.h:
 C:/SDL2/include/SDL2/close_code.h:
 C:/SDL2/include/SDL2/SDL_config_windows.h:
-C:/TDM-GCC-32/include/sdkddkver.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/stddef.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/stdarg.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/stdint.h:
-C:/TDM-GCC-32/include/stdint.h:
-C:/TDM-GCC-32/include/_mingw.h:
-C:/TDM-GCC-32/include/msvcrtver.h:
-C:/TDM-GCC-32/include/w32api.h:
-C:/TDM-GCC-32/include/features.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/winsdkver.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/winapifamily.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sdkddkver.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/stddef.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/stddef.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/crtdefs.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/corecrt.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/_mingw.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/_mingw_mac.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/_mingw_secapi.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/vadefs.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sdks/_mingw_ddk.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/stdarg.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/stdarg.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/_mingw_stdarg.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/stdint.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/stdint.h:
 C:/SDL2/include/SDL2/SDL_assert.h:
 C:/SDL2/include/SDL2/SDL_atomic.h:
 C:/SDL2/include/SDL2/SDL_audio.h:
@@ -139,89 +221,149 @@ C:/SDL2/include/SDL2/SDL_error.h:
 C:/SDL2/include/SDL2/SDL_endian.h:
 C:/SDL2/include/SDL2/SDL_mutex.h:
 C:/SDL2/include/SDL2/SDL_thread.h:
-C:/TDM-GCC-32/include/process.h:
-C:/TDM-GCC-32/include/sys/types.h:
-C:/TDM-GCC-32/include/stdint.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/process.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/corecrt_startup.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sys/types.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/_mingw_off_t.h:
 C:/SDL2/include/SDL2/SDL_rwops.h:
 C:/SDL2/include/SDL2/SDL_clipboard.h:
 C:/SDL2/include/SDL2/SDL_cpuinfo.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/immintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/mmintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/xmmintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/mm_malloc.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/c++/stdlib.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/c++/cstdlib:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/c++/mingw32/bits/c++config.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/c++/mingw32/bits/os_defines.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/c++/mingw32/bits/cpu_defines.h:
-C:/TDM-GCC-32/include/stdlib.h:
-C:/TDM-GCC-32/include/errno.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/c++/bits/std_abs.h:
-C:/TDM-GCC-32/include/errno.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/emmintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/pmmintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/tmmintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/smmintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/popcntintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/wmmintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/fxsrintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/xsaveintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/xsaveoptintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/xsavesintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/xsavecintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avxintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx2intrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512fintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512erintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512pfintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512cdintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vlintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512bwintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512dqintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vlbwintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vldqintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512ifmaintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512ifmavlintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vbmiintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vbmivlintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx5124fmapsintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx5124vnniwintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vpopcntdqintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vbmi2intrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vbmi2vlintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vnniintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vnnivlintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vpopcntdqvlintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512bitalgintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vp2intersectintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512vp2intersectvlintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/shaintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/lzcntintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/bmiintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/bmi2intrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/fmaintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/f16cintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/rtmintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/xtestintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/cetintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/gfniintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/vaesintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/vpclmulqdqintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/movdirintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/sgxintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/pconfigintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/waitpkgintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/cldemoteintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512bf16vlintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/avx512bf16intrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/enqcmdintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/rdseedintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/prfchwintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/adxintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/clwbintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/clflushoptintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/wbnoinvdintrin.h:
-C:/TDM-GCC-32/lib/gcc/mingw32/10.3.0/include/pkuintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/setjmp.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/psdk_inc/intrin-impl.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/stdlib.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/cstdlib:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/c++config.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/os_defines.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/i686-w64-mingw32/bits/cpu_defines.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/stdlib.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/corecrt_wstdlib.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/limits.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/syslimits.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/limits.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/sec_api/stdlib_s.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/malloc.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/mm_malloc.h:
+C:/Users/dacam/Downloads/mingw/mingw32/i686-w64-mingw32/include/errno.h:
+C:/Users/dacam/Downloads/mingw/mingw32/include/c++/15.1.0/bits/std_abs.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/x86intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/x86gprintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/ia32intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/adxintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/bmiintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/bmi2intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/cetintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/cldemoteintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/clflushoptintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/clwbintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/clzerointrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/cmpccxaddintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/enqcmdintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/fxsrintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/lzcntintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/lwpintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/movdirintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/mwaitintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/mwaitxintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/pconfigintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/popcntintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/pkuintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/prfchiintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/raointintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/rdseedintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/rtmintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/serializeintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/sgxintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/tbmintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/tsxldtrkintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/uintrintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/waitpkgintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/wbnoinvdintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/xsaveintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/xsavecintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/xsaveoptintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/xsavesintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/xtestintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/hresetintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/usermsrintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/immintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/mmintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/xmmintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/emmintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/pmmintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/tmmintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/smmintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/wmmintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avxintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avxvnniintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avxifmaintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avxvnniint8intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avxvnniint16intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx2intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512fintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512cdintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vlintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512bwintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512dqintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vlbwintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vldqintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512ifmaintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512ifmavlintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vbmiintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vbmivlintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vpopcntdqintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vbmi2intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vbmi2vlintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vnniintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vnnivlintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vpopcntdqvlintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512bitalgintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512bitalgvlintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vp2intersectintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512vp2intersectvlintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512fp16intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512fp16vlintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/shaintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/sm3intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/sha512intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/sm4intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/fmaintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/f16cintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/gfniintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/vaesintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/vpclmulqdqintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512bf16vlintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx512bf16intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avxneconvertintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxtileintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxint8intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxbf16intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxcomplexintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxavx512intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxtf32intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxtransposeintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxfp8intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/prfchwintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/keylockerintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxfp16intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2mediaintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2-512mediaintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2convertintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2-512convertintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2bf16intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2-512bf16intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2satcvtintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2-512satcvtintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2minmaxintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2-512minmaxintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/avx10_2copyintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/movrsintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/amxmovrsintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/mm3dnow.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/fma4intrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/ammintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/xopintrin.h:
+C:/Users/dacam/Downloads/mingw/mingw32/lib/gcc/i686-w64-mingw32/15.1.0/include/cpuid.h:
 C:/SDL2/include/SDL2/SDL_events.h:
 C:/SDL2/include/SDL2/SDL_video.h:
 C:/SDL2/include/SDL2/SDL_pixels.h:

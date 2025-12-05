@@ -22,11 +22,13 @@ class GameState{
         virtual void Pause();
         virtual void Resume();
 
-        std::weak_ptr<GameObject> virtual AddObject(GameObject* object);
-        std::weak_ptr<GameObject> virtual GetObjectPtr(GameObject* object);
+        virtual std::weak_ptr<GameObject> AddObject(GameObject* object);
+        virtual std::weak_ptr<GameObject> GetObjectPtr(GameObject* object);
 
         bool PopRequested();
         bool QuitRequested();
+
+        virtual std::weak_ptr<GameObject> GetPlayer();
 
         protected:
             void StartArray();

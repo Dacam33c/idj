@@ -64,10 +64,6 @@ void State::LoadAssets() {
     
     music.Open("recursos/BGM.wav");
     music.Play();
-
-
-
-    
 }
 
 void State::Update(float dt) {
@@ -120,11 +116,6 @@ void State::Render() {
     }
 
     SDL_RenderPresent(Game::GetInstance()->GetRenderer());
-}
-
-
-bool State::QuitRequested() {
-    return quitRequested;
 }
 
 std::weak_ptr<GameObject> State::AddObject(GameObject* go) {
@@ -180,4 +171,8 @@ void State::CheckCollisions() {
 std::weak_ptr<GameObject> State::GetPlayer() {
     return player;
 }
+
+void State::Pause() {}
+void State::Resume() {}
+
 
