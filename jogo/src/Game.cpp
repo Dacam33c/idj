@@ -66,13 +66,11 @@ void Game::input(){
 void Game::update(){
     while(!SDL_TICKS_PASSED(SDL_GetTicks(),last_frame_time + ftt)){};
     last_frame_time = SDL_GetTicks();
-    GameState& state = *gameStateStack.top();
-    state.Update(dt);
+    GetCurrentState().Update(dt);
 }
 
 void Game::render() {
-    GameState& state = *gameStateStack.top();
-    state.Render();
+    GetCurrentState().Render();
 }
 
 void Game::setup(){
@@ -92,63 +90,53 @@ Game::Game(string title, int width, int height){
     init_window();
     init_audio();
 
-    storedGameState = nullptr;
+    frameStart = SDL_GetTicks();
+    dt = 0;
 }
 
-Game::~Game() {
-    if(storedGameState) {
-        delete storedGameState;
-    }
-    storedGameState = nullptr;
-    while(!gameStateStack.empty()) {
-        gameStateStack.pop();
-    }
-    renderer = nullptr;
-    window = nullptr;
-
-    destroy_window();
+void Game::Init() {
+    // Cria e faz push do estado inicial
+    std::unique_ptr<GameState> initialState(new State());
+    Push(std::move(initialState));
+    std::cout << "[Game] Init: State created and pushed\n";
+    GetCurrentState().Start();
+    std::cout << "[Game] Init: State started\n";
 }
 
 //loop
 int Game::Run() {
-    gameStateStack.push(std::unique_ptr<GameState>(storedGameState));
-    if(gameStateStack.empty()) return 0;
-    storedGameState = nullptr;
+    std::cout << "[Game] Run started\n";
+    std::cout << "[Game] QuitRequested = " << GetCurrentState().QuitRequested() << "\n";
     
-    InputManager& inputManager = InputManager::GetInstance();
-    CalculateDeltaTime();
+    if(GetCurrentState().QuitRequested()) {
+        std::cout << "[Game] Quit already requested before loop\n";
+        return 0;
+    }
 
-    while(!gameStateStack.empty() && !inputManager.QuitRequested()) {
-        if(gameStateStack.top()->QuitRequested()) {
-            gameStateStack.pop();
-            if(!gameStateStack.empty()) {
-                gameStateStack.top()->Resume();
-            }
-        }
+    while(!GetCurrentState().QuitRequested()) {
         CalculateDeltaTime();
-        inputManager.Update();
+        input();
         update();
         render();
     }
-    Resources::ClearImages();
-    Resources::ClearMusics();
-    Resources::ClearSounds();
-
-    destroy_window();
-
+    std::cout << "[Game] Loop exited\n";
     return 0;
 }
 
-void Game::Push(GameState* state) {
-    storedGameState = state;
+void Game::Push(std::unique_ptr<GameState> state) {
+    gameStateStack.push(std::move(state));
+    std::cout << "[Game] Push: stack size = " << gameStateStack.size() << "\n";
+}
+
+GameState& Game::GetCurrentState() {
+    if (gameStateStack.empty()) {
+        throw std::runtime_error("Game state stack is empty!");
+    }
+    return *gameStateStack.top();
 }
 
 SDL_Renderer* Game::GetRenderer() {
     return renderer;
-}
-
-GameState& Game::GetCurrentState() {
-    return *storedGameState;
 }
 
 // Singleton

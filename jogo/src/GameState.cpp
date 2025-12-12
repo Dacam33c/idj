@@ -4,7 +4,12 @@
 #include "Character.h"
 #include <algorithm>
 
-GameState::GameState(){}
+GameState::GameState(){
+    quitRequested = false;
+    popRequested = false;
+    started = false;
+    std::cout << "[GameState] Constructor: quitRequested=" << quitRequested << "\n";
+}
 
 GameState::~GameState(){
     objectArray.clear();
@@ -37,9 +42,13 @@ bool GameState::QuitRequested(){
 }
 
 void GameState::StartArray(){
-    for(auto& obj : objectArray){
-        obj->Start();
+    std::cout << "[GameState] StartArray: " << objectArray.size() << " objects\n";
+    for(size_t i = 0; i < objectArray.size(); i++){
+        std::cout << "[GameState] Starting object " << i << "\n";
+        objectArray[i]->Start();
+        std::cout << "[GameState] Object " << i << " started\n";
     }
+    std::cout << "[GameState] StartArray done\n";
 }
 
 void GameState::UpdateArray(float dt){

@@ -16,35 +16,26 @@
 class State : public GameState {
 private:
     GameObject bg;
-    GameObject zombie;
-    Music music;
-    bool quitRequested;
-    std::vector<GameObject*> ObjectArray;
-    bool started = false;
-    std::vector<std::shared_ptr<GameObject>> objectArray;
-    std::weak_ptr<GameObject> player;
     GameObject* tiles;
-    int playerDeath = 0;
+    Music music;
+    std::weak_ptr<GameObject> player;
+
+    void CheckCollisions();
 
 public:
     State();
     ~State();
 
-    void LoadAssets();
-    void Update(float dt);
-    void Render();
-
-    void Start();
-    void Pause();
-    void Resume();
-
-    std::weak_ptr<GameObject> AddObject(GameObject* go) override;
-    std::weak_ptr<GameObject> GetObjectPtr(GameObject* go) override;
-
-    void CheckCollisions();
+    void LoadAssets() override;
+    void Update(float dt) override;
+    void Render() override;
+    void Start() override;
+    void Pause() override;
+    void Resume() override;
 
     std::weak_ptr<GameObject> GetPlayer() override;
 
+    // Remova: AddObject, GetObjectPtr (herdados de GameState)
 };
 
 #endif

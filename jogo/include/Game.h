@@ -3,6 +3,8 @@
 
 #include <state.h>
 #include <string>
+#include <stack>
+#include <memory>
 
 #define INCLUDE_SDL_IMAGE
 #define INCLUDE_SDL_MIXER
@@ -11,24 +13,23 @@
 #include "Music.h"
 #include "State.h"
 #include "GameState.h"
-#include <stack>
-#include <memory>
-
 
 class Game {
 private:
-    void CalculateDeltaTime();
-
+    std::string title;
+    int width;
+    int height;
     int frameStart;
     float dt;
-
-    static Game* instance;
-    GameState* storedGameState;
-    GameState* pushGameState;
-    SDL_Window* window;
-    SDL_Renderer* renderer;
+    void CalculateDeltaTime();
     std::stack<std::unique_ptr<GameState>> gameStateStack;
-    
+    static Game* instance;
+    SDL_Renderer* renderer;
+    SDL_Window* window;
+
+    Sprite sprite;
+    Music music;
+
     int init_window(void);
     void input();
     void update();
@@ -36,23 +37,18 @@ private:
     void setup();
     void destroy_window();
     int init_audio(void);
-    
-   
-
-public:
 
     ~Game();
-    Game(std::string title = "Game Engine", int width = 1200, int height = 900);
+    Game(std::string title = "JoãoPedro_221017032", int width = 1200, int height = 900);
 
-    static Game* GetInstance();
-    SDL_Renderer* GetRenderer();
-    GameState& GetCurrentState();
-
-    void Push(GameState* gameState);
-
-    int Run();
-
+public:
     float GetDeltaTime();
+    SDL_Renderer* GetRenderer();
+    static Game* GetInstance();
+    void Init();
+    int Run();
+    void Push(std::unique_ptr<GameState> gameState);
+    GameState& GetCurrentState();
 };
 
 #endif

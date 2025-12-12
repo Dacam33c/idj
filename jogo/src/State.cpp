@@ -13,68 +13,86 @@
 #include "Sprite.h"
 #include "WaveSpawner.h"
 #include "AIController.h"
-#include "GameState.h"
+#include <iostream>
 
-
-
-State::State()
-{   
+State::State() : GameState() {
+    std::cout << "[State] Constructor called\n";
     quitRequested = false;
+    popRequested = false;
+    started = false;
 }
 
 State::~State() {
-    objectArray.clear();
+    std::cout << "[State] Destructor called\n";
 }
 
 void State::LoadAssets() {
-
-    SpriteRenderer* bgSprite = new SpriteRenderer(bg, "recursos/Background.png",1,1);
-    bgSprite->SetFollow();
-    bg.AddComponent(bgSprite);
-    AddObject(&bg);
-
-    tiles = new GameObject();
-    tiles->box.x = 0;
-    tiles->box.y = 0;
-    tiles->AddComponent(new TileMap(*tiles, "recursos/map.txt", new TileSet(64, 64,std::string("recursos/Tileset.png"))));
-    AddObject(tiles);
-
-    GameObject* player = new GameObject();
-    player->box.x = 1280;
-    player->box.y = 1280;
-    Character* character = new Character(*player, "recursos/Player.png");
-    player->AddComponent(character);
-    Camera::Follow(player);
+    std::cout << "[State] LoadAssets start\n";
     
-    character->player = character;
-    std::weak_ptr<GameObject> playerPtr = AddObject(player);
-    this->player = playerPtr;
-    Character::player = character;
+    try {
+        SpriteRenderer* bgSprite = new SpriteRenderer(bg, "recursos/Background.png",1,1);
+        bgSprite->SetFollow();
+        bg.AddComponent(bgSprite);
+        AddObject(&bg);
+        std::cout << "[State] BG added\n";
 
+        tiles = new GameObject();
+        tiles->box.x = 0;
+        tiles->box.y = 0;
+        tiles->AddComponent(new TileMap(*tiles, "recursos/map.txt", new TileSet(64, 64,std::string("recursos/Tileset.png"))));
+        AddObject(tiles);
+        std::cout << "[State] Tiles added\n";
 
-    PlayerController* playerController = new PlayerController(*player);
-    player->AddComponent(playerController);
+        GameObject* player = new GameObject();
+        player->box.x = 1280;
+        player->box.y = 1280;
+        Character* character = new Character(*player, "recursos/Player.png");
+        player->AddComponent(character);
+        std::cout << "[State] Character created\n";
+        
+        Camera::Follow(player);
+        
+        character->player = character;
+        std::weak_ptr<GameObject> playerPtr = AddObject(player);
+        this->player = playerPtr;
+        Character::player = character;
+        std::cout << "[State] Player added\n";
 
+        PlayerController* playerController = new PlayerController(*player);
+        player->AddComponent(playerController);
+        std::cout << "[State] PlayerController added\n";
 
-    GameObject* waveSpawnerObj = new GameObject();
-    WaveSpawner* waveSpawner = new WaveSpawner(*waveSpawnerObj);
-    waveSpawnerObj->AddComponent(waveSpawner);
-    AddObject(waveSpawnerObj);
+        GameObject* waveSpawnerObj = new GameObject();
+        WaveSpawner* waveSpawner = new WaveSpawner(*waveSpawnerObj);
+        waveSpawnerObj->AddComponent(waveSpawner);
+        AddObject(waveSpawnerObj);
+        std::cout << "[State] WaveSpawner added\n";
 
-    
-    music.Open("recursos/BGM.wav");
-    music.Play();
+        music.Open("recursos/BGM.wav");
+        music.Play();
+        std::cout << "[State] LoadAssets done\n";
+    } catch (const std::exception& e) {
+        std::cerr << "[State] Exception in LoadAssets: " << e.what() << "\n";
+    } catch (...) {
+        std::cerr << "[State] Unknown exception in LoadAssets\n";
+    }
+}
+
+void State::Start() {
+    std::cout << "[State] Start called, started=" << started << "\n";
+    if (!started) {
+        LoadAssets();
+        started = true;
+        std::cout << "[State] Calling StartArray, objectArray.size=" << objectArray.size() << "\n";
+        StartArray();
+        std::cout << "[State] StartArray done\n";
+    }
 }
 
 void State::Update(float dt) {
-
-    int spawnerCount = 0;
-    for (auto &obj : objectArray) {
-        if (obj->GetComponent<Character>() != nullptr) spawnerCount++;
-    }
-
+    std::cout << "[State] Update dt=" << dt << " quitRequested=" << quitRequested << "\n";
+    
     Camera::Update(10);
-
     CheckCollisions();
 
     InputManager& inputManager = InputManager::GetInstance();
@@ -88,81 +106,34 @@ void State::Update(float dt) {
         AddObject(zombie);
     }
 
-    for (int i = 0; i < (int)objectArray.size(); i++) {
-    auto obj = objectArray[i];
+    GameState::Update(dt);
 
-    obj->Update(dt);
-    
-}
     if (inputManager.QuitRequested() || inputManager.KeyPress(ESCAPE_KEY)) {
+        std::cout << "[State] Quit requested\n";
         quitRequested = true;
     }
-
-    for (int i = 0; i < (int)objectArray.size(); i++) {
-    auto obj = objectArray[i];
-
-    if (obj->IsDead()) {
-        objectArray.erase(objectArray.begin() + i);
-        i--;
-    }
-}
 }
 
 void State::Render() { 
     SDL_RenderClear(Game::GetInstance()->GetRenderer());
-
-    for(int i = 0; i < (int)objectArray.size(); i++) {
-        objectArray[i]->Render();
-    }
-
+    GameState::Render();
     SDL_RenderPresent(Game::GetInstance()->GetRenderer());
-}
-
-std::weak_ptr<GameObject> State::AddObject(GameObject* go) {
-    std::shared_ptr<GameObject> ptr(go);
-    objectArray.push_back(ptr);
-    if(started) {
-        go->Start();
-    }
-    return std::weak_ptr<GameObject>(ptr);
-}
-
-void State::Start() {
-    if(!started) {
-        LoadAssets();
-        started = true;
-        size_t initialSize = objectArray.size();
-        for(size_t i = 0; i < initialSize; i++) {
-            objectArray[i]->Start();
-        }
-    }
-    
-    
-}
-
-std::weak_ptr<GameObject> State::GetObjectPtr(GameObject* go) {
-    for(int i = 0; i < (int)objectArray.size(); i++) {
-        if(objectArray[i].get() == go) {
-            return std::weak_ptr<GameObject>(objectArray[i]);
-        }
-    }
-    return std::weak_ptr<GameObject>();
 }
 
 void State::CheckCollisions() {
     for (size_t i = 0; i < objectArray.size(); i++) {
+        if (objectArray[i]->IsDead()) continue;
         Collider* c1 = objectArray[i]->GetComponent<Collider>();
         if (c1 == nullptr) continue;
-        if (objectArray[i]->IsDead()) continue;
 
         for (size_t j = i + 1; j < objectArray.size(); j++) {
+            if (objectArray[j]->IsDead()) continue;
             Collider* c2 = objectArray[j]->GetComponent<Collider>();
             if (c2 == nullptr) continue;
-            if (objectArray[j]->IsDead()) continue;
 
-            
             if (Collision::IsColliding(c1->Box, c2->Box, c1->Box.angle, c2->Box.angle)) {
                 objectArray[i]->NotifyCollision(*objectArray[j]);
+                objectArray[j]->NotifyCollision(*objectArray[i]);
             }
         }
     }
@@ -174,5 +145,3 @@ std::weak_ptr<GameObject> State::GetPlayer() {
 
 void State::Pause() {}
 void State::Resume() {}
-
-

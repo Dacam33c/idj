@@ -6,11 +6,10 @@
 #include "SDL_include.h"
 #include <iostream>
 
-
 int main(int argc, char* argv[]) {
     Game* game = Game::GetInstance();
-    return game->Run();
-    State* state = new State();
-    game->Push(state);
+    game->Init();
+    game->Run();
     
+    return 0;
 }
